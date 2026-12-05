@@ -73,3 +73,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-05T21:38:34+00:00,open,2363845,Will James Talarico be TIME Person of the Year 2026?,NO,23.7841,0.769,,0.1662,0.0648
 2026-12-05T21:38:34+00:00,open,7287077,"Jensen Huang announced resignation or removal again by December 31, 2026?",NO,2.3585,0.848,,0.05,0.102
 2026-12-05T21:38:34+00:00,open,6684992,Will FUT Win the PGL Major Singapore 2026?,NO,2.3148,0.864,,0.05,0.086
+2026-12-05T22:01:42+00:00,open,701554,"Will Ethereum dip to $800 by December 31, 2026?",NO,2.3041,0.868,,0.05,0.082
