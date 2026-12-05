@@ -69,3 +69,7 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-05T13:15:04+00:00,settle,7495216,Will the highest temperature in Munich be -1°C on December 3?,NO,15.3945,0.0,-8.39,,
 2026-12-05T13:15:04+00:00,settle,7469282,Will the highest temperature in Munich be 0°C on December 2?,NO,19.812,1.0,8.222,,
 2026-12-05T16:00:56+00:00,settle,7552765,Will the highest temperature in Busan be 14°C or below on December 5?,NO,9.8284,1.0,1.2384,,
+2026-12-05T21:38:30+00:00,open,1339768,"Will Bitcoin dip to $40,000 by December 31, 2026?",NO,36.5689,0.341,,0.4443,0.2147
+2026-12-05T21:38:34+00:00,open,2363845,Will James Talarico be TIME Person of the Year 2026?,NO,23.7841,0.769,,0.1662,0.0648
+2026-12-05T21:38:34+00:00,open,7287077,"Jensen Huang announced resignation or removal again by December 31, 2026?",NO,2.3585,0.848,,0.05,0.102
+2026-12-05T21:38:34+00:00,open,6684992,Will FUT Win the PGL Major Singapore 2026?,NO,2.3148,0.864,,0.05,0.086
