@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-06 20:55 UTC
+## Polymarket paper — 2026-12-06 21:00 UTC
 
-Equity $933.03 (départ $1,000, -6.7%) | cash $821.68 | 14 paris ouverts | exposition $92.62
+Equity $933.14 (départ $1,000, -6.7%) | cash $821.68 | 14 paris ouverts | exposition $92.62
 Paris clos: 37 | taux de réussite 35% | ROI sur mises -21.7%
 
 **Poids appris:** stat 0%, ml 0%, gemini 25% (le prix garde 75%)
@@ -46,8 +46,8 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
 | Will James Talarico be TIME Person of the Year 2026? | NO | $18.29 | 0.77 | $17.70 | 12-31 | Pari cohérent. Le prix implicite intègre une probabilité excessive pour un outsider politique local, l'edge est modeste et la liquidité suffisante pour ce test en paper trading. |
-| Will Satoshi move any Bitcoin in 2026? | NO | $18.23 | 0.53 | $32.98 | 01-01 | Pari cohérent. Les règles de résolution via Arkham sont claires, la liquidité est bonne et l'horizon temporel est valide. Aucun signal aberrant détecté. |
-| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $17.89 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
+| Will Satoshi move any Bitcoin in 2026? | NO | $18.23 | 0.53 | $33.05 | 01-01 | Pari cohérent. Les règles de résolution via Arkham sont claires, la liquidité est bonne et l'horizon temporel est valide. Aucun signal aberrant détecté. |
+| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $17.93 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
 | Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $18.32 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | NO | $8.93 | 0.24 | $6.56 | 01-08 | Pari cohérent avec une liquidité suffisante et un edge fondé. Pas d'aberration réglementaire ou de source détectée. |
 | Jensen Huang announced resignation or removal again by December 31, 2026? | NO | $2.00 | 0.85 | $2.07 | 01-01 | exploration gemini edge +0.102 |
