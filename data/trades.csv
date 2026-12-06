@@ -84,3 +84,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-06T01:01:03+00:00,settle,7552493,Will the highest temperature in London be 10°C on December 5?,NO,35.1034,0.0,-5.09,,
 2026-12-06T02:01:02+00:00,open,7276615,Will the average Ornn H100 rental price in December 2026 be above $3.20?,NO,2.2599,0.885,,0.05,0.065
 2026-12-06T10:01:14+00:00,open,7277637,Will the average Ornn B200 rental price in December 2026 be above $8.60?,NO,4.7059,0.425,,0.5,0.075
+2026-12-06T12:01:09+00:00,open,7494893,"Will Bitcoin dip to $40,000 in December?",NO,37.2768,0.448,,0.3671,0.1849
