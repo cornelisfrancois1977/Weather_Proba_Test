@@ -75,3 +75,8 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-05T21:38:34+00:00,open,6684992,Will FUT Win the PGL Major Singapore 2026?,NO,2.3148,0.864,,0.05,0.086
 2026-12-05T22:01:42+00:00,open,701554,"Will Ethereum dip to $800 by December 31, 2026?",NO,2.3041,0.868,,0.05,0.082
 2026-12-05T22:16:38+00:00,settle,7552527,Will the highest temperature in Ankara be 5°C on December 5?,NO,11.7658,1.0,5.2358,,
+2026-12-06T00:00:58+00:00,settle,7552558,Will the highest temperature in Munich be -1°C on December 5?,NO,35.0323,0.0,-5.43,,
+2026-12-06T00:01:18+00:00,open,678414,Will Spider-Man: Brand New Day be the top grossing movie of 2026?,NO,36.449,0.245,,0.5372,0.2178
+2026-12-06T00:01:19+00:00,open,1144471,Will Satoshi move any Bitcoin in 2026?,NO,34.4612,0.529,,0.3121,0.1589
+2026-12-06T00:01:19+00:00,open,6975336,"Kimberly Powell announced resignation or removal by December 31, 2026?",NO,2.3392,0.855,,0.05,0.095
+2026-12-06T00:01:19+00:00,open,1796706,Howard Lutnick out as Secretary of Commerce by December 31?,NO,2.3392,0.855,,0.05,0.095
