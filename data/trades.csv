@@ -87,3 +87,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-06T12:01:09+00:00,open,7494893,"Will Bitcoin dip to $40,000 in December?",NO,37.2768,0.448,,0.3671,0.1849
 2026-12-06T13:01:27+00:00,open,7431440,Will Paris Saint-Germain FC win on 2026-12-08?,NO,4.0404,0.495,,0.42,0.085
 2026-12-06T20:01:17+00:00,open,7458436,Will Real Madrid CF win on 2026-12-09?,YES,5.7971,0.345,,0.42,0.075
+2026-12-06T21:48:26+00:00,open,4713962,"Russia military action against an EU country by December 31, 2026?",NO,12.9404,0.721,,0.1946,0.0844
