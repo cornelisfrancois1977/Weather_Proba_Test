@@ -33,6 +33,7 @@ import math
 import time
 import traceback
 from datetime import datetime, timedelta, timezone
+import family_ml as fam
 
 import numpy as np
 import pandas as pd
@@ -134,6 +135,8 @@ GEMINI_AUDIT = os.environ.get("GEMINI_AUDIT", "1") == "1"   # Gemini peut OPPOSE
 AUDIT_MAX_PER_CYCLE = 15
 EMAIL_HOUR_UTC = int(os.environ.get("EMAIL_HOUR_UTC", "23"))     # 23h UTC = 18h EST
 FORCE_EMAIL = os.environ.get("FORCE_EMAIL", "0") == "1"
+FAM_ML_ENABLED = os.environ.get("FAM_ML", "1") == "1"
+FAM_ML_FILE = "data/train_fam.csv"
 
 BOOT_MARKETS, BOOT_MONTHS, BOOT_MIN_VOL = 250, 6, 50_000.0
 
@@ -898,6 +901,14 @@ def evaluate_snapshot(state, mid, outcome):
             state["eval"][src] = lst[-EVAL_KEEP:]
     sim_record(state, snap, y)
     ws = snap.get("wspec")
+    if FAM_ML_ENABLED and ws:            # ML familles: ligne d'apprentissage + coupe-circuit live (Brier brut vs ML)
+        fam_row = fam.row_from_snapshot("weather", mid, snap, int(y))
+        if fam_row:
+            fam.append_rows([fam_row], FAM_ML_FILE, dry=DRY_RUN)
+        if snap.get("weather_raw") is not None and snap.get("weather_ml") is not None:
+            lv = state.setdefault("fam_live", {}).setdefault("weather", [])
+            lv.append([round((snap["weather_raw"] - y) ** 2, 6), round((snap["weather_ml"] - y) ** 2, 6)])
+            state["fam_live"]["weather"] = lv[-fam.LIVE_WINDOW * 5:]
     if ws and outcome == "YES":          # la tranche gagnante donne la température observée (à +/- 1 degré)
         state["weather_events"] = state.get("weather_events", 0) + 1
         obs_c = wm.band_mid_c(ws)
@@ -960,14 +971,21 @@ def score_market(mk, models, now_ts):
     return out
 
 
-def score_weather(mk, spec, state, fc_cache):
+def score_weather(mk, spec, state, fc_cache, fam_fits=None):
     icao = spec["icao"]
     if icao not in fc_cache:
         fc_cache[icao] = wm.fetch_forecast(http_forecast, icao)
     r = wm.weather_prob(spec, fc_cache[icao], wm.calibration(state.get("weather_cal", {}).get(icao, [])))
     if r is None:
         return None
-    return {"x": None, "srcs": {"weather": r["p"]}, "wspec": {**spec, "mu_c": r["mu_c"], "lead": r["lead"], "sigma_c": r["sigma_c"]}}
+    wsp = {**spec, "mu_c": r["mu_c"], "lead": r["lead"], "sigma_c": r["sigma_c"]}
+    p_raw = r["p"]
+    fam_fits = fam_fits or {}
+    p_ml = fam.predict(fam_fits.get("weather"), "weather", wsp, p_raw, mk["p"]) if FAM_ML_ENABLED else None
+    active = bool(FAM_ML_ENABLED and fam_fits.get("weather", {}).get("active"))
+    p_used = fam.act_prob(p_raw, p_ml, active)
+    # weather_raw / weather_ml: gardés pour l'apprentissage et le coupe-circuit live (poids 0 dans blend)
+    return {"x": None, "srcs": {"weather": p_used, "weather_raw": p_raw, "weather_ml": p_ml}, "wspec": wsp}
 
 
 def run_cycle():
@@ -981,6 +999,16 @@ def run_cycle():
         print(f"[ML] skill vs prix: {state['model_info']['skill']} (ML retenu: {models['ml_name']}, {models['n_markets']} marchés)")
     else:
         print("[ML] Pas assez de données d'entraînement (lance --bootstrap). Seul le prix du marché est utilisé: aucun pari.")
+    try:
+        fam_fits = fam.fit_all(FAM_ML_FILE, state) if FAM_ML_ENABLED else {}
+    except Exception as e:      # le ML familles est un bonus: il ne doit jamais bloquer le cycle
+        print(f"[MLFAM] fit impossible ({e}); p_raw utilisé.")
+        fam_fits = {}
+    state["fam_ml"] = fam.summary(fam_fits) if fam_fits else {}
+    for k_, r_ in state["fam_ml"].items():
+        if r_["n"]:
+            print(f"[MLFAM] {k_}: {r_['n']} lignes / {r_['n_dates']} dates | "
+                  f"{'ACTIF' if r_['active'] else 'ombre'} ({r_['reason']})")
     weights = source_weights(state, models)
     print(f"[WEIGHTS] {weights} | Gemini mode: {GEMINI_MODE}")
 
@@ -1036,7 +1064,7 @@ def run_cycle():
     # 2. Scorer la météo (très rapide, avec cache par station ICAO)
     for mid, mk in pool.items():
         if mid in wspec:
-            s = score_weather(mk, wspec[mid], state, fc_cache)
+            s = score_weather(mk, wspec[mid], state, fc_cache, fam_fits)
             if s:
                 scored[mid] = s
     print(f"[SCORE] Météo terminée ({len(scored)} scorés). Scoring générique en parallèle...", flush=True)
@@ -1151,8 +1179,8 @@ def run_cycle():
         if corr_:
             print(f"[SKIP-CORR] {mk['q'][:60]} ({corr_})")
             continue
-        fam = "weather" if is_w else "generic"
-        q_ok, q_cap, q_why = sbr.quarantine_gate(state, fam, PROFILE, now_utc().timestamp())
+        fam_key = "weather" if is_w else "generic"   # (pas `fam`: ce nom est l'alias du module family_ml)
+        q_ok, q_cap, q_why = sbr.quarantine_gate(state, fam_key, PROFILE, now_utc().timestamp())
         if not q_ok:
             print(f"[SKIP-QUARANTINE] {mk['q'][:60]} | {q_why}")
             continue
@@ -1167,7 +1195,7 @@ def run_cycle():
             time.sleep(0.5)
         if audit["verdict"] == "REJECT":
             journal(state, "veto", id=mid, q=mk["q"], side=si[0], stake=stake, price=round(si[1], 3), edge=round(si[3], 4),
-                    comment=audit["comment"], family=fam)
+                    comment=audit["comment"], family=fam_key)
             state["vetoes_open"][mid] = {"side": si[0], "cost": si[1], "q": mk["q"][:100], "date": today}
             state["cooldown"][mid] = (now_utc() + timedelta(days=1)).strftime("%Y-%m-%d")
             print(f"[VETO] {mk['q'][:60]} | {audit['comment']}")
@@ -1184,7 +1212,7 @@ def run_cycle():
             audit["comment"] = "(audit Gemini indisponible - mise réduite 50%)"
 
         open_position(state, mk, si, stake, finals[mid], extra={
-            "why": audit["comment"] or "(audit Gemini indisponible)", "family": fam, "audit": audit["verdict"],
+            "why": audit["comment"] or "(audit Gemini indisponible)", "family": fam_key, "audit": audit["verdict"],
             "srcs": {k: round(v, 4) for k, v in srcs_m.items() if v is not None}})
         opened += 1
         print(f"[OPEN] {si[0]} {mk['q'][:60]} | mise ${stake:.2f} @ {si[1]:.3f} | edge {si[3]:+.3f} | {audit['verdict']}")
@@ -1422,6 +1450,11 @@ def build_report(state, equity, weights):
             why_clean = (p.get("why") or "-").replace("|", "/")
             lines.append(f"| {q_clean} | {p['side']} | ${p['cost']:.2f} | {p['entry_price']:.2f} | "
                          f"${p['shares'] * p.get('mark', p['entry_price']):.2f} | {end} | {why_clean} |")
+    if FAM_ML_ENABLED and state.get("fam_ml"):
+        parts = [f"{k}: {'ACTIF' if v['active'] else 'ombre'} ({v['n']} marchés, {v['n_dates']} dates)"
+                 for k, v in state["fam_ml"].items() if v["n"]]
+        if parts:
+            lines.append("**ML familles (apprend puis agit si validé hors échantillon):** " + " | ".join(parts))
     return "\n".join(lines) + "\n"
 
 # ==========================================
