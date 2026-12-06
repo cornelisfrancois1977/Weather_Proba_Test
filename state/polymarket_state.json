@@ -136,7 +136,7 @@
    "opened": "2026-12-06",
    "p_final": 0.3121400929241815,
    "edge": 0.15885990707581843,
-   "mark": 0.949,
+   "mark": 0.95,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de r\u00e9solution via Arkham sont claires, la liquidit\u00e9 est bonne et l'horizon temporel est valide. Aucun signal aberrant d\u00e9tect\u00e9.",
    "family": "generic",
    "audit": "APPROVE",
@@ -237,7 +237,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.518,
+   "mark": 0.514,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -8620,6 +8620,12 @@
    "equity": 937.88,
    "cash": 823.68,
    "open": 13
+  },
+  {
+   "date": "2026-12-06",
+   "equity": 937.77,
+   "cash": 823.68,
+   "open": 13
   }
  ],
  "eval": {
@@ -14322,7 +14328,7 @@
    }
   },
   "2026-12-06": {
-   "equity": 937.88,
+   "equity": 937.77,
    "skill": {
     "stat": null,
     "ml": null,

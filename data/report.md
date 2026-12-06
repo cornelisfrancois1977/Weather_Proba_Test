@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-06 13:19 UTC
+## Polymarket paper — 2026-12-06 13:22 UTC
 
-Equity $937.88 (départ $1,000, -6.2%) | cash $823.68 | 13 paris ouverts | exposition $90.62
+Equity $937.77 (départ $1,000, -6.2%) | cash $823.68 | 13 paris ouverts | exposition $90.62
 Paris clos: 37 | taux de réussite 35% | ROI sur mises -21.7%
 
 **Poids appris:** stat 0%, ml 0%, gemini 25% (le prix garde 75%)
@@ -13,31 +13,31 @@ Paris clos: 37 | taux de réussite 35% | ROI sur mises -21.7%
 Exploration ouverte: 8 paris, $16.00 exposés
 **ROI réalisé par edge d'entrée:** 0.05-0.10: n=21, ROI -33.6% | >=0.10: n=16, ROI -8.2%
 
-**Laboratoire contrefactuel** (1$ par marché résolu, premier instantané, jusqu'au règlement; ✔ = n≥30, ROI≥3%, t≥1.0)
+**Laboratoire contrefactuel** (1$ par marché résolu, premier instantané, jusqu'au règlement; ✔ VALIDÉ = n≥30, ROI≥3%, t≥1.0; ⚡ SIGNAL = ROI≥15%, n≥5, edge≥0.12)
 
 | Source | Edge ≥ | n | Réussite | ROI | t | |
 |---|---|---|---|---|---|---|
-| final | 0.02 | 14 | 50% | +32.4% | 0.6 |  |
+| final | 0.02 | 14 | 50% | +32.4% | 0.6 | ⚡ SIGNAL (n=14/30, t=0.6/1.0) |
 | final | 0.03 | 13 | 46% | -5.5% | -0.2 |  |
 | final | 0.05 | 7 | 43% | +3.7% | 0.1 |  |
-| final | 0.08 | 5 | 40% | +18.0% | 0.2 |  |
+| final | 0.08 | 5 | 40% | +18.0% | 0.2 | ⚡ SIGNAL (n=5/30, t=0.2/1.0) |
 | final | 0.12 | 2 | 0% | -100.0% | n/a |  |
 | weather_L0 | 0.02 | 26 | 46% | -4.3% | -0.1 |  |
 | weather_L0 | 0.03 | 25 | 48% | -0.5% | -0.0 |  |
 | weather_L0 | 0.05 | 22 | 41% | -4.6% | -0.1 |  |
 | weather_L0 | 0.08 | 17 | 35% | +2.7% | 0.1 |  |
-| weather_L0 | 0.12 | 14 | 43% | +24.7% | 0.5 |  |
+| weather_L0 | 0.12 | 14 | 43% | +24.7% | 0.5 | ⚡ SIGNAL (n=14/30, t=0.5/1.0) |
 | weather | 0.02 | 26 | 46% | -4.3% | -0.1 |  |
 | weather | 0.03 | 25 | 48% | -0.5% | -0.0 |  |
 | weather | 0.05 | 22 | 41% | -4.6% | -0.1 |  |
 | weather | 0.08 | 17 | 35% | +2.7% | 0.1 |  |
-| weather | 0.12 | 14 | 43% | +24.7% | 0.5 |  |
+| weather | 0.12 | 14 | 43% | +24.7% | 0.5 | ⚡ SIGNAL (n=14/30, t=0.5/1.0) |
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
 | Will James Talarico be TIME Person of the Year 2026? | NO | $18.29 | 0.77 | $18.08 | 12-31 | Pari cohérent. Le prix implicite intègre une probabilité excessive pour un outsider politique local, l'edge est modeste et la liquidité suffisante pour ce test en paper trading. |
-| Will Satoshi move any Bitcoin in 2026? | NO | $18.23 | 0.53 | $32.70 | 01-01 | Pari cohérent. Les règles de résolution via Arkham sont claires, la liquidité est bonne et l'horizon temporel est valide. Aucun signal aberrant détecté. |
-| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $19.31 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
+| Will Satoshi move any Bitcoin in 2026? | NO | $18.23 | 0.53 | $32.74 | 01-01 | Pari cohérent. Les règles de résolution via Arkham sont claires, la liquidité est bonne et l'horizon temporel est valide. Aucun signal aberrant détecté. |
+| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $19.16 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
 | Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $19.97 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | NO | $8.93 | 0.24 | $8.02 | 01-08 | Pari cohérent avec une liquidité suffisante et un edge fondé. Pas d'aberration réglementaire ou de source détectée. |
 | Jensen Huang announced resignation or removal again by December 31, 2026? | NO | $2.00 | 0.85 | $2.06 | 01-01 | exploration gemini edge +0.102 |
