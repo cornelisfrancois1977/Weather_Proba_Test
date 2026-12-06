@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-06 10:01 UTC
+## Polymarket paper — 2026-12-06 11:01 UTC
 
-Equity $930.55 (départ $1,000, -6.9%) | cash $842.38 | 11 paris ouverts | exposition $71.92
+Equity $931.43 (départ $1,000, -6.9%) | cash $842.38 | 11 paris ouverts | exposition $71.92
 Paris clos: 37 | taux de réussite 35% | ROI sur mises -21.7%
 
 **Poids appris:** stat 0%, ml 0%, gemini 25% (le prix garde 75%)
@@ -36,13 +36,13 @@ Exploration ouverte: 7 paris, $14.00 exposés
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
 | Will James Talarico be TIME Person of the Year 2026? | NO | $18.29 | 0.77 | $18.08 | 12-31 | Pari cohérent. Le prix implicite intègre une probabilité excessive pour un outsider politique local, l'edge est modeste et la liquidité suffisante pour ce test en paper trading. |
-| Will Satoshi move any Bitcoin in 2026? | NO | $18.23 | 0.53 | $32.12 | 01-01 | Pari cohérent. Les règles de résolution via Arkham sont claires, la liquidité est bonne et l'horizon temporel est valide. Aucun signal aberrant détecté. |
-| Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $15.91 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
+| Will Satoshi move any Bitcoin in 2026? | NO | $18.23 | 0.53 | $32.29 | 01-01 | Pari cohérent. Les règles de résolution via Arkham sont claires, la liquidité est bonne et l'horizon temporel est valide. Aucun signal aberrant détecté. |
+| Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $16.42 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | NO | $8.93 | 0.24 | $8.02 | 01-08 | Pari cohérent avec une liquidité suffisante et un edge fondé. Pas d'aberration réglementaire ou de source détectée. |
-| Jensen Huang announced resignation or removal again by December 31, 2026? | NO | $2.00 | 0.85 | $2.00 | 01-01 | exploration gemini edge +0.102 |
-| Will FUT Win the PGL Major Singapore 2026? | NO | $2.00 | 0.86 | $1.97 | 12-15 | exploration gemini edge +0.086 |
-| Will Ethereum dip to $800 by December 31, 2026? | NO | $2.00 | 0.87 | $2.12 | 01-01 | exploration gemini edge +0.082 |
+| Jensen Huang announced resignation or removal again by December 31, 2026? | NO | $2.00 | 0.85 | $2.01 | 01-01 | exploration gemini edge +0.102 |
+| Will FUT Win the PGL Major Singapore 2026? | NO | $2.00 | 0.86 | $1.96 | 12-15 | exploration gemini edge +0.086 |
+| Will Ethereum dip to $800 by December 31, 2026? | NO | $2.00 | 0.87 | $2.15 | 01-01 | exploration gemini edge +0.082 |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | NO | $2.00 | 0.85 | $1.96 | 01-01 | exploration gemini edge +0.095 |
 | Howard Lutnick out as Secretary of Commerce by December 31? | NO | $2.00 | 0.85 | $1.89 | 01-01 | exploration gemini edge +0.095 |
 | Will the average Ornn H100 rental price in December 2026 be above $3.20? | NO | $2.00 | 0.89 | $2.10 | 01-01 | exploration gemini edge +0.065 |
-| Will the average Ornn B200 rental price in December 2026 be above $8.60? | NO | $2.00 | 0.43 | $2.00 | 01-01 | exploration gemini edge +0.075 |
+| Will the average Ornn B200 rental price in December 2026 be above $8.60? | NO | $2.00 | 0.43 | $2.16 | 01-01 | exploration gemini edge +0.075 |
