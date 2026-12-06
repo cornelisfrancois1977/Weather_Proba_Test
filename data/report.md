@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-06 18:57 UTC
+## Polymarket paper — 2026-12-06 19:01 UTC
 
-Equity $931.26 (départ $1,000, -6.9%) | cash $823.68 | 13 paris ouverts | exposition $90.62
+Equity $931.56 (départ $1,000, -6.8%) | cash $823.68 | 13 paris ouverts | exposition $90.62
 Paris clos: 37 | taux de réussite 35% | ROI sur mises -21.7%
 
 **Poids appris:** stat 0%, ml 0%, gemini 25% (le prix garde 75%)
@@ -47,7 +47,7 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 |---|---|---|---|---|---|---|
 | Will James Talarico be TIME Person of the Year 2026? | NO | $18.29 | 0.77 | $17.70 | 12-31 | Pari cohérent. Le prix implicite intègre une probabilité excessive pour un outsider politique local, l'edge est modeste et la liquidité suffisante pour ce test en paper trading. |
 | Will Satoshi move any Bitcoin in 2026? | NO | $18.23 | 0.53 | $33.29 | 01-01 | Pari cohérent. Les règles de résolution via Arkham sont claires, la liquidité est bonne et l'horizon temporel est valide. Aucun signal aberrant détecté. |
-| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $16.81 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
+| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $17.11 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
 | Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $17.55 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | NO | $8.93 | 0.24 | $6.20 | 01-08 | Pari cohérent avec une liquidité suffisante et un edge fondé. Pas d'aberration réglementaire ou de source détectée. |
 | Jensen Huang announced resignation or removal again by December 31, 2026? | NO | $2.00 | 0.85 | $2.07 | 01-01 | exploration gemini edge +0.102 |
