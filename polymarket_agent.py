@@ -1228,11 +1228,11 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
             si = best_side(mk, p)
             proven = next((t for t in (sim_proven_threshold(state, k) for k in keys) if t is not None), None)
             sk_, n_ = live_skill(state, src)
-            if proven is None and n_ >= LIVE_MIN_N and sk_ is not None and sk_ < EXPLORE_MIN_SKILL:
+            wsig = sbr.is_weather_signal(keys, si[3], PROFILE)   # poche signal: météo L0 [0.12, 0.25], mise <= 2 $
+            if proven is None and not wsig and n_ >= LIVE_MIN_N and sk_ is not None and sk_ < EXPLORE_MIN_SKILL:   # la poche accumule les résolutions L0 manquantes malgré un skill global négatif
                 why["skill"] += 1
                 continue
             thr = proven if proven is not None else EXPLORE_EDGE_MIN
-            wsig = sbr.is_weather_signal(keys, si[3], PROFILE)   # poche signal: météo L0/intraday à fort edge, mise <= 2 $
             edge_cap = PROFILE.weather_signal_max_edge if wsig else EXPLORE_EDGE_MAX
             if si[3] < thr:
                 why["edge<seuil"] += 1
