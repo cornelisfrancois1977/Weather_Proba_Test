@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.513,
+   "mark": 0.51,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -55,7 +55,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.10199999999999998,
-   "mark": 0.879,
+   "mark": 0.88,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -95,7 +95,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.08199999999999996,
-   "mark": 0.927,
+   "mark": 0.922,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -237,7 +237,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.501,
+   "mark": 0.498,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -7231,6 +7231,12 @@
    "equity": 934.24,
    "cash": 823.68,
    "open": 13
+  },
+  {
+   "date": "2026-12-06",
+   "equity": 934.01,
+   "cash": 823.68,
+   "open": 13
   }
  ],
  "eval": {
@@ -13104,7 +13110,7 @@
    }
   },
   "2026-12-06": {
-   "equity": 934.24,
+   "equity": 934.01,
    "skill": {
     "stat": null,
     "ml": null,
