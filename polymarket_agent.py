@@ -46,6 +46,8 @@ from sklearn.preprocessing import StandardScaler
 
 import daily_report as dr
 import weather_markets as wm
+import shared_bot_rules as sbr
+from dataclasses import replace as _dc_replace
 
 try:
     from google import genai
@@ -61,6 +63,7 @@ CLOB = "https://clob.polymarket.com"
 
 DRY_RUN = os.environ.get("DRY_RUN", "0") == "1"
 BANKROLL0 = float(os.environ.get("PAPER_BANKROLL", "1000"))
+PROFILE = _dc_replace(sbr.BOT_1_PROFILE, bankroll=BANKROLL0)   # règles communes: shared_bot_rules.py
 STATE_FILE = "state/polymarket_state.json"
 TRAIN_FILE = "data/train.csv"
 SNAP_FILE = "data/snapshots.jsonl"
@@ -81,7 +84,8 @@ SLIPPAGE = 0.005               # ajouté au prix d'achat / retiré au prix de ve
 FEE = 0.0                      # frais par part; la plupart des marchés n'en ont pas, à régler si besoin
 
 # Décision et risque
-EDGE_MIN = float(os.environ.get("EDGE_MIN", "0.06"))   # avantage minimal APRÈS slippage (était 0.03: tranche 0.03-0.10 perdante en réalisé)
+EDGE_MIN = float(os.environ.get("EDGE_MIN", str(PROFILE.min_main_edge)))   # 0.08: la zone 0.03-0.10 était bruitée / perdante en réalisé
+EDGE_SUSPECT = float(os.environ.get("EDGE_SUSPECT", str(PROFILE.max_main_edge)))   # livre principal: un edge > 15 pts est presque toujours une erreur de parsing/modèle (les très forts edges météo L0 vont à la poche signal de l'exploration)
 EXIT_MARGIN = 0.03             # vend si la valeur estimée de la position < prix de sortie - marge
 KELLY_FRAC = 0.25
 MAX_POS_FRAC = 0.02            # par pari
@@ -210,6 +214,11 @@ def http_get(url, params=None, retries=2, timeout=20):
             last = e
             time.sleep(1.5 * (i + 1))
     raise last
+
+
+# Open-Meteo: cache disque 30 min + repli sur la dernière réponse valide (< 6 h) si 429/5xx/corps vide/JSON invalide.
+# Lambda: résolution tardive de http_get (le selftest le remplace).
+http_forecast = sbr.resilient_get(lambda *a, **k: http_get(*a, **k), cache_dir=os.environ.get("HTTP_CACHE_DIR", ".cache_http"))
 
 
 # ==========================================
@@ -677,7 +686,7 @@ def exposure(state, key=None, val=None):
 
 MIN_SIDE_PROB = 0.12           # pas de pari si notre modèle estime < 12% de chance de gagner
 
-def stake_for(state, mk, side_info, equity):
+def stake_for(state, mk, side_info, equity, pos_frac=None):
     side, cost, q, edge = side_info
     # Anti-loterie : évite les cotes extrêmes (< 8 centimes)
     if q < MIN_SIDE_PROB or cost < 0.08:
@@ -685,7 +694,7 @@ def stake_for(state, mk, side_info, equity):
 
     f = kelly_fraction(q, cost) * KELLY_FRAC
     # Plafond progressif : si cost < 0.50, on réduit proportionnellement la mise max autorisée
-    dynamic_pos_cap = MAX_POS_FRAC * equity * min(1.0, cost / 0.50)
+    dynamic_pos_cap = (MAX_POS_FRAC if pos_frac is None else pos_frac) * equity * min(1.0, cost / 0.50)
 
     stake = min(f * equity, dynamic_pos_cap, 0.02 * mk["liq"], state["cash"],
                 MAX_EVENT_FRAC * equity - exposure(state, "event", mk["event"]),
@@ -951,7 +960,7 @@ def score_market(mk, models, now_ts):
 def score_weather(mk, spec, state, fc_cache):
     icao = spec["icao"]
     if icao not in fc_cache:
-        fc_cache[icao] = wm.fetch_forecast(http_get, icao)
+        fc_cache[icao] = wm.fetch_forecast(http_forecast, icao)
     r = wm.weather_prob(spec, fc_cache[icao], wm.calibration(state.get("weather_cal", {}).get(icao, [])))
     if r is None:
         return None
@@ -1098,6 +1107,7 @@ def run_cycle():
     # --- Entrées (poids propres à chaque famille de marché; sans poids positif, aucun pari) ---
     equity = state["cash"] + sum(p["shares"] * mark_price(p, held.get(m)) for m, p in state["positions"].items())
     opened = 0
+    main_frac = sbr.main_pos_frac(state, PROFILE, MAX_POS_FRAC)   # 1% tant que le livre principal n'a pas prouvé un ROI >= 0
     entry_ids = {c["id"] for c in cands} | set(wmks)
     ranked = []
     for mid, mk in pool.items():
@@ -1116,6 +1126,9 @@ def run_cycle():
         sign = 1 if si[0] == "YES" else -1
         if any(v is not None and wts.get(k, 0) > 0 and sign * (v - mk["p"]) <= 0 for k, v in srcs.items()):
             continue
+        if si[3] > EDGE_SUSPECT:
+            print(f"[SKIP-EDGE] {mk['q'][:60]} | edge {si[3]:+.3f} > {EDGE_SUSPECT}: probable erreur de parsing/modèle")
+            continue
         ranked.append((si[3], mid, si))
     audits = 0
     for _, mid, si in sorted(ranked, reverse=True):
@@ -1127,8 +1140,12 @@ def run_cycle():
         if any(p.get("event") == mk["event"] for p in state["positions"].values()):
             print(f"[SKIP-CORR] {mk['q'][:60]} (événement {mk['event']} déjà en portefeuille)")
             continue
-        stake = stake_for(state, mk, si, equity)
+        stake = stake_for(state, mk, si, equity, pos_frac=main_frac)
         if stake <= 0:
+            continue
+        corr_ = sbr.correlation_error(mk["q"], mk["event"], stake, state["positions"].values(), equity, PROFILE, skip_event=True)
+        if corr_:
+            print(f"[SKIP-CORR] {mk['q'][:60]} ({corr_})")
             continue
         wts = w_weights if is_w else weights
         srcs_m = {**scored[mid]["srcs"], "gemini": None if is_w else g.get(mid)}
@@ -1215,31 +1232,36 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
                 why["skill"] += 1
                 continue
             thr = proven if proven is not None else EXPLORE_EDGE_MIN
+            wsig = sbr.is_weather_signal(keys, si[3], PROFILE)   # poche signal: météo L0/intraday à fort edge, mise <= 2 $
+            edge_cap = PROFILE.weather_signal_max_edge if wsig else EXPLORE_EDGE_MAX
             if si[3] < thr:
                 why["edge<seuil"] += 1
-            elif si[3] > EXPLORE_EDGE_MAX:
+            elif si[3] > edge_cap:
                 why["edge>max"] += 1
             elif si[2] < max(min_q, EXPLORE_MIN_Q) or si[1] < EXPLORE_MIN_COST:
                 why["proba/prix"] += 1
             elif best is None or si[3] > best[3][3]:
-                best = (si[3], src, p, si, proven is not None)
+                best = (si[3], src, p, si, proven is not None, wsig)
         if best:
-            cands.append((best[0], mid, best[1], best[2], best[3], best[4]))
+            cands.append((best[0], mid, best[1], best[2], best[3], best[4], best[5]))
     opened = 0
-    for edge, mid, src, p, si, proven in sorted(cands, reverse=True):
+    for edge, mid, src, p, si, proven, wsig in sorted(cands, reverse=True):
         if opened >= EXPLORE_MAX_NEW or len(open_x) + opened >= EXPLORE_MAX_OPEN:
             break
         mk = pool[mid]
         if any(q.get("event") == mk["event"] for q in state["positions"].values()):
             why["event"] += 1
             continue
-        stake = max(EXPLORE_MIN_STAKE, EXPLORE_FRAC * equity) * (2.0 if proven else 1.0)
+        stake = sbr.explore_stake(PROFILE, equity, EXPLORE_MIN_STAKE, EXPLORE_FRAC, proven, wsig)
         stake = round(min(stake, state["cash"], 0.02 * mk["liq"]), 2)
         if stake < EXPLORE_MIN_STAKE:
             why["stake<min"] += 1
             continue
         if exp_x + stake > EXPLORE_MAX_FRAC * equity:
             why["expo"] += 1
+            continue
+        if sbr.correlation_error(mk["q"], mk["event"], stake, state["positions"].values(), equity, PROFILE, skip_event=True):
+            why["corr"] = why.get("corr", 0) + 1
             continue
         open_position(state, mk, si, stake, p, extra={
             "family": f"explore_{src}", "explore": True, "audit": "NONE",
@@ -1331,13 +1353,13 @@ def _report_books_and_lab(state):
     sim = state.get("sim", {})
     if sim:
         out += ["", "**Laboratoire contrefactuel** (1$ par marché résolu, premier instantané, jusqu'au règlement; "
-                "✔ = n≥%d, ROI≥%.0f%%, t≥%.1f)" % (SIM_MIN_N, SIM_MIN_ROI * 100, SIM_MIN_T),
+                "✔ VALIDÉ = n≥%d, ROI≥%.0f%%, t≥%.1f; ⚡ SIGNAL = ROI≥15%%, n≥5, edge≥0.12)" % (SIM_MIN_N, SIM_MIN_ROI * 100, SIM_MIN_T),
                 "", "| Source | Edge ≥ | n | Réussite | ROI | t | |", "|---|---|---|---|---|---|---|"]
         for key in sorted(sim):
             name, thr = key.rsplit("|", 1)
             n, wr, roi, t = sim_stats(sim[key])
             ok = n >= SIM_MIN_N and roi >= SIM_MIN_ROI and t is not None and t >= SIM_MIN_T
-            out.append(f"| {name} | {thr} | {n} | {wr:.0%} | {roi:+.1%} | {'n/a' if t is None else format(t, '.1f')} | {'✔' if ok else ''} |")
+            out.append(f"| {name} | {thr} | {n} | {wr:.0%} | {roi:+.1%} | {'n/a' if t is None else format(t, '.1f')} | {sbr.sim_badge(name, thr, n, roi, t, ok, SIM_MIN_N, SIM_MIN_T)} |")
     return out
 
 
