@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.5640000000000001,
+   "mark": 0.5549999999999999,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -55,7 +55,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.10199999999999998,
-   "mark": 0.905,
+   "mark": 0.89,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -95,7 +95,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.08199999999999996,
-   "mark": 0.923,
+   "mark": 0.916,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -115,7 +115,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5372080863900855,
    "edge": 0.21779191360991446,
-   "mark": 0.20999999999999996,
+   "mark": 0.21999999999999997,
    "why": "Pari coh\u00e9rent avec une liquidit\u00e9 suffisante et un edge fond\u00e9. Pas d'aberration r\u00e9glementaire ou de source d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -136,7 +136,7 @@
    "opened": "2026-12-06",
    "p_final": 0.3121400929241815,
    "edge": 0.15885990707581843,
-   "mark": 0.959,
+   "mark": 0.956,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de r\u00e9solution via Arkham sont claires, la liquidit\u00e9 est bonne et l'horizon temporel est valide. Aucun signal aberrant d\u00e9tect\u00e9.",
    "family": "generic",
    "audit": "APPROVE",
@@ -237,7 +237,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.5429999999999999,
+   "mark": 0.521,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -258,7 +258,7 @@
    "opened": "2026-12-06",
    "p_final": 0.42,
    "edge": 0.08500000000000008,
-   "mark": 0.47,
+   "mark": 0.48,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -298,7 +298,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.904,
+   "mark": 0.906,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -359,7 +359,7 @@
    "opened": "2026-12-07",
    "p_final": 0.29588273496014944,
    "edge": 0.17088273496014944,
-   "mark": 0.011,
+   "mark": 0.005,
    "family": "explore_weather",
    "explore": true,
    "audit": "NONE",
@@ -9756,6 +9756,28 @@
    "spread": 0.060000000000000005,
    "dl": -0.04244110280164966,
    "ev": "1509856"
+  },
+  "7431446": {
+   "ts": 1796652063.70916,
+   "p_mkt": 0.295,
+   "stat": 0.3527574420076903,
+   "ml": 0.3973476141925274,
+   "gemini": 0.42,
+   "final": 0.3242934249057512,
+   "x": {
+    "logit_p": -0.871222446472449,
+    "chg_1d": -0.010000000000000009,
+    "chg_7d": 0.04999999999999999,
+    "std_7d": 0.020482887877820107,
+    "log_days": 0.8105781531131643
+   },
+   "wspec": null,
+   "ask": 0.3,
+   "bid": 0.29,
+   "liq": 122253.1261,
+   "spread": 0.010000000000000009,
+   "dl": 1.2492079974434993,
+   "ev": "1475122"
   }
  },
  "cooldown": {
@@ -10776,6 +10798,12 @@
   {
    "date": "2026-12-07",
    "equity": 938.0,
+   "cash": 807.5,
+   "open": 18
+  },
+  {
+   "date": "2026-12-07",
+   "equity": 937.03,
    "cash": 807.5,
    "open": 18
   }
@@ -15659,6 +15687,12 @@
    "p": 0.5,
    "conf": "low",
    "q": "Will the average Ornn B200 rental price in December 2026 be above $9.40?"
+  },
+  "7431446": {
+   "date": "2026-12-07",
+   "p": 0.42,
+   "conf": "medium",
+   "q": "Will Manchester City FC win on 2026-12-08?"
   }
  },
  "model_info": {
@@ -16863,7 +16897,7 @@
    }
   },
   "2026-12-07": {
-   "equity": 938.0,
+   "equity": 937.03,
    "skill": {
     "stat": null,
     "ml": null,
