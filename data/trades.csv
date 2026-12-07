@@ -89,3 +89,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-06T20:01:17+00:00,open,7458436,Will Real Madrid CF win on 2026-12-09?,YES,5.7971,0.345,,0.42,0.075
 2026-12-06T21:48:26+00:00,open,4713962,"Russia military action against an EU country by December 31, 2026?",NO,12.9404,0.721,,0.1946,0.0844
 2026-12-06T22:00:57+00:00,open,7572001,Will the highest temperature in New York City be between 52-53°F on December 6?,NO,3.1496,0.635,,0.1294,0.2356
+2026-12-07T04:01:15+00:00,open,7596251,Will the highest temperature in Warsaw be 2°C on December 7?,YES,11.4286,0.175,,0.3189,0.1439
