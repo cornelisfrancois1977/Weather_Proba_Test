@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.595,
+   "mark": 0.604,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -55,7 +55,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.10199999999999998,
-   "mark": 0.9,
+   "mark": 0.894,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -95,7 +95,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.08199999999999996,
-   "mark": 0.916,
+   "mark": 0.921,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -197,7 +197,7 @@
    "opened": "2026-12-06",
    "p_final": 0.05,
    "edge": 0.06499999999999995,
-   "mark": 0.89,
+   "mark": 0.87,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -237,7 +237,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.581,
+   "mark": 0.591,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -258,7 +258,7 @@
    "opened": "2026-12-06",
    "p_final": 0.42,
    "edge": 0.08500000000000008,
-   "mark": 0.49,
+   "mark": 0.5,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -298,7 +298,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.9,
+   "mark": 0.899,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -319,7 +319,7 @@
    "opened": "2026-12-07",
    "p_final": 0.31887884324565763,
    "edge": 0.1438788432456576,
-   "mark": 0.006,
+   "mark": 0.005,
    "family": "explore_weather",
    "explore": true,
    "audit": "NONE",
@@ -339,7 +339,7 @@
    "opened": "2026-12-07",
    "p_final": 0.05,
    "edge": 0.16499999999999992,
-   "mark": 0.77,
+   "mark": 0.78,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -359,7 +359,7 @@
    "opened": "2026-12-07",
    "p_final": 0.29588273496014944,
    "edge": 0.17088273496014944,
-   "mark": 0.001,
+   "mark": 0.01,
    "family": "explore_weather",
    "explore": true,
    "audit": "NONE",
@@ -3454,33 +3454,6 @@
    "dl": 0.24933455678323904,
    "ev": "1509758"
   },
-  "7596612": {
-   "ts": 1796623251.512604,
-   "p_mkt": 0.9985,
-   "weather": 0.3157053736864469,
-   "weather_raw": 0.3157053736864469,
-   "weather_ml": null,
-   "gemini": null,
-   "final": 0.9984999999999999,
-   "x": null,
-   "wspec": {
-    "city": "shanghai",
-    "icao": "ZSPD",
-    "unit": "C",
-    "date": "2026-12-07",
-    "lo": 25,
-    "hi": 25,
-    "mu_c": 24.46666666666667,
-    "lead": 0,
-    "sigma_c": 1.228565191014066
-   },
-   "ask": 0.999,
-   "bid": 0.998,
-   "liq": 1298.88764,
-   "spread": 0.0010000000000000009,
-   "dl": 0.24933455147125103,
-   "ev": "1509807"
-  },
   "7596510": {
    "ts": 1796626852.250907,
    "p_mkt": 0.0005,
@@ -5533,33 +5506,6 @@
    "dl": 0.16600658579832978,
    "ev": "1509810"
   },
-  "7596654": {
-   "ts": 1796630449.849802,
-   "p_mkt": 0.998,
-   "weather": 0.2890082806742502,
-   "weather_raw": 0.2890082806742502,
-   "weather_ml": null,
-   "gemini": null,
-   "final": 0.9980000000000001,
-   "x": null,
-   "wspec": {
-    "city": "taipei",
-    "icao": "RCSS",
-    "unit": "C",
-    "date": "2026-12-07",
-    "lo": 32,
-    "hi": 32,
-    "mu_c": 30.666666666666668,
-    "lead": 0,
-    "sigma_c": 1.1545534137825622
-   },
-   "ask": 0.999,
-   "bid": 0.997,
-   "liq": 1100.38626,
-   "spread": 0.0020000000000000018,
-   "dl": 0.16600658404054466,
-   "ev": "1509811"
-  },
   "7596545": {
    "ts": 1796634061.226679,
    "p_mkt": 0.917,
@@ -5586,33 +5532,6 @@
    "spread": 0.03200000000000003,
    "dl": 0.12420241324162042,
    "ev": "1509792"
-  },
-  "7596679": {
-   "ts": 1796634061.226679,
-   "p_mkt": 0.9795,
-   "weather": 0.14785980461808756,
-   "weather_raw": 0.14785980461808756,
-   "weather_ml": null,
-   "gemini": null,
-   "final": 0.9795,
-   "x": null,
-   "wspec": {
-    "city": "beijing",
-    "icao": "ZBAA",
-    "unit": "C",
-    "date": "2026-12-07",
-    "lo": 2,
-    "hi": 2,
-    "mu_c": 2.9333333333333336,
-    "lead": 0,
-    "sigma_c": 1.0885648229096854
-   },
-   "ask": 0.989,
-   "bid": 0.97,
-   "liq": 736.3187,
-   "spread": 0.019000000000000017,
-   "dl": 0.12420237373974588,
-   "ev": "1509818"
   },
   "7596726": {
    "ts": 1796637660.041198,
@@ -8859,6 +8778,12 @@
    "equity": 940.66,
    "cash": 807.5,
    "open": 18
+  },
+  {
+   "date": "2026-12-07",
+   "equity": 941.5,
+   "cash": 807.5,
+   "open": 18
   }
  ],
  "eval": {
@@ -8876,18 +8801,6 @@
   ],
   "gemini": [],
   "final": [
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    0.0036,
-    0.0036
-   ],
    [
     1e-06,
     0.0
@@ -10875,24 +10788,21 @@
    [
     1e-06,
     0.0
+   ],
+   [
+    2e-06,
+    2e-06
+   ],
+   [
+    4e-06,
+    4e-06
+   ],
+   [
+    0.00042,
+    0.00042
    ]
   ],
   "weather": [
-   [
-    0.003942,
-    0.0,
-    0
-   ],
-   [
-    0.617196,
-    0.0,
-    0
-   ],
-   [
-    0.081063,
-    0.0036,
-    0
-   ],
    [
     2.5e-05,
     0.0,
@@ -13377,6 +13287,21 @@
     0.000849,
     0.0,
     0
+   ],
+   [
+    0.468259,
+    2e-06,
+    0
+   ],
+   [
+    0.505509,
+    4e-06,
+    0
+   ],
+   [
+    0.726143,
+    0.00042,
+    0
    ]
   ]
  },
@@ -14950,11 +14875,11 @@
    }
   },
   "2026-12-07": {
-   "equity": 940.66,
+   "equity": 941.5,
    "skill": {
     "stat": null,
     "ml": null,
-    "weather": -3.5599,
+    "weather": -3.7128,
     "gemini": null,
     "final": -0.001
    },
@@ -14975,7 +14900,7 @@
  },
  "last_email_ts": 1796598072.688736,
  "last_email_date": "2026-12-06",
- "weather_events": 316,
+ "weather_events": 319,
  "weather_cal": {
   "LEMD": [
    [
@@ -15341,6 +15266,10 @@
    [
     1.1,
     1.2
+   ],
+   [
+    1.333,
+    1.2
    ]
   ],
   "CYYZ": [
@@ -15520,6 +15449,10 @@
    ],
    [
     1.9,
+    1.2
+   ],
+   [
+    0.533,
     1.2
    ]
   ],
@@ -15862,6 +15795,10 @@
    ],
    [
     0.1,
+    1.2
+   ],
+   [
+    -0.933,
     1.2
    ]
   ],
@@ -17372,10 +17309,10 @@
  },
  "fam_ml": {
   "weather": {
-   "n": 478,
+   "n": 481,
    "n_dates": 4,
    "active": false,
-   "reason": "donn\u00e9es insuffisantes (478/150 lignes, 4/8 dates)",
+   "reason": "donn\u00e9es insuffisantes (481/150 lignes, 4/8 dates)",
    "b_raw": null,
    "b_ml": null,
    "b_mkt": null
