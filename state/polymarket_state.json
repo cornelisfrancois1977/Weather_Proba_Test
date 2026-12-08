@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.647,
+   "mark": 0.641,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -34,7 +34,7 @@
    "opened": "2026-12-05",
    "p_final": 0.1661713885636534,
    "edge": 0.06482861143634655,
-   "mark": 0.723,
+   "mark": 0.727,
    "why": "Pari coh\u00e9rent. Le prix implicite int\u00e8gre une probabilit\u00e9 excessive pour un outsider politique local, l'edge est modeste et la liquidit\u00e9 suffisante pour ce test en paper trading.",
    "family": "generic",
    "audit": "APPROVE",
@@ -95,7 +95,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.08199999999999996,
-   "mark": 0.935,
+   "mark": 0.9359999999999999,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -237,7 +237,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.637,
+   "mark": 0.636,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -258,7 +258,7 @@
    "opened": "2026-12-06",
    "p_final": 0.42,
    "edge": 0.08500000000000008,
-   "mark": 0.5,
+   "mark": 0.78,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -298,7 +298,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.923,
+   "mark": 0.918,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -359,7 +359,7 @@
    "opened": "2026-12-08",
    "p_final": 0.2668947879916672,
    "edge": 0.19810521200833275,
-   "mark": 0.7,
+   "mark": 0.09599999999999997,
    "family": "explore_weather",
    "explore": true,
    "audit": "NONE",
@@ -379,7 +379,7 @@
    "opened": "2026-12-08",
    "p_final": 0.4604894745289895,
    "edge": 0.08051052547101056,
-   "mark": 0.45899999999999996,
+   "mark": 0.401,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -7143,31 +7143,6 @@
    "dl": -0.20915907248854637,
    "ev": "1515426"
   },
-  "7626418": {
-   "ts": 1796749263.006008,
-   "p_mkt": 0.9995,
-   "weather": 0.3412056339357108,
-   "gemini": null,
-   "final": 0.9989999999999999,
-   "x": null,
-   "wspec": {
-    "city": "karachi",
-    "icao": "OPKC",
-    "unit": "C",
-    "date": "2026-12-08",
-    "lo": 28,
-    "hi": 28,
-    "mu_c": 28.133333333333336,
-    "lead": 0,
-    "sigma_c": 1.008132823633604
-   },
-   "ask": 1.0,
-   "bid": 0.999,
-   "liq": 1801.7847,
-   "spread": 0.0010000000000000009,
-   "dl": -0.20915907466301212,
-   "ev": "1515443"
-  },
   "7626281": {
    "ts": 1796752858.568058,
    "p_mkt": 0.892,
@@ -8444,6 +8419,12 @@
    "equity": 944.82,
    "cash": 801.5,
    "open": 19
+  },
+  {
+   "date": "2026-12-08",
+   "equity": 943.21,
+   "cash": 801.5,
+   "open": 19
   }
  ],
  "eval": {
@@ -8469,10 +8450,6 @@
   ],
   "gemini": [],
   "final": [
-   [
-    4e-06,
-    4e-06
-   ],
    [
     1e-06,
     0.0
@@ -10468,14 +10445,13 @@
    [
     1e-06,
     0.0
+   ],
+   [
+    1e-06,
+    0.0
    ]
   ],
   "weather": [
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
    [
     2.5e-05,
     4e-06,
@@ -12970,6 +12946,11 @@
     2.5e-05,
     0.0,
     0
+   ],
+   [
+    0.43401,
+    0.0,
+    0
    ]
   ]
  },
@@ -14668,11 +14649,11 @@
    }
   },
   "2026-12-08": {
-   "equity": 944.82,
+   "equity": 943.21,
    "skill": {
     "stat": null,
     "ml": null,
-    "weather": -2.9669,
+    "weather": -3.0224,
     "gemini": null,
     "final": -0.0
    },
@@ -14693,7 +14674,7 @@
  },
  "last_email_ts": 1796684463.065162,
  "last_email_date": "2026-12-07",
- "weather_events": 366,
+ "weather_events": 367,
  "weather_cal": {
   "LEMD": [
    [
@@ -15964,6 +15945,10 @@
    ],
    [
     0.833,
+    1.2
+   ],
+   [
+    -0.133,
     1.2
    ]
   ],
@@ -18131,7 +18116,7 @@
    "probs:OK": 6,
    "probs_mkts:N": 96,
    "audit:REJECT": 1,
-   "probs:CACHE": 32
+   "probs:CACHE": 65
   }
  },
  "versions": {
