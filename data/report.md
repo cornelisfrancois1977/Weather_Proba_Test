@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-08 00:02 UTC
+## Polymarket paper — 2026-12-08 01:01 UTC
 
-Equity $942.72 (départ $1,000, -5.7%) | cash $807.50 | 16 paris ouverts | exposition $103.95
+Equity $939.04 (départ $1,000, -6.1%) | cash $807.50 | 16 paris ouverts | exposition $103.95
 Paris clos: 40 | taux de réussite 35% | ROI sur mises -22.1%
 
 **Poids appris:** stat 0%, ml 0%, gemini 25% (le prix garde 75%)
@@ -50,11 +50,11 @@ Exploration ouverte: 10 paris, $20.00 exposés
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will James Talarico be TIME Person of the Year 2026? | NO | $18.29 | 0.77 | $16.63 | 12-31 | Pari cohérent. Le prix implicite intègre une probabilité excessive pour un outsider politique local, l'edge est modeste et la liquidité suffisante pour ce test en paper trading. |
-| Will Satoshi move any Bitcoin in 2026? | NO | $18.23 | 0.53 | $33.26 | 01-01 | Pari cohérent. Les règles de résolution via Arkham sont claires, la liquidité est bonne et l'horizon temporel est valide. Aucun signal aberrant détecté. |
-| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $22.66 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
-| Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $23.04 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
-| Russia military action against an EU country by December 31, 2026? | NO | $9.33 | 0.72 | $11.58 | 01-01 | Pari cohérent. Les règles définissent précisément les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidité et l'horizon. Pas de doublon. |
+| Will James Talarico be TIME Person of the Year 2026? | NO | $18.29 | 0.77 | $17.05 | 12-31 | Pari cohérent. Le prix implicite intègre une probabilité excessive pour un outsider politique local, l'edge est modeste et la liquidité suffisante pour ce test en paper trading. |
+| Will Satoshi move any Bitcoin in 2026? | NO | $18.23 | 0.53 | $33.29 | 01-01 | Pari cohérent. Les règles de résolution via Arkham sont claires, la liquidité est bonne et l'horizon temporel est valide. Aucun signal aberrant détecté. |
+| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $20.54 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
+| Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $21.10 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
+| Russia military action against an EU country by December 31, 2026? | NO | $9.33 | 0.72 | $11.52 | 01-01 | Pari cohérent. Les règles définissent précisément les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidité et l'horizon. Pas de doublon. |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | NO | $8.93 | 0.24 | $8.38 | 01-08 | Pari cohérent avec une liquidité suffisante et un edge fondé. Pas d'aberration réglementaire ou de source détectée. |
 | Jensen Huang announced resignation or removal again by December 31, 2026? | NO | $2.00 | 0.85 | $2.12 | 01-01 | exploration gemini edge +0.102 |
 | Will FUT Win the PGL Major Singapore 2026? | NO | $2.00 | 0.86 | $1.97 | 12-15 | exploration gemini edge +0.086 |
