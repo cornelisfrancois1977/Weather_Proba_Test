@@ -87,14 +87,14 @@ FEE = 0.0                      # frais par part; la plupart des marchés n'en on
 # Décision et risque
 EDGE_MIN = float(os.environ.get("EDGE_MIN", str(PROFILE.min_main_edge)))   # 0.08: la zone 0.03-0.10 était bruitée / perdante en réalisé
 EDGE_SUSPECT = float(os.environ.get("EDGE_SUSPECT", str(PROFILE.max_main_edge)))   # livre principal: un edge > 15 pts est presque toujours une erreur de parsing/modèle (les très forts edges météo L0 vont à la poche signal de l'exploration)
-EXIT_MARGIN = 0.03             # vend si la valeur estimée de la position < prix de sortie - marge
+EXIT_MARGIN = 0.08             # vend si la valeur estimée de la position < prix de sortie - marge
 KELLY_FRAC = 0.25
 MAX_POS_FRAC = 0.02            # par pari
 MAX_EVENT_FRAC = 0.05          # par événement (marchés corrélés)
 MAX_TOTAL_FRAC = 0.50          # exposition totale
 MAX_OPEN = 40
 MAX_NEW_PER_CYCLE = 8
-MIN_BET = 5.0
+MIN_BET = float(os.environ.get("MIN_BET", "2.0"))   # aligné sur le bot 2: avec 5.0, les paliers T0/T1 donnaient la même mise
 
 # --- Laboratoire contrefactuel (SIM) + livre d'exploration (EXPLORE) ---
 # SIM: à chaque résolution, rejoue le PREMIER instantané du marché avec chaque source et chaque seuil d'edge (sans argent):
@@ -126,6 +126,7 @@ SKILL_FULL = 0.03              # skill pour lequel le poids d'une source atteint
 W_STAT, W_ML_MAX, W_GEM_MAX = 0.35, 0.5, 0.5
 W_TOTAL_MAX = 0.70             # le prix du marché garde toujours >= 30% du poids
 EVAL_KEEP = 500
+LEGACY_BROKEN_SKILL = -0.10    # comme le bot 2: skill live < -10% sur >= LIVE_MIN_N => poids 0 au livre principal
 
 # Gemini
 GEMINI_MODE = os.environ.get("GEMINI_MODE", "blend")
@@ -639,7 +640,7 @@ def source_weights(state, models):
     if GEMINI_MODE == "blend":
         sk, n = live_skill(state, "gemini")
         if n < LIVE_MIN_N:
-            w["gemini"] = 0.25
+            w["gemini"] = 0.0          # pas de preuve = pas de poids (avant: 0.25 figé tant que n<LIVE_MIN_N)
         elif sk is not None and sk > 0:
             w["gemini"] = W_GEM_MAX * min(1.0, sk / SKILL_FULL)
     tot = sum(w.values())
@@ -652,6 +653,9 @@ def weather_weights(state):
     """Exploration à poids fixe tant que < LIVE_MIN_N événements météo sont résolus (paper trading uniquement),
     puis poids proportionnel au skill LIVE de la source météo contre le prix; zéro si elle ne le bat pas."""
     if state.get("weather_events", 0) < LIVE_MIN_N:
+        leg_sk, leg_n = live_skill(state, "weather")
+        if leg_n >= LIVE_MIN_N and leg_sk is not None and leg_sk < LEGACY_BROKEN_SKILL:
+            return {"weather": 0.0}            # source nettement battue par le prix: pas de livre principal (l'exploration continue)
         return {"weather": WEATHER_EXPLORE_W}
     sk, _ = live_skill(state, "weather")
     if sk is None or sk <= 0:
@@ -1139,7 +1143,12 @@ def run_cycle():
         if si[3] > EDGE_SUSPECT:
             print(f"[SKIP-EDGE] {mk['q'][:60]} | edge {si[3]:+.3f} > {EDGE_SUSPECT}: probable erreur de parsing/modèle")
             continue
-        ranked.append((si[3], mid, si))
+        _wr = scored[mid].get("wspec")
+        _fr = "weather" if mid in wspec else "generic"
+        _rk = sbr.rank_key(state, _fr, _wr, sbr.candidate_features(_fr, si, mk, _wr), si[3], mk.get("spread"), niche_found)
+        if _rk is None:
+            continue                                   # zone à éviter
+        ranked.append((_rk, mid, si))                  # tri par valeur (preuve, ROI rétréci), plus par edge brut
     audits = 0
     for _, mid, si in sorted(ranked, reverse=True):
         if opened >= MAX_NEW_PER_CYCLE or len(state["positions"]) >= MAX_OPEN:
@@ -1169,7 +1178,7 @@ def run_cycle():
         if tier < 0:
             print(f"[SKIP-NICHE] {mk['q'][:60]} | zone à éviter: {tier_why}")
             continue
-        tier_cap = {0: max(MIN_BET, PROFILE.max_explore_stake), 1: max(MIN_BET, 0.005 * equity)}.get(tier)   # la mise suit la preuve
+        tier_cap = sbr.tier_stake_cap(tier, equity, PROFILE)   # la mise suit la preuve (T1 > T0 pour tous les bots)
         if tier_cap is not None and stake > tier_cap:
             stake = round(tier_cap, 2)
         wts = w_weights if is_w else weights
