@@ -93,3 +93,5 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-07T05:01:10+00:00,open,6364436,Government shutdown by December 12?,NO,2.5478,0.785,,0.05,0.165
 2026-12-07T07:00:56+00:00,settle,7572001,Will the highest temperature in New York City be between 52-53°F on December 6?,NO,3.1496,1.0,1.1496,,
 2026-12-07T07:01:05+00:00,open,7596471,Will the highest temperature in Paris be 3°C on December 7?,YES,16.0,0.125,,0.2959,0.1709
+2026-12-08T00:01:00+00:00,settle,7596251,Will the highest temperature in Warsaw be 2°C on December 7?,YES,11.4286,0.0,-2.0,,
+2026-12-08T00:01:00+00:00,settle,7596471,Will the highest temperature in Paris be 3°C on December 7?,YES,16.0,0.0,-2.0,,
