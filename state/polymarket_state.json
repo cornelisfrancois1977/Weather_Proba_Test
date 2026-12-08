@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.636,
+   "mark": 0.5840000000000001,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -34,7 +34,7 @@
    "opened": "2026-12-05",
    "p_final": 0.1661713885636534,
    "edge": 0.06482861143634655,
-   "mark": 0.73,
+   "mark": 0.736,
    "why": "Pari coh\u00e9rent. Le prix implicite int\u00e8gre une probabilit\u00e9 excessive pour un outsider politique local, l'edge est modeste et la liquidit\u00e9 suffisante pour ce test en paper trading.",
    "family": "generic",
    "audit": "APPROVE",
@@ -55,7 +55,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.10199999999999998,
-   "mark": 0.885,
+   "mark": 0.894,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -95,7 +95,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.08199999999999996,
-   "mark": 0.933,
+   "mark": 0.9319999999999999,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -115,7 +115,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5372080863900855,
    "edge": 0.21779191360991446,
-   "mark": 0.21999999999999997,
+   "mark": 0.22999999999999998,
    "why": "Pari coh\u00e9rent avec une liquidit\u00e9 suffisante et un edge fond\u00e9. Pas d'aberration r\u00e9glementaire ou de source d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5,
    "edge": 0.07499999999999996,
-   "mark": 0.42000000000000004,
+   "mark": 0.41000000000000003,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -237,7 +237,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.634,
+   "mark": 0.593,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -258,7 +258,7 @@
    "opened": "2026-12-06",
    "p_final": 0.42,
    "edge": 0.08500000000000008,
-   "mark": 0.51,
+   "mark": 0.5,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -298,7 +298,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.92,
+   "mark": 0.925,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -359,7 +359,7 @@
    "opened": "2026-12-08",
    "p_final": 0.2668947879916672,
    "edge": 0.19810521200833275,
-   "mark": 0.5800000000000001,
+   "mark": 0.5900000000000001,
    "family": "explore_weather",
    "explore": true,
    "audit": "NONE",
@@ -9647,7 +9647,8 @@
   "7538657": "2026-12-07",
   "678414": "2026-12-06",
   "678416": "2026-12-06",
-  "1144471": "2026-12-06"
+  "1144471": "2026-12-06",
+  "7107375": "2026-12-09"
  },
  "equity_log": [
   {
@@ -10817,6 +10818,12 @@
   {
    "date": "2026-12-08",
    "equity": 943.29,
+   "cash": 803.5,
+   "open": 18
+  },
+  {
+   "date": "2026-12-08",
+   "equity": 940.4,
    "cash": 803.5,
    "open": 18
   }
@@ -15402,8 +15409,8 @@
    "q": "Will Abdul El-Sayed be TIME Person of the Year 2026?"
   },
   "7494884": {
-   "date": "2026-12-05",
-   "p": 0.05,
+   "date": "2026-12-08",
+   "p": 0.98,
    "conf": "high",
    "q": "Will Bitcoin reach $62,500 in December?"
   },
@@ -16699,6 +16706,18 @@
    "edge": 0.1981,
    "comment": "exploration weather edge +0.198",
    "family": "explore_weather"
+  },
+  {
+   "ts": 1796742273.299186,
+   "kind": "veto",
+   "id": "7107375",
+   "q": "David Lisnard French presidential odds leader on December 31?",
+   "side": "NO",
+   "stake": 9.4,
+   "price": 0.574,
+   "edge": 0.1361,
+   "comment": "D\u00e9pendance excessive au mod\u00e8le Gemini (poids 0.25) avec des probabilit\u00e9s extr\u00eames et divergentes (0.05 vs 0.60), cr\u00e9ant un faux signal d'edge non cr\u00e9dible.",
+   "family": "generic"
   }
  ],
  "vetoes_open": {
@@ -16725,6 +16744,12 @@
    "cost": 0.5690000000000001,
    "q": "Will Satoshi move any Bitcoin in 2026?",
    "date": "2026-12-05"
+  },
+  "7107375": {
+   "side": "NO",
+   "cost": 0.574,
+   "q": "David Lisnard French presidential odds leader on December 31?",
+   "date": "2026-12-08"
   }
  },
  "veto_results": [
@@ -16997,7 +17022,7 @@
    }
   },
   "2026-12-08": {
-   "equity": 943.29,
+   "equity": 940.4,
    "skill": {
     "stat": null,
     "ml": null,
@@ -20282,5 +20307,12 @@
    "b_mkt": null
   }
  },
- "quarantine": {}
+ "quarantine": {},
+ "gemini_usage": {
+  "2026-12-08": {
+   "probs:OK": 1,
+   "probs_mkts:N": 16,
+   "audit:REJECT": 1
+  }
+ }
 }
