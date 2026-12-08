@@ -97,3 +97,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-08T00:01:00+00:00,settle,7596471,Will the highest temperature in Paris be 3°C on December 7?,YES,16.0,0.0,-2.0,,
 2026-12-08T04:01:08+00:00,open,7625680,Will the highest temperature in Warsaw be 2°C on December 8?,YES,19.0476,0.105,,0.2556,0.1506
 2026-12-08T06:01:00+00:00,open,7625995,Will the highest temperature in Paris be 4°C on December 8?,NO,3.7383,0.535,,0.2669,0.1981
+2026-12-08T20:01:07+00:00,open,7107374,Marine Le Pen French presidential odds leader on December 31?,NO,4.3573,0.459,,0.4605,0.0805
