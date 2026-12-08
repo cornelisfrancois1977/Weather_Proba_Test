@@ -50,7 +50,7 @@ class BotProfile:
     q_probation_stake: float = 2.0       # mise plafonnée sous probation
 
 
-BOT_1_PROFILE = BotProfile("bot1_weather_generic", 1000.0, weather_signal_edge=0.12, weather_signal_max_edge=0.25)
+BOT_1_PROFILE = BotProfile("bot1_weather_generic", 1000.0, weather_signal_edge=0.25, weather_signal_max_edge=0.35)
 BOT_2_PROFILE = BotProfile("bot2_multifamily", 1000.0)
 BOT_3_PROFILE = BotProfile("bot3_niches_intraday", 5000.0, max_explore_stake=10.0)
 
