@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-09 01:01 UTC
+## Polymarket paper — 2026-12-09 02:01 UTC
 
-Equity $944.20 (départ $1,000, -5.6%) | cash $805.54 | 16 paris ouverts | exposition $103.95
+Equity $944.51 (départ $1,000, -5.5%) | cash $805.54 | 16 paris ouverts | exposition $103.95
 Paris clos: 43 | taux de réussite 35% | ROI sur mises -22.3%
 
 **Poids appris:** stat 0%, ml 0%, gemini 0% (le prix garde 100%)
@@ -63,11 +63,11 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will James Talarico be TIME Person of the Year 2026? | NO | $18.29 | 0.77 | $17.81 | 12-31 | Pari cohérent. Le prix implicite intègre une probabilité excessive pour un outsider politique local, l'edge est modeste et la liquidité suffisante pour ce test en paper trading. |
-| Will Satoshi move any Bitcoin in 2026? | NO | $18.23 | 0.53 | $33.53 | 01-01 | Pari cohérent. Les règles de résolution via Arkham sont claires, la liquidité est bonne et l'horizon temporel est valide. Aucun signal aberrant détecté. |
-| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $23.78 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
-| Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $23.48 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
-| Russia military action against an EU country by December 31, 2026? | NO | $9.33 | 0.72 | $11.91 | 01-01 | Pari cohérent. Les règles définissent précisément les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidité et l'horizon. Pas de doublon. |
+| Will James Talarico be TIME Person of the Year 2026? | NO | $18.29 | 0.77 | $17.67 | 12-31 | Pari cohérent. Le prix implicite intègre une probabilité excessive pour un outsider politique local, l'edge est modeste et la liquidité suffisante pour ce test en paper trading. |
+| Will Satoshi move any Bitcoin in 2026? | NO | $18.23 | 0.53 | $33.39 | 01-01 | Pari cohérent. Les règles de résolution via Arkham sont claires, la liquidité est bonne et l'horizon temporel est valide. Aucun signal aberrant détecté. |
+| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $24.27 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
+| Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $23.70 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
+| Russia military action against an EU country by December 31, 2026? | NO | $9.33 | 0.72 | $11.92 | 01-01 | Pari cohérent. Les règles définissent précisément les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidité et l'horizon. Pas de doublon. |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | NO | $8.93 | 0.24 | $8.75 | 01-08 | Pari cohérent avec une liquidité suffisante et un edge fondé. Pas d'aberration réglementaire ou de source détectée. |
 | Jensen Huang announced resignation or removal again by December 31, 2026? | NO | $2.00 | 0.85 | $2.08 | 01-01 | exploration gemini edge +0.102 |
 | Will FUT Win the PGL Major Singapore 2026? | NO | $2.00 | 0.86 | $1.97 | 12-15 | exploration gemini edge +0.086 |
@@ -77,4 +77,4 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 | Will the average Ornn H100 rental price in December 2026 be above $3.20? | NO | $2.00 | 0.89 | $1.99 | 01-01 | exploration gemini edge +0.065 |
 | Will the average Ornn B200 rental price in December 2026 be above $8.60? | NO | $2.00 | 0.43 | $1.74 | 01-01 | exploration gemini edge +0.075 |
 | Will Real Madrid CF win on 2026-12-09? | YES | $2.00 | 0.35 | $1.91 | 12-09 | exploration gemini edge +0.075 |
-| Government shutdown by December 12? | NO | $2.00 | 0.79 | $1.81 | 12-13 | exploration gemini edge +0.165 |
+| Government shutdown by December 12? | NO | $2.00 | 0.79 | $1.68 | 12-13 | exploration gemini edge +0.165 |
