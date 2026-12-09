@@ -1,12 +1,12 @@
-## Polymarket paper — 2026-12-09 15:01 UTC
+## Polymarket paper — 2026-12-09 16:01 UTC
 
-Equity $955.98 (départ $1,000, -4.4%) | cash $803.54 | 17 paris ouverts | exposition $105.95
+Equity $956.16 (départ $1,000, -4.4%) | cash $803.54 | 17 paris ouverts | exposition $105.95
 Paris clos: 43 | taux de réussite 35% | ROI sur mises -22.3%
 
 **Poids appris:** stat 0%, ml 0%, gemini 0% (le prix garde 100%)
 **Skill backtest vs prix (Brier):** {'platt': -0.0139, 'logit': -0.0168, 'hgb': -0.0759} sur 543 marchés
-**Skill LIVE vs prix (résolutions réelles):** stat: -13.9% (n=7) | ml: -13.5% (n=7) | gemini: -7.3% (n=5) | weather: -701.7% (n=500) | final: -0.2% (n=500)
-**Météo:** poids 0% | 399 événements résolus (preuve requise: 25) | biais °C / échelle sigma: LEMD -0.2/x1.33, KDAL +0.3/x0.91, LTFM -0.1/x0.77, VHHH +0.1/x0.86, MPMG +0.4/x0.87, KAUS +0.1/x0.89, OEJN +0.5/x0.76, KDEN -0.1/x0.98, SBGR -0.1/x0.75, EPWA +0.2/x0.81, FACT +0.1/x0.88, KMIA +0.6/x0.83, RCSS +0.8/x0.91, CYYZ +0.4/x0.79, LLBG +0.2/x0.88, RJTT +0.2/x0.89, KSFO +0.1/x0.77, LIMC +0.6/x0.85, ZSPD +0.5/x0.97, WSSS +0.5/x0.84, LFPB -0.1/x1.19, NZWN +1.1/x0.96, EHAM -0.1/x0.72, EDDM -1.0/x0.93, KHOU +0.3/x0.91, EFHK +0.2/x0.75, ZUUU +0.2/x1.13, SAEZ -0.0/x0.91, EGLC +0.2/x0.75, ZBAA +0.5/x0.93, KLAX +0.1/x0.78, ZUCK +0.0/x0.87, WMKK +0.2/x1.03, KORD +0.1/x0.87, RKPK +0.1/x1.33, KATL +0.1/x0.81, KSEA +0.3/x0.77, OPKC +0.3/x0.82, ZHHH -0.1/x1.11, ZSQD -0.0/x0.95, MMMX -0.0/x0.78, LTAC +0.3/x0.91, UUWW +0.1/x0.83, KLGA +0.4/x0.79, ZGSZ +0.0/x0.87, RKSI +0.2/x0.81, RPLL +0.2/x1.02, VILK +0.0/x0.77, ZGGG +0.2/x1.07
+**Skill LIVE vs prix (résolutions réelles):** stat: -13.9% (n=7) | ml: -13.5% (n=7) | gemini: -7.3% (n=5) | weather: -687.5% (n=500) | final: -0.2% (n=500)
+**Météo:** poids 0% | 401 événements résolus (preuve requise: 25) | biais °C / échelle sigma: LEMD -0.2/x1.33, KDAL +0.3/x0.91, LTFM -0.1/x0.77, VHHH +0.1/x0.86, MPMG +0.4/x0.87, KAUS +0.1/x0.89, OEJN +0.5/x0.76, KDEN -0.1/x0.98, SBGR -0.1/x0.75, EPWA +0.2/x0.81, FACT +0.1/x0.88, KMIA +0.6/x0.83, RCSS +0.8/x0.91, CYYZ +0.4/x0.79, LLBG +0.2/x0.88, RJTT +0.2/x0.89, KSFO +0.1/x0.77, LIMC +0.6/x0.85, ZSPD +0.5/x0.97, WSSS +0.5/x0.84, LFPB -0.1/x1.19, NZWN +1.1/x0.96, EHAM -0.1/x0.72, EDDM -1.0/x0.93, KHOU +0.3/x0.91, EFHK +0.2/x0.75, ZUUU +0.2/x1.13, SAEZ -0.0/x0.91, EGLC +0.2/x0.75, ZBAA +0.5/x0.93, KLAX +0.1/x0.78, ZUCK +0.0/x0.87, WMKK +0.2/x1.03, KORD +0.1/x0.87, RKPK +0.1/x1.29, KATL +0.1/x0.81, KSEA +0.3/x0.77, OPKC +0.3/x0.82, ZHHH -0.1/x1.11, ZSQD -0.0/x0.95, MMMX -0.0/x0.78, LTAC +0.3/x0.91, UUWW +0.1/x0.83, KLGA +0.4/x0.79, ZGSZ +0.0/x0.87, RKSI +0.2/x0.79, RPLL +0.2/x1.02, VILK +0.0/x0.77, ZGGG +0.2/x1.07
 
 **Livre principal:** 37 clos | réussite 35% | P&L $-85.69 | ROI -21.7%
 **Livre exploration:** 6 clos | réussite 33% | P&L $-4.81 | ROI -40.1%
@@ -32,18 +32,18 @@ Exploration ouverte: 11 paris, $22.00 exposés
 | ml | 0.08 | 1 | 0% | -100.0% | n/a |  |
 | stat | 0.02 | 6 | 17% | -66.3% | -2.0 |  |
 | stat | 0.03 | 6 | 17% | -66.3% | -2.0 |  |
-| weather_L0 | 0.02 | 118 | 35% | -20.0% | -1.3 |  |
-| weather_L0 | 0.03 | 115 | 36% | -17.9% | -1.2 |  |
-| weather_L0 | 0.05 | 106 | 34% | -17.2% | -1.0 |  |
-| weather_L0 | 0.08 | 86 | 30% | -12.8% | -0.6 |  |
+| weather_L0 | 0.02 | 119 | 34% | -20.6% | -1.4 |  |
+| weather_L0 | 0.03 | 116 | 35% | -18.6% | -1.2 |  |
+| weather_L0 | 0.05 | 107 | 34% | -17.9% | -1.1 |  |
+| weather_L0 | 0.08 | 87 | 30% | -13.8% | -0.7 |  |
 | weather_L0 | 0.12 | 69 | 29% | -15.7% | -0.7 |  |
-| weather | 0.02 | 118 | 35% | -20.0% | -1.3 |  |
-| weather | 0.03 | 115 | 36% | -17.9% | -1.2 |  |
-| weather | 0.05 | 106 | 34% | -17.2% | -1.0 |  |
-| weather | 0.08 | 86 | 30% | -12.8% | -0.6 |  |
+| weather | 0.02 | 119 | 34% | -20.6% | -1.4 |  |
+| weather | 0.03 | 116 | 35% | -18.6% | -1.2 |  |
+| weather | 0.05 | 107 | 34% | -17.9% | -1.1 |  |
+| weather | 0.08 | 87 | 30% | -13.8% | -0.7 |  |
 | weather | 0.12 | 69 | 29% | -15.7% | -0.7 |  |
 
-**Niches détectées** (labo contrefactuel, 26 cellules évaluées; ROI par $ au prix d'achat; confiance corrigée des tests multiples z=2.89; 2 moitiés chronologiques positives requises)
+**Niches détectées** (labo contrefactuel, 28 cellules évaluées; ROI par $ au prix d'achat; confiance corrigée des tests multiples z=2.91; 2 moitiés chronologiques positives requises)
 
 Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut ≥15 événements par cellule).
 
@@ -51,8 +51,8 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 | Cellule | n | ROI | Statut |
 |---|---|---|---|
-| weather|dl<1j | 31 | -59.7% | À ÉVITER |
-| weather_L0|dl<1j | 31 | -59.7% | À ÉVITER |
+| weather|dl<1j | 32 | -60.9% | À ÉVITER |
+| weather_L0|dl<1j | 32 | -60.9% | À ÉVITER |
 
 **Edge prédit vs ROI réalisé** (paris réels; ratio < 0 = le modèle voit un avantage qui n'existe pas):
 
@@ -63,10 +63,10 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will James Talarico be TIME Person of the Year 2026? | NO | $18.29 | 0.77 | $17.46 | 12-31 | Pari cohérent. Le prix implicite intègre une probabilité excessive pour un outsider politique local, l'edge est modeste et la liquidité suffisante pour ce test en paper trading. |
+| Will James Talarico be TIME Person of the Year 2026? | NO | $18.29 | 0.77 | $16.55 | 12-31 | Pari cohérent. Le prix implicite intègre une probabilité excessive pour un outsider politique local, l'edge est modeste et la liquidité suffisante pour ce test en paper trading. |
 | Will Satoshi move any Bitcoin in 2026? | NO | $18.23 | 0.53 | $33.39 | 01-01 | Pari cohérent. Les règles de résolution via Arkham sont claires, la liquidité est bonne et l'horizon temporel est valide. Aucun signal aberrant détecté. |
-| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $28.22 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
-| Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $27.79 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
+| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $28.78 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
+| Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $28.49 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
 | Russia military action against an EU country by December 31, 2026? | NO | $9.33 | 0.72 | $11.91 | 01-01 | Pari cohérent. Les règles définissent précisément les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidité et l'horizon. Pas de doublon. |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | NO | $8.93 | 0.24 | $11.30 | 01-08 | Pari cohérent avec une liquidité suffisante et un edge fondé. Pas d'aberration réglementaire ou de source détectée. |
 | Jensen Huang announced resignation or removal again by December 31, 2026? | NO | $2.00 | 0.85 | $2.09 | 01-01 | exploration gemini edge +0.102 |
@@ -75,6 +75,6 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 | Kimberly Powell announced resignation or removal by December 31, 2026? | NO | $2.00 | 0.85 | $2.04 | 01-01 | exploration gemini edge +0.095 |
 | Howard Lutnick out as Secretary of Commerce by December 31? | NO | $2.00 | 0.85 | $1.92 | 01-01 | exploration gemini edge +0.095 |
 | Will the average Ornn H100 rental price in December 2026 be above $3.20? | NO | $2.00 | 0.89 | $2.13 | 01-01 | exploration gemini edge +0.065 |
-| Will the average Ornn B200 rental price in December 2026 be above $8.60? | NO | $2.00 | 0.43 | $2.07 | 01-01 | exploration gemini edge +0.075 |
+| Will the average Ornn B200 rental price in December 2026 be above $8.60? | NO | $2.00 | 0.43 | $1.98 | 01-01 | exploration gemini edge +0.075 |
 | Will Real Madrid CF win on 2026-12-09? | YES | $2.00 | 0.35 | $1.86 | 12-09 | exploration gemini edge +0.075 |
-| Government shutdown by December 12? | NO | $2.00 | 0.79 | $1.78 | 12-13 | exploration gemini edge +0.165 |
+| Government shutdown by December 12? | NO | $2.00 | 0.79 | $1.71 | 12-13 | exploration gemini edge +0.165 |
