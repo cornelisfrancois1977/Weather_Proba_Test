@@ -1591,9 +1591,9 @@ def selftest():
     s = {"cash": 1000.0, "positions": {}}
     big = {"event": "E", "liq": 1_000_000}
     assert stake_for(s, big, ("YES", 0.50, 0.70, 0.20), 1000.0) == MAX_POS_FRAC * 1000.0
-    s["positions"] = {"x": {"cost": 48.0, "event": "E"}}
-    assert stake_for(s, big, ("YES", 0.40, 0.70, 0.30), 1000.0) == 0.0     # plafond événement (50) quasi atteint
-    assert stake_for({"cash": 3.0, "positions": {}}, big, ("YES", 0.40, 0.70, 0.30), 1000.0) == 0.0   # cash < mise minimale
+    s["positions"] = {"x": {"cost": 49.0, "event": "E"}}
+    assert stake_for(s, big, ("YES", 0.40, 0.70, 0.30), 1000.0) == 0.0     # plafond événement (50) quasi atteint (reste 1 < MIN_BET)
+    assert stake_for({"cash": MIN_BET * 0.6, "positions": {}}, big, ("YES", 0.40, 0.70, 0.30), 1000.0) == 0.0   # cash < mise minimale
 
     # règlement papier: gain, perte, sortie anticipée
     s = {"cash": 0.0, "positions": {}, "closed": []}
