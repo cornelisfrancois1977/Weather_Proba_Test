@@ -103,3 +103,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-09T00:28:09+00:00,settle,7625680,Will the highest temperature in Warsaw be 2°C on December 8?,YES,19.0476,0.0,-2.0,,
 2026-12-09T13:01:29+00:00,open,7277466,Will the average Ornn B300 rental price in December 2026 be above $11.00?,YES,6.1538,0.325,,0.5,0.175
 2026-12-09T23:01:05+00:00,settle,7458436,Will Real Madrid CF win on 2026-12-09?,YES,5.7971,1.0,3.7971,,
+2026-12-10T04:01:13+00:00,open,7673790,Will the highest temperature in Hong Kong be 23°C on December 10?,YES,18.018,0.111,,0.2855,0.1745
