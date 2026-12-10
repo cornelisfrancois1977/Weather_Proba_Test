@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-10 06:49 UTC
+## Polymarket paper — 2026-12-10 07:02 UTC
 
-Equity $954.50 (départ $1,000, -4.5%) | cash $807.33 | 17 paris ouverts | exposition $105.95
+Equity $955.66 (départ $1,000, -4.4%) | cash $807.33 | 17 paris ouverts | exposition $105.95
 Paris clos: 44 | taux de réussite 36% | ROI sur mises -21.2%
 
 **Poids appris:** stat 0%, ml 0%, gemini 25% (le prix garde 75%)
@@ -66,10 +66,10 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will James Talarico be TIME Person of the Year 2026? | NO | $18.29 | 0.77 | $16.13 | 12-31 | Pari cohérent. Le prix implicite intègre une probabilité excessive pour un outsider politique local, l'edge est modeste et la liquidité suffisante pour ce test en paper trading. |
+| Will James Talarico be TIME Person of the Year 2026? | NO | $18.29 | 0.77 | $17.62 | 12-31 | Pari cohérent. Le prix implicite intègre une probabilité excessive pour un outsider politique local, l'edge est modeste et la liquidité suffisante pour ce test en paper trading. |
 | Will Satoshi move any Bitcoin in 2026? | NO | $18.23 | 0.53 | $33.53 | 01-01 | Pari cohérent. Les règles de résolution via Arkham sont claires, la liquidité est bonne et l'horizon temporel est valide. Aucun signal aberrant détecté. |
-| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $25.80 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
-| Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $25.78 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
+| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $26.06 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
+| Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $25.85 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
 | Russia military action against an EU country by December 31, 2026? | NO | $9.33 | 0.72 | $12.06 | 01-01 | Pari cohérent. Les règles définissent précisément les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidité et l'horizon. Pas de doublon. |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | NO | $8.93 | 0.24 | $12.03 | 01-08 | Pari cohérent avec une liquidité suffisante et un edge fondé. Pas d'aberration réglementaire ou de source détectée. |
 | Jensen Huang announced resignation or removal again by December 31, 2026? | NO | $2.00 | 0.85 | $2.17 | 01-01 | exploration gemini edge +0.102 |
@@ -80,4 +80,4 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 | Will the average Ornn H100 rental price in December 2026 be above $3.20? | NO | $2.00 | 0.89 | $2.08 | 01-01 | exploration gemini edge +0.065 |
 | Will the average Ornn B200 rental price in December 2026 be above $8.60? | NO | $2.00 | 0.43 | $2.02 | 01-01 | exploration gemini edge +0.075 |
 | Government shutdown by December 12? | NO | $2.00 | 0.79 | $2.14 | 12-13 | exploration gemini edge +0.165 |
-| Marine Le Pen French presidential odds leader on December 31? | NO | $2.00 | 0.46 | $2.28 | 12-31 | exploration ml edge +0.081 |
+| Marine Le Pen French presidential odds leader on December 31? | NO | $2.00 | 0.46 | $2.27 | 12-31 | exploration ml edge +0.081 |
