@@ -1,5 +1,5 @@
 {
- "cash": 795.3347015431387,
+ "cash": 819.1188367837109,
  "bankroll0": 1000.0,
  "positions": {
   "1339768": {
@@ -13,34 +13,13 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.6839999999999999,
+   "mark": 0.706,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
    "srcs": {
     "stat": 0.6978,
     "ml": 0.7969,
-    "gemini": 0.05
-   }
-  },
-  "2363845": {
-   "side": "NO",
-   "shares": 23.78413524057217,
-   "cost": 18.29,
-   "entry_price": 0.769,
-   "q": "Will James Talarico be TIME Person of the Year 2026?",
-   "event": "528018",
-   "end_ts": 1798675200.0,
-   "opened": "2026-12-05",
-   "p_final": 0.1661713885636534,
-   "edge": 0.06482861143634655,
-   "mark": 0.999,
-   "why": "Pari coh\u00e9rent. Le prix implicite int\u00e8gre une probabilit\u00e9 excessive pour un outsider politique local, l'edge est modeste et la liquidit\u00e9 suffisante pour ce test en paper trading.",
-   "family": "generic",
-   "audit": "APPROVE",
-   "srcs": {
-    "stat": 0.2926,
-    "ml": 0.255,
     "gemini": 0.05
    }
   },
@@ -55,7 +34,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.10199999999999998,
-   "mark": 0.9359999999999999,
+   "mark": 0.9410000000000001,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -75,7 +54,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.08599999999999997,
-   "mark": 0.949,
+   "mark": 0.999,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -115,7 +94,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5372080863900855,
    "edge": 0.21779191360991446,
-   "mark": 0.39,
+   "mark": 0.37,
    "why": "Pari coh\u00e9rent avec une liquidit\u00e9 suffisante et un edge fond\u00e9. Pas d'aberration r\u00e9glementaire ou de source d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -157,7 +136,7 @@
    "opened": "2026-12-06",
    "p_final": 0.05,
    "edge": 0.09499999999999997,
-   "mark": 0.89,
+   "mark": 0.88,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -177,7 +156,7 @@
    "opened": "2026-12-06",
    "p_final": 0.05,
    "edge": 0.09499999999999997,
-   "mark": 0.85,
+   "mark": 0.86,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -197,7 +176,7 @@
    "opened": "2026-12-06",
    "p_final": 0.05,
    "edge": 0.06499999999999995,
-   "mark": 0.947,
+   "mark": 0.95,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -237,7 +216,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.688,
+   "mark": 0.7090000000000001,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -258,7 +237,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.9319999999999999,
+   "mark": 0.9339999999999999,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -279,7 +258,7 @@
    "opened": "2026-12-07",
    "p_final": 0.05,
    "edge": 0.16499999999999992,
-   "mark": 0.86,
+   "mark": 0.85,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -299,7 +278,7 @@
    "opened": "2026-12-08",
    "p_final": 0.4604894745289895,
    "edge": 0.08051052547101056,
-   "mark": 0.681,
+   "mark": 0.6639999999999999,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -362,7 +341,7 @@
    "opened": "2026-12-10",
    "p_final": 0.3713855178665438,
    "edge": 0.22361448213345625,
-   "mark": 0.997,
+   "mark": 0.995,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -383,7 +362,7 @@
    "opened": "2026-12-10",
    "p_final": 0.6516243117953994,
    "edge": 0.1933756882046006,
-   "mark": 0.6599999999999999,
+   "mark": 0.999,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -446,7 +425,7 @@
    "opened": "2026-12-10",
    "p_final": 0.2381822138580636,
    "edge": 0.1468177861419364,
-   "mark": 0.5,
+   "mark": 0.32999999999999996,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -467,7 +446,7 @@
    "opened": "2026-12-10",
    "p_final": 0.23759814783535915,
    "edge": 0.13059814783535917,
-   "mark": 0.11,
+   "mark": 0.009,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -1458,6 +1437,33 @@
    "tier": null,
    "outcome": "YES",
    "comment": "Bon coup de chance. Le mod\u00e8le sous-estimait la probabilit\u00e9 (42% vs 34.5%). Le\u00e7on : l'exploration fonctionne mais n\u00e9cessite un meilleur calibrage face aux g\u00e9ants du football."
+  },
+  {
+   "id": "2363845",
+   "q": "Will James Talarico be TIME Person of the Year 2026?",
+   "side": "NO",
+   "cost": 18.29,
+   "pnl": 5.49,
+   "kind": "settle",
+   "p_final": 0.1661713885636534,
+   "edge": 0.06482861143634655,
+   "opened": "2026-12-05",
+   "closed": "2026-12-10",
+   "ts": 1796914860.276743,
+   "family": "generic",
+   "entry": 0.769,
+   "exit": 1.0,
+   "srcs": {
+    "stat": 0.2926,
+    "ml": 0.255,
+    "gemini": 0.05
+   },
+   "why": "Pari coh\u00e9rent. Le prix implicite int\u00e8gre une probabilit\u00e9 excessive pour un outsider politique local, l'edge est modeste et la liquidit\u00e9 suffisante pour ce test en paper trading.",
+   "audit": "APPROVE",
+   "ver": null,
+   "tier": null,
+   "outcome": "NO",
+   "comment": "Bon trade. Erreur de mod\u00e8le corrig\u00e9e par le march\u00e9 : la probabilit\u00e9 accord\u00e9e \u00e0 un outsider \u00e9tait trop faible face \u00e0 la r\u00e9alit\u00e9 de la s\u00e9lection. Le\u00e7on : affiner la calibration des signaux externes pour les personnalit\u00e9s politiques locales."
   }
  ],
  "pending_eval": {
@@ -1478,24 +1484,6 @@
    "wspec": null,
    "ask": 0.132,
    "bid": 0.109
-  },
-  "6723714": {
-   "ts": 1796506622.527495,
-   "p_mkt": 0.185,
-   "stat": 0.23613201203331546,
-   "ml": 0.21447701037087893,
-   "gemini": 0.02,
-   "final": 0.11055551598858109,
-   "x": {
-    "logit_p": -1.4828322881625378,
-    "chg_1d": 0.0,
-    "chg_7d": -0.0050000000000000044,
-    "std_7d": 0.010163168797181321,
-    "log_days": 3.3071376737397977
-   },
-   "wspec": null,
-   "ask": 0.19,
-   "bid": 0.18
   },
   "678416": {
    "ts": 1796506622.527495,
@@ -1533,24 +1521,6 @@
    "ask": 0.44,
    "bid": 0.436
   },
-  "2363844": {
-   "ts": 1796506622.527495,
-   "p_mkt": 0.155,
-   "stat": 0.20232594425553457,
-   "ml": 0.17412748429292818,
-   "gemini": null,
-   "final": 0.155,
-   "x": {
-    "logit_p": -1.6959115104379272,
-    "chg_1d": 0.0,
-    "chg_7d": -0.04999999999999999,
-    "std_7d": 0.014944341180973264,
-    "log_days": 3.261905179403802
-   },
-   "wspec": null,
-   "ask": 0.16,
-   "bid": 0.15
-  },
   "1339768": {
    "ts": 1796506622.527495,
    "p_mkt": 0.6645,
@@ -1568,24 +1538,6 @@
    "wspec": null,
    "ask": 0.665,
    "bid": 0.664
-  },
-  "2363845": {
-   "ts": 1796506622.527495,
-   "p_mkt": 0.237,
-   "stat": 0.2925905284390256,
-   "ml": 0.25501710098590247,
-   "gemini": 0.05,
-   "final": 0.1661713885636534,
-   "x": {
-    "logit_p": -1.1691978901493258,
-    "chg_1d": -0.01050000000000001,
-    "chg_7d": -0.05449999999999999,
-    "std_7d": 0.02441618224775436,
-    "log_days": 3.261905179623721
-   },
-   "wspec": null,
-   "ask": 0.238,
-   "bid": 0.236
   },
   "1057916": {
    "ts": 1796506622.527495,
@@ -1640,24 +1592,6 @@
    "wspec": null,
    "ask": 0.195,
    "bid": 0.19
-  },
-  "2363842": {
-   "ts": 1796506622.527495,
-   "p_mkt": 0.062,
-   "stat": 0.0895281438843799,
-   "ml": 0.086609319475365,
-   "gemini": null,
-   "final": 0.06200000000000001,
-   "x": {
-    "logit_p": -2.716615563961133,
-    "chg_1d": -0.008999999999999994,
-    "chg_7d": 0.008,
-    "std_7d": 0.009329770367347076,
-    "log_days": 3.261905180058801
-   },
-   "wspec": null,
-   "ask": 0.063,
-   "bid": 0.061
   },
   "701503": {
    "ts": 1796506622.527495,
@@ -11468,6 +11402,12 @@
    "equity": 973.19,
    "cash": 795.33,
    "open": 23
+  },
+  {
+   "date": "2026-12-10",
+   "equity": 976.06,
+   "cash": 819.12,
+   "open": 22
   }
  ],
  "eval": {
@@ -11503,6 +11443,22 @@
    [
     0.368402,
     0.442225
+   ],
+   [
+    0.040936,
+    0.024025
+   ],
+   [
+    0.085609,
+    0.056169
+   ],
+   [
+    0.008015,
+    0.003844
+   ],
+   [
+    0.055758,
+    0.034225
    ]
   ],
   "ml": [
@@ -11537,6 +11493,22 @@
    [
     0.438011,
     0.442225
+   ],
+   [
+    0.03032,
+    0.024025
+   ],
+   [
+    0.065034,
+    0.056169
+   ],
+   [
+    0.007501,
+    0.003844
+   ],
+   [
+    0.046,
+    0.034225
    ]
   ],
   "gemini": [
@@ -11563,25 +11535,17 @@
    [
     0.3364,
     0.442225
+   ],
+   [
+    0.0025,
+    0.056169
+   ],
+   [
+    0.0004,
+    0.034225
    ]
   ],
   "final": [
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
    [
     1e-06,
     0.0
@@ -13565,6 +13529,22 @@
    [
     1e-06,
     0.0
+   ],
+   [
+    0.024025,
+    0.024025
+   ],
+   [
+    0.027613,
+    0.056169
+   ],
+   [
+    0.003844,
+    0.003844
+   ],
+   [
+    0.012223,
+    0.034225
    ]
   ],
   "weather": [
@@ -16524,13 +16504,13 @@
  },
  "model_info": {
   "skill": {
-   "platt": -0.0168,
-   "logit": -0.0191,
-   "hgb": -0.0843
+   "platt": -0.014,
+   "logit": -0.0156,
+   "hgb": -0.0793
   },
   "ml": "logit",
-  "n_rows": 1344,
-  "n_markets": 544,
+  "n_rows": 1348,
+  "n_markets": 548,
   "date": "2026-12-10"
  },
  "journal": [
@@ -17965,19 +17945,19 @@
    }
   },
   "2026-12-10": {
-   "equity": 973.19,
+   "equity": 976.06,
    "skill": {
-    "stat": -0.0591,
-    "ml": -0.0971,
+    "stat": -0.0949,
+    "ml": -0.1076,
     "weather": -7.7128,
-    "gemini": 0.0299,
-    "final": 0.007
+    "gemini": 0.0892,
+    "final": 0.0197
    },
    "n": {
-    "stat": 8,
-    "ml": 8,
+    "stat": 12,
+    "ml": 12,
     "weather": 500,
-    "gemini": 6,
+    "gemini": 8,
     "final": 500
    },
    "w": {
@@ -19917,22 +19897,22 @@
    "sq": 244.94167889748286
   },
   "final|0.02": {
-   "n": 14,
-   "w": 7,
-   "pnl": 4.538888602664223,
-   "sq": 46.74993266324877
+   "n": 16,
+   "w": 9,
+   "pnl": 5.051399931820545,
+   "sq": 46.88516229429291
   },
   "final|0.03": {
-   "n": 13,
-   "w": 6,
-   "pnl": -0.7111113973357781,
-   "sq": 19.187432663248774
+   "n": 15,
+   "w": 8,
+   "pnl": -0.19860006817945575,
+   "sq": 19.322662294292915
   },
   "final|0.05": {
-   "n": 7,
-   "w": 3,
-   "pnl": 0.2603586889301175,
-   "sq": 14.295873428924054
+   "n": 9,
+   "w": 5,
+   "pnl": 0.7728700180864398,
+   "sq": 14.431103059968192
   },
   "final|0.08": {
    "n": 5,
@@ -19947,16 +19927,16 @@
    "sq": 2.0
   },
   "stat|0.02": {
-   "n": 7,
+   "n": 10,
    "w": 2,
-   "pnl": -2.081247255160299,
-   "sq": 9.645307016046546
+   "pnl": -5.081247255160299,
+   "sq": 12.645307016046546
   },
   "stat|0.03": {
-   "n": 7,
+   "n": 10,
    "w": 2,
-   "pnl": -2.081247255160299,
-   "sq": 9.645307016046546
+   "pnl": -5.081247255160299,
+   "sq": 12.645307016046546
   },
   "ml|0.02": {
    "n": 5,
@@ -19971,28 +19951,28 @@
    "sq": 5.040812162024284
   },
   "gemini|0.02": {
-   "n": 6,
-   "w": 3,
-   "pnl": 0.8235146496016057,
-   "sq": 8.463901120354937
+   "n": 8,
+   "w": 5,
+   "pnl": 1.336025978757928,
+   "sq": 8.599130751399075
   },
   "gemini|0.03": {
-   "n": 5,
-   "w": 2,
-   "pnl": -0.08124725516029896,
-   "sq": 7.645307016046546
+   "n": 7,
+   "w": 4,
+   "pnl": 0.4312640739960234,
+   "sq": 7.780536647090686
   },
   "gemini|0.05": {
-   "n": 4,
-   "w": 2,
-   "pnl": 0.918752744839701,
-   "sq": 6.645307016046546
+   "n": 6,
+   "w": 4,
+   "pnl": 1.4312640739960234,
+   "sq": 6.780536647090686
   },
   "gemini|0.08": {
-   "n": 2,
-   "w": 1,
-   "pnl": 0.020202020202020332,
-   "sq": 2.0408121620242836
+   "n": 4,
+   "w": 3,
+   "pnl": 0.5327133493583427,
+   "sq": 2.176041793068423
   },
   "ml|0.05": {
    "n": 3,
@@ -20005,6 +19985,12 @@
    "w": 0,
    "pnl": -1.0,
    "sq": 1.0
+  },
+  "gemini|0.12": {
+   "n": 2,
+   "w": 2,
+   "pnl": 0.5125113291563224,
+   "sq": 0.13522963104413954
   }
  },
  "niche_lab": {
@@ -22791,7 +22777,10 @@
     -100,
     -100,
     -100,
-    190
+    190,
+    -100,
+    -100,
+    -100
    ],
    "e": [
     942920,
@@ -22799,7 +22788,10 @@
     0,
     802918,
     853364,
-    453927
+    453927,
+    0,
+    0,
+    0
    ]
   },
   "stat|px.50-.70": {
@@ -22819,7 +22811,10 @@
     -100,
     -100,
     -100,
-    190
+    190,
+    -100,
+    -100,
+    -100
    ],
    "e": [
     942920,
@@ -22827,7 +22822,10 @@
     0,
     802918,
     853364,
-    453927
+    453927,
+    0,
+    0,
+    0
    ]
   },
   "stat|liq>=10k": {
@@ -22928,12 +22926,16 @@
    "r": [
     -100,
     102,
-    90
+    90,
+    30,
+    21
    ],
    "e": [
     0,
     0,
-    853364
+    853364,
+    0,
+    0
    ]
   },
   "gemini|px.50-.70": {
@@ -23200,18 +23202,30 @@
   },
   "stat|px.15-.30": {
    "r": [
+    -100,
+    -100,
+    -100,
     -100
    ],
    "e": [
-    802918
+    802918,
+    0,
+    0,
+    0
    ]
   },
   "stat|YES&px.15-.30": {
    "r": [
+    -100,
+    -100,
+    -100,
     -100
    ],
    "e": [
-    802918
+    802918,
+    0,
+    0,
+    0
    ]
   },
   "weather|YES&px.30-.50": {
@@ -23228,6 +23242,76 @@
    ],
    "e": [
     463211
+   ]
+  },
+  "gemini|px>.70": {
+   "r": [
+    30,
+    21
+   ],
+   "e": [
+    0,
+    0
+   ]
+  },
+  "gemini|e.12-.25": {
+   "r": [
+    30,
+    21
+   ],
+   "e": [
+    0,
+    0
+   ]
+  },
+  "gemini|NO&px>.70": {
+   "r": [
+    30,
+    21
+   ],
+   "e": [
+    0,
+    0
+   ]
+  },
+  "final|NO": {
+   "r": [
+    30,
+    21
+   ],
+   "e": [
+    0,
+    0
+   ]
+  },
+  "final|px>.70": {
+   "r": [
+    30,
+    21
+   ],
+   "e": [
+    0,
+    0
+   ]
+  },
+  "final|e.05-.08": {
+   "r": [
+    30,
+    21
+   ],
+   "e": [
+    0,
+    0
+   ]
+  },
+  "final|NO&px>.70": {
+   "r": [
+    30,
+    21
+   ],
+   "e": [
+    0,
+    0
    ]
   }
  },
@@ -23276,8 +23360,9 @@
    "probs:ERR": 1
   },
   "2026-12-10": {
-   "probs:CACHE": 536,
-   "probs:OK": 8
+   "probs:CACHE": 567,
+   "probs:OK": 8,
+   "postmortem:OK": 1
   }
  },
  "versions": {
