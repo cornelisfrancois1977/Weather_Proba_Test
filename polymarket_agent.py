@@ -64,6 +64,11 @@ CLOB = "https://clob.polymarket.com"
 DRY_RUN = os.environ.get("DRY_RUN", "0") == "1"
 BANKROLL0 = float(os.environ.get("PAPER_BANKROLL", "1000"))
 STRATEGY_VERSION = os.environ.get("STRATEGY_VERSION", "2026-12-08-learn1")   # étiquette portée par chaque pari: permet de comparer avant/après un changement
+# Exploration = collecte de données: par défaut RIEN n'y est retiré (zones « à éviter » et quarantaine ne s'appliquent qu'au livre principal). 1 pour les activer.
+REAL_MONEY = os.environ.get("REAL_MONEY", "0") == "1"      # passer à 1 en argent réel: active les filtres d'exploration ci-dessous
+EXPLORE_ANTI_NICHE = os.environ.get("EXPLORE_ANTI_NICHE", "1" if REAL_MONEY else "0") == "1"
+EXPLORE_QUARANTINE = os.environ.get("EXPLORE_QUARANTINE", "1" if REAL_MONEY else "0") == "1"
+EXPLORE_BREAKER = os.environ.get("EXPLORE_BREAKER", "1") == "1"   # frein de sécurité: pas de nouvelles positions d'exploration si les pertes dépassent 5 % du capital sur 30 j
 PROFILE = _dc_replace(sbr.BOT_1_PROFILE, bankroll=BANKROLL0)   # règles communes: shared_bot_rules.py
 STATE_FILE = "state/polymarket_state.json"
 TRAIN_FILE = "data/train.csv"
@@ -87,14 +92,14 @@ FEE = 0.0                      # frais par part; la plupart des marchés n'en on
 # Décision et risque
 EDGE_MIN = float(os.environ.get("EDGE_MIN", str(PROFILE.min_main_edge)))   # 0.08: la zone 0.03-0.10 était bruitée / perdante en réalisé
 EDGE_SUSPECT = float(os.environ.get("EDGE_SUSPECT", str(PROFILE.max_main_edge)))   # livre principal: un edge > 15 pts est presque toujours une erreur de parsing/modèle (les très forts edges météo L0 vont à la poche signal de l'exploration)
-EXIT_MARGIN = 0.08             # vend si la valeur estimée de la position < prix de sortie - marge
+EXIT_MARGIN = 0.03             # vend si la valeur estimée de la position < prix de sortie - marge
 KELLY_FRAC = 0.25
 MAX_POS_FRAC = 0.02            # par pari
 MAX_EVENT_FRAC = 0.05          # par événement (marchés corrélés)
 MAX_TOTAL_FRAC = 0.50          # exposition totale
 MAX_OPEN = 40
 MAX_NEW_PER_CYCLE = 8
-MIN_BET = float(os.environ.get("MIN_BET", "2.0"))   # aligné sur le bot 2: avec 5.0, les paliers T0/T1 donnaient la même mise
+MIN_BET = 5.0
 
 # --- Laboratoire contrefactuel (SIM) + livre d'exploration (EXPLORE) ---
 # SIM: à chaque résolution, rejoue le PREMIER instantané du marché avec chaque source et chaque seuil d'edge (sans argent):
@@ -126,7 +131,6 @@ SKILL_FULL = 0.03              # skill pour lequel le poids d'une source atteint
 W_STAT, W_ML_MAX, W_GEM_MAX = 0.35, 0.5, 0.5
 W_TOTAL_MAX = 0.70             # le prix du marché garde toujours >= 30% du poids
 EVAL_KEEP = 500
-LEGACY_BROKEN_SKILL = -0.10    # comme le bot 2: skill live < -10% sur >= LIVE_MIN_N => poids 0 au livre principal
 
 # Gemini
 GEMINI_MODE = os.environ.get("GEMINI_MODE", "blend")
@@ -640,7 +644,7 @@ def source_weights(state, models):
     if GEMINI_MODE == "blend":
         sk, n = live_skill(state, "gemini")
         if n < LIVE_MIN_N:
-            w["gemini"] = 0.0          # pas de preuve = pas de poids (avant: 0.25 figé tant que n<LIVE_MIN_N)
+            w["gemini"] = 0.25
         elif sk is not None and sk > 0:
             w["gemini"] = W_GEM_MAX * min(1.0, sk / SKILL_FULL)
     tot = sum(w.values())
@@ -653,9 +657,6 @@ def weather_weights(state):
     """Exploration à poids fixe tant que < LIVE_MIN_N événements météo sont résolus (paper trading uniquement),
     puis poids proportionnel au skill LIVE de la source météo contre le prix; zéro si elle ne le bat pas."""
     if state.get("weather_events", 0) < LIVE_MIN_N:
-        leg_sk, leg_n = live_skill(state, "weather")
-        if leg_n >= LIVE_MIN_N and leg_sk is not None and leg_sk < LEGACY_BROKEN_SKILL:
-            return {"weather": 0.0}            # source nettement battue par le prix: pas de livre principal (l'exploration continue)
         return {"weather": WEATHER_EXPLORE_W}
     sk, _ = live_skill(state, "weather")
     if sk is None or sk <= 0:
@@ -1143,12 +1144,7 @@ def run_cycle():
         if si[3] > EDGE_SUSPECT:
             print(f"[SKIP-EDGE] {mk['q'][:60]} | edge {si[3]:+.3f} > {EDGE_SUSPECT}: probable erreur de parsing/modèle")
             continue
-        _wr = scored[mid].get("wspec")
-        _fr = "weather" if mid in wspec else "generic"
-        _rk = sbr.rank_key(state, _fr, _wr, sbr.candidate_features(_fr, si, mk, _wr), si[3], mk.get("spread"), niche_found)
-        if _rk is None:
-            continue                                   # zone à éviter
-        ranked.append((_rk, mid, si))                  # tri par valeur (preuve, ROI rétréci), plus par edge brut
+        ranked.append((si[3], mid, si))
     audits = 0
     for _, mid, si in sorted(ranked, reverse=True):
         if opened >= MAX_NEW_PER_CYCLE or len(state["positions"]) >= MAX_OPEN:
@@ -1178,7 +1174,7 @@ def run_cycle():
         if tier < 0:
             print(f"[SKIP-NICHE] {mk['q'][:60]} | zone à éviter: {tier_why}")
             continue
-        tier_cap = sbr.tier_stake_cap(tier, equity, PROFILE)   # la mise suit la preuve (T1 > T0 pour tous les bots)
+        tier_cap = {0: max(MIN_BET, PROFILE.max_explore_stake), 1: max(MIN_BET, 0.005 * equity)}.get(tier)   # la mise suit la preuve
         if tier_cap is not None and stake > tier_cap:
             stake = round(tier_cap, 2)
         wts = w_weights if is_w else weights
@@ -1239,6 +1235,11 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
     """Petits paris papier sur les sources brutes (météo; ML/Gemini en générique), hors blend et hors audit Gemini.
     Le seuil d'edge vient du laboratoire SIM quand la cellule est prouvée (mise doublée), sinon EXPLORE_EDGE_MIN.
     Tenus jusqu'au règlement (pas de sortie par le modèle). Un seul pari par événement."""
+    if EXPLORE_BREAKER:
+        br_ = sbr.explore_breaker(state, PROFILE, now_utc().timestamp(), state.get("bankroll0", BANKROLL0))
+        if br_["tripped"]:
+            print(f"[EXPLORE-BREAKER] exploration en pause: P&L {br_['pnl']:+.2f}$ sur {PROFILE.explore_breaker_days} j (limite -{br_['limit']:.2f}$). Le labo contrefactuel continue.")
+            return 0
     open_x = [p for p in state["positions"].values() if p.get("explore")]
     exp_x = sum(p["cost"] for p in open_x)
     cands = []
@@ -1292,12 +1293,12 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
             why["event"] += 1
             continue
         _w = scored[mid].get("wspec")
-        anti = sbr.in_anti_niche(state, src, _w, sbr.candidate_features(src, si, mk, _w), niche_found)
+        anti = sbr.in_anti_niche(state, src, _w, sbr.candidate_features(src, si, mk, _w), niche_found) if EXPLORE_ANTI_NICHE else None
         if anti:
             why["niche"] = why.get("niche", 0) + 1
             print(f"[SKIP-NICHE] {mk['q'][:60]} | zone à éviter: {anti}")
             continue
-        q_ok, q_cap, _ = sbr.quarantine_gate(state, f"explore_{src}", PROFILE, now_utc().timestamp())
+        q_ok, q_cap, _ = sbr.quarantine_gate(state, f"explore_{src}", PROFILE, now_utc().timestamp()) if EXPLORE_QUARANTINE else (True, None, "")
         if not q_ok:
             why["quarantaine"] = why.get("quarantaine", 0) + 1
             continue
@@ -1591,9 +1592,9 @@ def selftest():
     s = {"cash": 1000.0, "positions": {}}
     big = {"event": "E", "liq": 1_000_000}
     assert stake_for(s, big, ("YES", 0.50, 0.70, 0.20), 1000.0) == MAX_POS_FRAC * 1000.0
-    s["positions"] = {"x": {"cost": 49.0, "event": "E"}}
-    assert stake_for(s, big, ("YES", 0.40, 0.70, 0.30), 1000.0) == 0.0     # plafond événement (50) quasi atteint (reste 1 < MIN_BET)
-    assert stake_for({"cash": MIN_BET * 0.6, "positions": {}}, big, ("YES", 0.40, 0.70, 0.30), 1000.0) == 0.0   # cash < mise minimale
+    s["positions"] = {"x": {"cost": 48.0, "event": "E"}}
+    assert stake_for(s, big, ("YES", 0.40, 0.70, 0.30), 1000.0) == 0.0     # plafond événement (50) quasi atteint
+    assert stake_for({"cash": 3.0, "positions": {}}, big, ("YES", 0.40, 0.70, 0.30), 1000.0) == 0.0   # cash < mise minimale
 
     # règlement papier: gain, perte, sortie anticipée
     s = {"cash": 0.0, "positions": {}, "closed": []}
