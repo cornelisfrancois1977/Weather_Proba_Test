@@ -122,3 +122,5 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-11T01:01:06+00:00,settle,7673758,Will the highest temperature in Munich be 8°C on December 10?,NO,2.4845,0.0,-2.0,,
 2026-12-11T03:01:00+00:00,settle,7673790,Will the highest temperature in Hong Kong be 23°C on December 10?,YES,18.018,0.0,-2.0,,
 2026-12-11T07:00:57+00:00,open,7697331,Will the highest temperature in Lucknow be 27°C on December 11?,YES,19.0476,0.105,,0.2471,0.1421
+2026-12-11T08:01:14+00:00,open,7697424,Will the highest temperature in Madrid be 13°C on December 11?,NO,3.4783,0.575,,0.2331,0.1919
+2026-12-11T08:01:14+00:00,open,7697412,Will the highest temperature in Milan be 11°C on December 11?,YES,10.2041,0.196,,0.3741,0.1781
