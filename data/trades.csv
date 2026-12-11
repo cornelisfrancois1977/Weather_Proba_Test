@@ -124,3 +124,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-11T07:00:57+00:00,open,7697331,Will the highest temperature in Lucknow be 27°C on December 11?,YES,19.0476,0.105,,0.2471,0.1421
 2026-12-11T08:01:14+00:00,open,7697424,Will the highest temperature in Madrid be 13°C on December 11?,NO,3.4783,0.575,,0.2331,0.1919
 2026-12-11T08:01:14+00:00,open,7697412,Will the highest temperature in Milan be 11°C on December 11?,YES,10.2041,0.196,,0.3741,0.1781
+2026-12-11T09:02:40+00:00,open,7697354,Will the highest temperature in Tel Aviv be 19°C on December 11?,YES,11.4286,0.175,,0.3752,0.2002
