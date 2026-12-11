@@ -128,3 +128,5 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-11T10:01:11+00:00,open,7697307,Will the highest temperature in Ankara be 2°C on December 11?,NO,4.1237,0.485,,0.3382,0.1768
 2026-12-11T10:01:11+00:00,open,7697447,Will the highest temperature in Taipei be 21°C on December 11?,YES,14.8148,0.135,,0.2643,0.1293
 2026-12-11T14:01:02+00:00,settle,6684985,Will Vitality Win the PGL Major Singapore 2026?,YES,5.6338,0.0,-2.0,,
+2026-12-11T17:00:57+00:00,settle,7697447,Will the highest temperature in Taipei be 21°C on December 11?,YES,14.8148,1.0,12.8148,,
+2026-12-11T17:01:09+00:00,open,6684994,Will Natus Vincere Win the PGL Major Singapore 2026?,NO,2.7624,0.724,,0.15,0.126
