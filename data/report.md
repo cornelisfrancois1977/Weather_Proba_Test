@@ -1,11 +1,11 @@
-## Polymarket paper — 2026-12-11 11:01 UTC
+## Polymarket paper — 2026-12-11 12:01 UTC
 
-Equity $965.69 (départ $1,000, -3.4%) | cash $827.24 | 22 paris ouverts | exposition $99.66
+Equity $960.47 (départ $1,000, -4.0%) | cash $827.24 | 22 paris ouverts | exposition $99.66
 Paris clos: 53 | taux de réussite 40% | ROI sur mises -16.5%
 
 **Poids appris:** stat 0%, ml 0%, gemini 25% (le prix garde 75%)
 **Skill backtest vs prix (Brier):** {'platt': -0.0131, 'logit': -0.0165, 'hgb': -0.0786} sur 550 marchés
-**Skill LIVE vs prix (résolutions réelles):** stat: -10.0% (n=14) | ml: -12.5% (n=14) | gemini: -50.2% (n=10) | weather: -381.5% (n=500) | final: -0.6% (n=500)
+**Skill LIVE vs prix (résolutions réelles):** stat: -10.0% (n=14) | ml: -12.5% (n=14) | gemini: -50.2% (n=10) | weather: -373.7% (n=500) | final: -0.6% (n=500)
 **Météo:** poids 0% | 488 événements résolus (preuve requise: 25) | biais °C / échelle sigma: LEMD -0.1/x1.29, KDAL +0.4/x0.87, LTFM +0.1/x0.83, VHHH +0.1/x0.84, MPMG +0.5/x0.82, KAUS +0.2/x0.85, OEJN +0.5/x0.74, KDEN +0.0/x0.96, SBGR -0.2/x0.80, EPWA +0.3/x0.78, FACT +0.1/x0.86, KMIA +0.6/x0.79, RCSS +0.8/x0.92, CYYZ +0.5/x0.78, LLBG +0.1/x0.85, RJTT +0.2/x0.85, KSFO +0.0/x0.77, LIMC +0.6/x0.84, ZSPD +0.5/x0.91, WSSS +0.6/x0.80, LFPB -0.0/x1.14, NZWN +1.1/x0.93, EHAM -0.1/x0.69, EDDM -0.7/x1.12, KHOU +0.4/x0.87, EFHK +0.1/x0.72, ZUUU +0.3/x1.08, SAEZ -0.0/x0.86, EGLC +0.3/x0.73, ZBAA +0.6/x0.88, KLAX +0.1/x0.77, ZUCK -0.0/x0.86, WMKK +0.2/x1.03, KORD +0.1/x0.85, RKPK +0.1/x1.26, KATL +0.1/x0.80, KSEA +0.4/x0.78, OPKC +0.3/x0.83, ZHHH -0.1/x1.06, ZSQD -0.0/x0.95, MMMX -0.0/x0.78, LTAC +0.2/x0.91, UUWW +0.1/x0.80, KLGA +0.3/x0.81, ZGSZ +0.0/x0.86, RKSI +0.2/x0.77, RPLL +0.2/x1.02, VILK +0.1/x0.74, ZGGG +0.2/x1.07
 
 **Livre principal:** 38 clos | réussite 37% | P&L $-80.20 | ROI -19.4%
@@ -67,17 +67,17 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
 | Will Satoshi move any Bitcoin in 2026? | NO | $18.23 | 0.53 | $33.94 | 01-01 | Pari cohérent. Les règles de résolution via Arkham sont claires, la liquidité est bonne et l'horizon temporel est valide. Aucun signal aberrant détecté. |
-| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $23.82 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
-| Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $23.04 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
-| Russia military action against an EU country by December 31, 2026? | NO | $9.33 | 0.72 | $12.15 | 01-01 | Pari cohérent. Les règles définissent précisément les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidité et l'horizon. Pas de doublon. |
-| Will Spider-Man: Brand New Day be the top grossing movie of 2026? | NO | $8.93 | 0.24 | $14.22 | 01-08 | Pari cohérent avec une liquidité suffisante et un edge fondé. Pas d'aberration réglementaire ou de source détectée. |
-| Jensen Huang announced resignation or removal again by December 31, 2026? | NO | $2.00 | 0.85 | $2.21 | 01-01 | exploration gemini edge +0.102 |
+| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $23.52 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
+| Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $23.15 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
+| Russia military action against an EU country by December 31, 2026? | NO | $9.33 | 0.72 | $12.16 | 01-01 | Pari cohérent. Les règles définissent précisément les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidité et l'horizon. Pas de doublon. |
+| Will Spider-Man: Brand New Day be the top grossing movie of 2026? | NO | $8.93 | 0.24 | $13.85 | 01-08 | Pari cohérent avec une liquidité suffisante et un edge fondé. Pas d'aberration réglementaire ou de source détectée. |
+| Jensen Huang announced resignation or removal again by December 31, 2026? | NO | $2.00 | 0.85 | $2.22 | 01-01 | exploration gemini edge +0.102 |
 | Will Ethereum dip to $800 by December 31, 2026? | NO | $2.00 | 0.87 | $2.20 | 01-01 | exploration gemini edge +0.082 |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | NO | $2.00 | 0.85 | $2.13 | 01-01 | exploration gemini edge +0.095 |
 | Howard Lutnick out as Secretary of Commerce by December 31? | NO | $2.00 | 0.85 | $2.06 | 01-01 | exploration gemini edge +0.095 |
 | Will the average Ornn H100 rental price in December 2026 be above $3.20? | NO | $2.00 | 0.89 | $2.14 | 01-01 | exploration gemini edge +0.065 |
-| Will the average Ornn B200 rental price in December 2026 be above $8.60? | NO | $2.00 | 0.43 | $2.31 | 01-01 | exploration gemini edge +0.075 |
+| Will the average Ornn B200 rental price in December 2026 be above $8.60? | NO | $2.00 | 0.43 | $2.54 | 01-01 | exploration gemini edge +0.075 |
 | Government shutdown by December 12? | NO | $2.00 | 0.79 | $2.37 | 12-13 | exploration gemini edge +0.165 |
-| Marine Le Pen French presidential odds leader on December 31? | NO | $2.00 | 0.46 | $0.88 | 12-31 | exploration ml edge +0.081 |
+| Marine Le Pen French presidential odds leader on December 31? | NO | $2.00 | 0.46 | $0.89 | 12-31 | exploration ml edge +0.081 |
 | Will the average Ornn B300 rental price in December 2026 be above $11.00? | YES | $2.00 | 0.33 | $2.34 | 01-01 | exploration gemini edge +0.175 |
-| Will Vitality Win the PGL Major Singapore 2026? | YES | $2.00 | 0.35 | $1.30 | 12-15 | exploration ml edge +0.106 |
+| Will Vitality Win the PGL Major Singapore 2026? | YES | $2.00 | 0.35 | $0.06 | 12-15 | exploration ml edge +0.106 |
