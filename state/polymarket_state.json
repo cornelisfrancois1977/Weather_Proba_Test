@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.55,
+   "mark": 0.54,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.5589999999999999,
+   "mark": 0.554,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.945,
+   "mark": 0.946,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -238,7 +238,7 @@
    "opened": "2026-12-07",
    "p_final": 0.05,
    "edge": 0.16499999999999992,
-   "mark": 0.9390000000000001,
+   "mark": 0.9319999999999999,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -258,7 +258,7 @@
    "opened": "2026-12-08",
    "p_final": 0.4604894745289895,
    "edge": 0.08051052547101056,
-   "mark": 0.16200000000000003,
+   "mark": 0.16100000000000003,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -300,7 +300,7 @@
    "opened": "2026-12-10",
    "p_final": 0.05,
    "edge": 0.06499999999999995,
-   "mark": 0.853,
+   "mark": 0.851,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -342,7 +342,7 @@
    "opened": "2026-12-11",
    "p_final": 0.23306220616357065,
    "edge": 0.19193779383642928,
-   "mark": 0.42000000000000004,
+   "mark": 0.74,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -12428,6 +12428,12 @@
    "equity": 968.02,
    "cash": 827.24,
    "open": 21
+  },
+  {
+   "date": "2026-12-11",
+   "equity": 968.56,
+   "cash": 827.24,
+   "open": 21
   }
  ],
  "eval": {
@@ -19178,7 +19184,7 @@
    }
   },
   "2026-12-11": {
-   "equity": 968.02,
+   "equity": 968.56,
    "skill": {
     "stat": -0.1158,
     "ml": -0.1389,
@@ -25556,7 +25562,7 @@
   },
   "2026-12-11": {
    "probs:OK": 23,
-   "probs:CACHE": 512,
+   "probs:CACHE": 543,
    "postmortem:OK": 6,
    "probs:ERR": 1
   }
