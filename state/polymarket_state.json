@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.614,
+   "mark": 0.611,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -34,7 +34,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.10199999999999998,
-   "mark": 0.942,
+   "mark": 0.943,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -54,7 +54,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.08199999999999996,
-   "mark": 0.953,
+   "mark": 0.952,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -74,7 +74,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5372080863900855,
    "edge": 0.21779191360991446,
-   "mark": 0.37,
+   "mark": 0.36,
    "why": "Pari coh\u00e9rent avec une liquidit\u00e9 suffisante et un edge fond\u00e9. Pas d'aberration r\u00e9glementaire ou de source d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -95,7 +95,7 @@
    "opened": "2026-12-06",
    "p_final": 0.3121400929241815,
    "edge": 0.15885990707581843,
-   "mark": 0.985,
+   "mark": 0.984,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de r\u00e9solution via Arkham sont claires, la liquidit\u00e9 est bonne et l'horizon temporel est valide. Aucun signal aberrant d\u00e9tect\u00e9.",
    "family": "generic",
    "audit": "APPROVE",
@@ -116,7 +116,7 @@
    "opened": "2026-12-06",
    "p_final": 0.05,
    "edge": 0.09499999999999997,
-   "mark": 0.91,
+   "mark": 0.92,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -176,7 +176,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5,
    "edge": 0.07499999999999996,
-   "mark": 0.47,
+   "mark": 0.48,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.608,
+   "mark": 0.6,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.942,
+   "mark": 0.945,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -238,7 +238,7 @@
    "opened": "2026-12-07",
    "p_final": 0.05,
    "edge": 0.16499999999999992,
-   "mark": 0.9299999999999999,
+   "mark": 0.94,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -258,7 +258,7 @@
    "opened": "2026-12-08",
    "p_final": 0.4604894745289895,
    "edge": 0.08051052547101056,
-   "mark": 0.18300000000000005,
+   "mark": 0.18200000000000005,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -287,27 +287,6 @@
    "why": "exploration gemini edge +0.175",
    "srcs": {
     "gemini": 0.5
-   }
-  },
-  "6684985": {
-   "side": "YES",
-   "shares": 5.633802816901409,
-   "cost": 2.0,
-   "entry_price": 0.355,
-   "q": "Will Vitality Win the PGL Major Singapore 2026?",
-   "event": "1314910",
-   "end_ts": 1797310740.0,
-   "opened": "2026-12-10",
-   "p_final": 0.4609408534096853,
-   "edge": 0.10594085340968534,
-   "mark": 0.01,
-   "ver": "2026-12-08-learn1",
-   "family": "explore_ml",
-   "explore": true,
-   "audit": "NONE",
-   "why": "exploration ml edge +0.106",
-   "srcs": {
-    "ml": 0.4609
    }
   },
   "7494911": {
@@ -363,7 +342,7 @@
    "opened": "2026-12-11",
    "p_final": 0.23306220616357065,
    "edge": 0.19193779383642928,
-   "mark": 0.43999999999999995,
+   "mark": 0.31999999999999995,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -384,7 +363,7 @@
    "opened": "2026-12-11",
    "p_final": 0.3740572553930561,
    "edge": 0.1780572553930561,
-   "mark": 0.21,
+   "mark": 0.01,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -426,7 +405,7 @@
    "opened": "2026-12-11",
    "p_final": 0.3381992195087974,
    "edge": 0.17680078049120262,
-   "mark": 0.020000000000000018,
+   "mark": 0.0,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -447,7 +426,7 @@
    "opened": "2026-12-11",
    "p_final": 0.2643257565791262,
    "edge": 0.1293257565791262,
-   "mark": 0.2,
+   "mark": 0.19,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -1665,6 +1644,31 @@
    "tier": null,
    "outcome": "NO",
    "comment": "Erreur de mod\u00e8le : mauvaise calibration thermique. La probabilit\u00e9 accord\u00e9e (28.5%) surestimait l'occurrence. Le\u00e7on : affiner les seuils m\u00e9t\u00e9o locaux et int\u00e9grer la variabilit\u00e9 saisonni\u00e8re pour \u00e9viter les faux signaux."
+  },
+  {
+   "id": "6684985",
+   "q": "Will Vitality Win the PGL Major Singapore 2026?",
+   "side": "YES",
+   "cost": 2.0,
+   "pnl": -2.0,
+   "kind": "settle",
+   "p_final": 0.4609408534096853,
+   "edge": 0.10594085340968534,
+   "opened": "2026-12-10",
+   "closed": "2026-12-11",
+   "ts": 1796997662.517789,
+   "family": "explore_ml",
+   "entry": 0.355,
+   "exit": 0.0,
+   "srcs": {
+    "ml": 0.4609
+   },
+   "why": "exploration ml edge +0.106",
+   "audit": "NONE",
+   "ver": "2026-12-08-learn1",
+   "tier": null,
+   "outcome": "NO",
+   "comment": "Erreur de mod\u00e8le : horizon trop lointain (2026) pour estimer la forme r\u00e9elle d'une \u00e9quipe. Le\u00e7on : \u00e9viter les paris \u00e0 long terme en e-sport sans visibilit\u00e9 sur les rosters futurs."
   }
  ],
  "pending_eval": {
@@ -2351,24 +2355,6 @@
    "wspec": null,
    "ask": 0.19,
    "bid": 0.17
-  },
-  "6684985": {
-   "ts": 1796576448.764322,
-   "p_mkt": 0.325,
-   "stat": 0.38321558661601396,
-   "ml": 0.38327704982331384,
-   "gemini": 0.05,
-   "final": 0.21682333883830676,
-   "x": {
-    "logit_p": -0.7308875085427924,
-    "chg_1d": 0.040000000000000036,
-    "chg_7d": 0.04999999999999999,
-    "std_7d": 0.039283794645862534,
-    "log_days": 2.2511505763362436
-   },
-   "wspec": null,
-   "ask": 0.33,
-   "bid": 0.32
   },
   "7494881": {
    "ts": 1796576448.764322,
@@ -12408,6 +12394,12 @@
    "equity": 959.49,
    "cash": 827.24,
    "open": 22
+  },
+  {
+   "date": "2026-12-11",
+   "equity": 956.07,
+   "cash": 827.24,
+   "open": 21
   }
  ],
  "eval": {
@@ -12467,6 +12459,10 @@
    [
     0.015901,
     0.017956
+   ],
+   [
+    0.146854,
+    0.105625
    ]
   ],
   "ml": [
@@ -12525,6 +12521,10 @@
    [
     0.024241,
     0.017956
+   ],
+   [
+    0.146901,
+    0.105625
    ]
   ],
   "gemini": [
@@ -12567,13 +12567,13 @@
    [
     0.9025,
     0.017956
+   ],
+   [
+    0.0025,
+    0.105625
    ]
   ],
   "final": [
-   [
-    0.003844,
-    0.003844
-   ],
    [
     0.012223,
     0.034225
@@ -14569,6 +14569,10 @@
    [
     1e-06,
     0.0
+   ],
+   [
+    0.047012,
+    0.105625
    ]
   ],
   "weather": [
@@ -17564,13 +17568,13 @@
  },
  "model_info": {
   "skill": {
-   "platt": -0.0131,
-   "logit": -0.0165,
-   "hgb": -0.0786
+   "platt": -0.0136,
+   "logit": -0.0176,
+   "hgb": -0.0807
   },
   "ml": "logit",
-  "n_rows": 1350,
-  "n_markets": 550,
+  "n_rows": 1351,
+  "n_markets": 551,
   "date": "2026-12-11"
  },
  "journal": [
@@ -19140,19 +19144,19 @@
    }
   },
   "2026-12-11": {
-   "equity": 959.49,
+   "equity": 956.07,
    "skill": {
-    "stat": -0.1002,
-    "ml": -0.1246,
+    "stat": -0.1158,
+    "ml": -0.1389,
     "weather": -3.8377,
-    "gemini": -0.5015,
-    "final": -0.0097
+    "gemini": -0.4025,
+    "final": -0.0012
    },
    "n": {
-    "stat": 14,
-    "ml": 14,
+    "stat": 15,
+    "ml": 15,
     "weather": 500,
-    "gemini": 10,
+    "gemini": 11,
     "final": 500
    },
    "w": {
@@ -21276,28 +21280,28 @@
    "sq": 355.754474391286
   },
   "final|0.02": {
-   "n": 18,
-   "w": 10,
-   "pnl": 4.208807339227953,
-   "sq": 47.90993938619963
+   "n": 19,
+   "w": 11,
+   "pnl": 4.668661353826493,
+   "sq": 48.12140510094203
   },
   "final|0.03": {
-   "n": 16,
-   "w": 8,
-   "pnl": -1.1986000681794557,
-   "sq": 20.322662294292915
+   "n": 17,
+   "w": 9,
+   "pnl": -0.7387460535809154,
+   "sq": 20.53412800903531
   },
   "final|0.05": {
-   "n": 10,
-   "w": 5,
-   "pnl": -0.22712998191356015,
-   "sq": 15.431103059968192
+   "n": 11,
+   "w": 6,
+   "pnl": 0.2327240326849802,
+   "sq": 15.642568774710586
   },
   "final|0.08": {
-   "n": 6,
-   "w": 2,
-   "pnl": -0.10018552875695708,
-   "sq": 14.165881296016469
+   "n": 7,
+   "w": 3,
+   "pnl": 0.3596684858415833,
+   "sq": 14.377347010758863
   },
   "final|0.12": {
    "n": 3,
@@ -21306,52 +21310,52 @@
    "sq": 3.0
   },
   "stat|0.02": {
-   "n": 11,
+   "n": 12,
    "w": 2,
-   "pnl": -6.081247255160299,
-   "sq": 13.645307016046546
+   "pnl": -7.081247255160299,
+   "sq": 14.645307016046546
   },
   "stat|0.03": {
-   "n": 11,
+   "n": 12,
    "w": 2,
-   "pnl": -6.081247255160299,
-   "sq": 13.645307016046546
+   "pnl": -7.081247255160299,
+   "sq": 14.645307016046546
   },
   "ml|0.02": {
-   "n": 6,
+   "n": 7,
    "w": 1,
-   "pnl": -3.9797979797979797,
-   "sq": 6.040812162024284
+   "pnl": -4.979797979797979,
+   "sq": 7.040812162024284
   },
   "ml|0.03": {
-   "n": 6,
+   "n": 7,
    "w": 1,
-   "pnl": -3.9797979797979797,
-   "sq": 6.040812162024284
+   "pnl": -4.979797979797979,
+   "sq": 7.040812162024284
   },
   "gemini|0.02": {
-   "n": 10,
-   "w": 6,
-   "pnl": 0.4934333861653355,
-   "sq": 9.623907843305796
+   "n": 11,
+   "w": 7,
+   "pnl": 0.9532874007638759,
+   "sq": 9.83537355804819
   },
   "gemini|0.03": {
-   "n": 9,
-   "w": 5,
-   "pnl": -0.41132851859656916,
-   "sq": 8.805313738997407
+   "n": 10,
+   "w": 6,
+   "pnl": 0.0485254960019712,
+   "sq": 9.016779453739801
   },
   "gemini|0.05": {
-   "n": 8,
-   "w": 5,
-   "pnl": 0.5886714814034308,
-   "sq": 7.805313738997407
+   "n": 9,
+   "w": 6,
+   "pnl": 1.0485254960019712,
+   "sq": 8.016779453739801
   },
   "gemini|0.08": {
-   "n": 6,
-   "w": 4,
-   "pnl": -0.30987924323424987,
-   "sq": 3.2008188849751447
+   "n": 7,
+   "w": 5,
+   "pnl": 0.1499747713642905,
+   "sq": 3.4122845997175393
   },
   "ml|0.05": {
    "n": 4,
@@ -21366,10 +21370,10 @@
    "sq": 1.0
   },
   "gemini|0.12": {
-   "n": 3,
-   "w": 2,
-   "pnl": -0.48748867084367764,
-   "sq": 1.1352296310441394
+   "n": 4,
+   "w": 3,
+   "pnl": -0.02763465624513728,
+   "sq": 1.346695345786534
   }
  },
  "niche_lab": {
@@ -24748,6 +24752,7 @@
     -100,
     -100,
     -100,
+    -100,
     -100
    ],
    "e": [
@@ -24757,6 +24762,7 @@
     802918,
     853364,
     453927,
+    0,
     0,
     0,
     0,
@@ -24784,6 +24790,7 @@
     -100,
     -100,
     -100,
+    -100,
     -100
    ],
    "e": [
@@ -24793,6 +24800,7 @@
     802918,
     853364,
     453927,
+    0,
     0,
     0,
     0,
@@ -24851,6 +24859,7 @@
     -100,
     -100,
     -100,
+    -100,
     -100
    ],
    "e": [
@@ -24858,6 +24867,7 @@
     0,
     802918,
     853364,
+    0,
     0
    ]
   },
@@ -24865,20 +24875,24 @@
    "r": [
     102,
     -100,
+    -100,
     -100
    ],
    "e": [
     0,
     802918,
-    853364
+    853364,
+    0
    ]
   },
   "ml|e<.05": {
    "r": [
     102,
+    -100,
     -100
    ],
    "e": [
+    0,
     0,
     0
    ]
@@ -24887,12 +24901,14 @@
    "r": [
     102,
     -100,
+    -100,
     -100
    ],
    "e": [
     0,
     802918,
-    853364
+    853364,
+    0
    ]
   },
   "gemini|NO": {
@@ -24903,7 +24919,8 @@
     30,
     21,
     16,
-    -100
+    -100,
+    46
    ],
    "e": [
     0,
@@ -24912,17 +24929,20 @@
     0,
     0,
     0,
-    169884
+    169884,
+    0
    ]
   },
   "gemini|px.50-.70": {
    "r": [
     -100,
-    90
+    90,
+    46
    ],
    "e": [
     0,
-    853364
+    853364,
+    0
    ]
   },
   "gemini|e.05-.08": {
@@ -24938,11 +24958,13 @@
   "gemini|NO&px.50-.70": {
    "r": [
     -100,
-    90
+    90,
+    46
    ],
    "e": [
     0,
-    853364
+    853364,
+    0
    ]
   },
   "stat|px.30-.50": {
@@ -24950,13 +24972,15 @@
     102,
     -100,
     -100,
-    190
+    190,
+    -100
    ],
    "e": [
     0,
     802918,
     853364,
-    453927
+    453927,
+    0
    ]
   },
   "stat|YES&px.30-.50": {
@@ -24964,13 +24988,15 @@
     102,
     -100,
     -100,
-    190
+    190,
+    -100
    ],
    "e": [
     0,
     802918,
     853364,
-    453927
+    453927,
+    0
    ]
   },
   "ml|px.50-.70": {
@@ -25284,13 +25310,15 @@
     30,
     21,
     16,
-    -100
+    -100,
+    46
    ],
    "e": [
     0,
     0,
     0,
-    169884
+    169884,
+    0
    ]
   },
   "final|px>.70": {
@@ -25345,10 +25373,12 @@
   },
   "gemini|e>.25": {
    "r": [
-    -100
+    -100,
+    46
    ],
    "e": [
-    169884
+    169884,
+    0
    ]
   },
   "gemini|dl<30j": {
@@ -25414,6 +25444,30 @@
    "e": [
     169884
    ]
+  },
+  "final|px.50-.70": {
+   "r": [
+    46
+   ],
+   "e": [
+    0
+   ]
+  },
+  "final|e.08-.12": {
+   "r": [
+    46
+   ],
+   "e": [
+    0
+   ]
+  },
+  "final|NO&px.50-.70": {
+   "r": [
+    46
+   ],
+   "e": [
+    0
+   ]
   }
  },
  "fam_ml": {
@@ -25468,8 +25522,8 @@
   },
   "2026-12-11": {
    "probs:OK": 22,
-   "probs:CACHE": 451,
-   "postmortem:OK": 5,
+   "probs:CACHE": 482,
+   "postmortem:OK": 6,
    "probs:ERR": 1
   }
  },
