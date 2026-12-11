@@ -116,3 +116,5 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-10T17:01:32+00:00,open,7494911,"Will Ethereum dip to $1,000 in December?",NO,2.2599,0.885,,0.05,0.065
 2026-12-10T22:01:00+00:00,settle,7673718,Will the highest temperature in Ankara be 2°C on December 10?,NO,3.9604,1.0,1.9604,,
 2026-12-10T23:01:03+00:00,settle,7673769,Will the highest temperature in Tel Aviv be 17°C on December 10?,NO,4.9383,1.0,2.9383,,
+2026-12-11T00:00:30+00:00,settle,7673681,Will the highest temperature in Paris be 11°C on December 10?,YES,18.6916,0.0,-2.0,,
+2026-12-11T00:00:30+00:00,settle,7673429,Will the highest temperature in Warsaw be 4°C on December 10?,NO,3.252,0.0,-2.0,,
