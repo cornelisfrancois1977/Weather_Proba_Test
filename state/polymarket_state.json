@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.611,
+   "mark": 0.55,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -176,7 +176,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5,
    "edge": 0.07499999999999996,
-   "mark": 0.48,
+   "mark": 0.47,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.6,
+   "mark": 0.5589999999999999,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -238,7 +238,7 @@
    "opened": "2026-12-07",
    "p_final": 0.05,
    "edge": 0.16499999999999992,
-   "mark": 0.94,
+   "mark": 0.9390000000000001,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -258,7 +258,7 @@
    "opened": "2026-12-08",
    "p_final": 0.4604894745289895,
    "edge": 0.08051052547101056,
-   "mark": 0.18200000000000005,
+   "mark": 0.16200000000000003,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -300,7 +300,7 @@
    "opened": "2026-12-10",
    "p_final": 0.05,
    "edge": 0.06499999999999995,
-   "mark": 0.873,
+   "mark": 0.853,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -342,7 +342,7 @@
    "opened": "2026-12-11",
    "p_final": 0.23306220616357065,
    "edge": 0.19193779383642928,
-   "mark": 0.31999999999999995,
+   "mark": 0.42000000000000004,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -405,7 +405,7 @@
    "opened": "2026-12-11",
    "p_final": 0.3381992195087974,
    "edge": 0.17680078049120262,
-   "mark": 0.0,
+   "mark": 0.999,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -426,7 +426,7 @@
    "opened": "2026-12-11",
    "p_final": 0.2643257565791262,
    "edge": 0.1293257565791262,
-   "mark": 0.19,
+   "mark": 0.961,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -10747,6 +10747,28 @@
    "spread": -0.009000000000000001,
    "dl": -0.03298550327618917,
    "ev": "1532506"
+  },
+  "7607117": {
+   "ts": 1797000986.719653,
+   "p_mkt": 0.165,
+   "stat": 0.21090443230176653,
+   "ml": 0.2239185475068026,
+   "gemini": 0.18,
+   "final": 0.1686533318288416,
+   "x": {
+    "logit_p": -1.6214862509502748,
+    "chg_1d": 0.0,
+    "chg_7d": 0.0,
+    "std_7d": 0.0,
+    "log_days": 1.0854385811027378
+   },
+   "wspec": null,
+   "ask": 0.17,
+   "bid": 0.16,
+   "liq": 115691.4399,
+   "spread": 0.010000000000000009,
+   "dl": 1.9607380577894273,
+   "ev": "1511728"
   }
  },
  "cooldown": {
@@ -12398,6 +12420,12 @@
   {
    "date": "2026-12-11",
    "equity": 956.07,
+   "cash": 827.24,
+   "open": 21
+  },
+  {
+   "date": "2026-12-11",
+   "equity": 968.02,
    "cash": 827.24,
    "open": 21
   }
@@ -17564,6 +17592,12 @@
    "p": 0.02,
    "conf": "high",
    "q": "Will THE ONE (1win) Win the PGL Major Singapore 2026?"
+  },
+  "7607117": {
+   "date": "2026-12-11",
+   "p": 0.18,
+   "conf": "medium",
+   "q": "Will AFC Bournemouth win on 2026-12-13?"
   }
  },
  "model_info": {
@@ -19144,7 +19178,7 @@
    }
   },
   "2026-12-11": {
-   "equity": 956.07,
+   "equity": 968.02,
    "skill": {
     "stat": -0.1158,
     "ml": -0.1389,
@@ -25521,8 +25555,8 @@
    "audit:SKIP": 1
   },
   "2026-12-11": {
-   "probs:OK": 22,
-   "probs:CACHE": 482,
+   "probs:OK": 23,
+   "probs:CACHE": 512,
    "postmortem:OK": 6,
    "probs:ERR": 1
   }
