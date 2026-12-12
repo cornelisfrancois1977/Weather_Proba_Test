@@ -147,3 +147,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-12T11:01:14+00:00,open,7717509,Will the highest temperature in London be 11°C on December 12?,NO,4.1237,0.485,,0.375,0.14
 2026-12-12T11:01:14+00:00,open,7717542,Will the highest temperature in Ankara be 6°C on December 12?,YES,9.3023,0.215,,0.3546,0.1396
 2026-12-12T13:01:20+00:00,open,7717773,Will the highest temperature in Helsinki be -2°C on December 12?,YES,12.9032,0.155,,0.3413,0.1863
+2026-12-12T20:01:04+00:00,settle,7717559,Will the highest temperature in Lucknow be 22°C on December 12?,NO,2.4155,1.0,0.4155,,
