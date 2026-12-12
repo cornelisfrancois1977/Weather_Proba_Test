@@ -144,3 +144,5 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-12T09:01:07+00:00,open,7717574,Will the highest temperature in Munich be 3°C on December 12?,NO,3.3613,0.595,,0.2734,0.1316
 2026-12-12T10:01:11+00:00,open,7717761,Will the highest temperature in Amsterdam be 8°C on December 12?,NO,4.5977,0.435,,0.3535,0.2115
 2026-12-12T10:01:11+00:00,open,7717730,Will the highest temperature in Moscow be -5°C on December 12?,NO,4.3011,0.465,,0.346,0.189
+2026-12-12T11:01:14+00:00,open,7717509,Will the highest temperature in London be 11°C on December 12?,NO,4.1237,0.485,,0.375,0.14
+2026-12-12T11:01:14+00:00,open,7717542,Will the highest temperature in Ankara be 6°C on December 12?,YES,9.3023,0.215,,0.3546,0.1396
