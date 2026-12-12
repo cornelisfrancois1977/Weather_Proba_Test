@@ -135,3 +135,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-12T00:01:06+00:00,settle,7697412,Will the highest temperature in Milan be 11°C on December 11?,YES,10.2041,0.0,-2.0,,
 2026-12-12T00:01:06+00:00,settle,7697424,Will the highest temperature in Madrid be 13°C on December 11?,NO,3.4783,1.0,1.4783,,
 2026-12-12T00:01:06+00:00,settle,7697354,Will the highest temperature in Tel Aviv be 19°C on December 11?,YES,11.4286,0.0,-2.0,,
+2026-12-12T04:01:14+00:00,open,7717212,Will the highest temperature in Warsaw be 1°C on December 12?,YES,8.5106,0.235,,0.3987,0.1637
