@@ -132,3 +132,6 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-11T17:01:09+00:00,open,6684994,Will Natus Vincere Win the PGL Major Singapore 2026?,NO,2.7624,0.724,,0.15,0.126
 2026-12-11T20:00:55+00:00,settle,7697331,Will the highest temperature in Lucknow be 27°C on December 11?,YES,19.0476,0.0,-2.0,,
 2026-12-11T23:00:57+00:00,settle,7697307,Will the highest temperature in Ankara be 2°C on December 11?,NO,4.1237,1.0,2.1237,,
+2026-12-12T00:01:06+00:00,settle,7697412,Will the highest temperature in Milan be 11°C on December 11?,YES,10.2041,0.0,-2.0,,
+2026-12-12T00:01:06+00:00,settle,7697424,Will the highest temperature in Madrid be 13°C on December 11?,NO,3.4783,1.0,1.4783,,
+2026-12-12T00:01:06+00:00,settle,7697354,Will the highest temperature in Tel Aviv be 19°C on December 11?,YES,11.4286,0.0,-2.0,,
