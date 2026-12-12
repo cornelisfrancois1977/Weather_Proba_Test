@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.74,
+   "mark": 0.737,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -34,7 +34,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.10199999999999998,
-   "mark": 0.955,
+   "mark": 0.956,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -156,7 +156,7 @@
    "opened": "2026-12-06",
    "p_final": 0.05,
    "edge": 0.06499999999999995,
-   "mark": 0.958,
+   "mark": 0.955,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.737,
+   "mark": 0.733,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.944,
+   "mark": 0.942,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -342,7 +342,7 @@
    "opened": "2026-12-12",
    "p_final": 0.3987282679450496,
    "edge": 0.1637282679450496,
-   "mark": 0.002,
+   "mark": 0.003,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -510,7 +510,7 @@
    "opened": "2026-12-12",
    "p_final": 0.3460223873269276,
    "edge": 0.18897761267307245,
-   "mark": 0.42000000000000004,
+   "mark": 0.45999999999999996,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -531,7 +531,7 @@
    "opened": "2026-12-12",
    "p_final": 0.3750229917236092,
    "edge": 0.1399770082763908,
-   "mark": 0.42000000000000004,
+   "mark": 0.43000000000000005,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -552,7 +552,7 @@
    "opened": "2026-12-12",
    "p_final": 0.354574693436278,
    "edge": 0.139574693436278,
-   "mark": 0.016,
+   "mark": 0.015,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -8764,6 +8764,28 @@
    "spread": -0.009000000000000001,
    "dl": -0.2090021060186404,
    "ev": "1538015"
+  },
+  "1117222": {
+   "ts": 1797095415.967485,
+   "p_mkt": 0.0945,
+   "stat": 0.12965292675753567,
+   "ml": 0.12370510176385031,
+   "gemini": null,
+   "final": 0.0945,
+   "x": {
+    "logit_p": -2.259887442823771,
+    "chg_1d": 0.0,
+    "chg_7d": 0.0,
+    "std_7d": 0.0,
+    "log_days": 3.0200398743229018
+   },
+   "wspec": null,
+   "ask": 0.1,
+   "bid": 0.089,
+   "liq": 58693.47455,
+   "spread": 0.01100000000000001,
+   "dl": 19.49210877686463,
+   "ev": "143567"
   }
  },
  "cooldown": {
@@ -10589,6 +10611,12 @@
   {
    "date": "2026-12-12",
    "equity": 987.33,
+   "cash": 823.65,
+   "open": 28
+  },
+  {
+   "date": "2026-12-12",
+   "equity": 987.25,
    "cash": 823.65,
    "open": 28
   }
@@ -17624,7 +17652,7 @@
    }
   },
   "2026-12-12": {
-   "equity": 987.33,
+   "equity": 987.25,
    "skill": {
     "stat": -0.0712,
     "ml": -0.0916,
@@ -24837,7 +24865,7 @@
    "probs:ERR": 1
   },
   "2026-12-12": {
-   "probs:CACHE": 599,
+   "probs:CACHE": 632,
    "probs:OK": 18,
    "postmortem:OK": 3
   }
@@ -24846,11 +24874,11 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 205,
-  "pool": 244,
+  "scored_total": 204,
+  "pool": 243,
   "gen_items": 34,
   "gen_scored": 34,
-  "ts": "2026-12-12 17:01 UTC",
+  "ts": "2026-12-12 17:10 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
@@ -24869,8 +24897,11 @@
    "WEATHER_BLOCK_SKILL": -0.5,
    "HIST_MAX": 25,
    "SCORE_TIMEOUT": null,
+   "GENERIC_ENABLED": true,
    "GENERIC_BET": null,
    "STRATEGY_VERSION": "2026-12-08-learn1"
-  }
+  },
+  "raw": 300,
+  "cands": 25
  }
 }
