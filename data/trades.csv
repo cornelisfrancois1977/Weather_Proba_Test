@@ -142,3 +142,5 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-12T08:00:58+00:00,open,7717587,Will the highest temperature in Tel Aviv be 21°C on December 12?,NO,3.9604,0.505,,0.295,0.2
 2026-12-12T08:00:58+00:00,open,1107878,Will the U.S. invade Cuba in 2026?,NO,2.1882,0.914,,0.02,0.066
 2026-12-12T09:01:07+00:00,open,7717574,Will the highest temperature in Munich be 3°C on December 12?,NO,3.3613,0.595,,0.2734,0.1316
+2026-12-12T10:01:11+00:00,open,7717761,Will the highest temperature in Amsterdam be 8°C on December 12?,NO,4.5977,0.435,,0.3535,0.2115
+2026-12-12T10:01:11+00:00,open,7717730,Will the highest temperature in Moscow be -5°C on December 12?,NO,4.3011,0.465,,0.346,0.189
