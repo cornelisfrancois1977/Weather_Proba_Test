@@ -1024,6 +1024,7 @@ def run_cycle():
     pool = {mk["id"]: mk for mk in cands}
     pool.update(held)
     print(f"[SCAN] {len(raw)} marchés lus, {len(cands)} candidats retenus, {len(held)} positions suivies.")
+    ac.record_cycle(state, raw=len(raw), cands=len(cands))
 
     # --- Météo: tranches de température éligibles (parsing déterministe + contrôle de la station) ---
     wspec, wmks = {}, {}
