@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-12 05:01 UTC
+## Polymarket paper — 2026-12-12 06:00 UTC
 
-Equity $981.63 (départ $1,000, -1.8%) | cash $845.65 | 17 paris ouverts | exposition $89.66
+Equity $980.83 (départ $1,000, -1.9%) | cash $845.65 | 17 paris ouverts | exposition $89.66
 Paris clos: 60 | taux de réussite 40% | ROI sur mises -14.2%
 
 **Poids appris:** stat 0%, ml 0%, gemini 25% (le prix garde 75%)
@@ -64,9 +64,9 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will Satoshi move any Bitcoin in 2026? | NO | $18.23 | 0.53 | $33.94 | 01-01 | Pari cohérent. Les règles de résolution via Arkham sont claires, la liquidité est bonne et l'horizon temporel est valide. Aucun signal aberrant détecté. |
-| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $26.06 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
-| Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $25.56 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
+| Will Satoshi move any Bitcoin in 2026? | NO | $18.23 | 0.53 | $34.01 | 01-01 | Pari cohérent. Les règles de résolution via Arkham sont claires, la liquidité est bonne et l'horizon temporel est valide. Aucun signal aberrant détecté. |
+| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $25.57 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
+| Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $25.38 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
 | Russia military action against an EU country by December 31, 2026? | NO | $9.33 | 0.72 | $12.31 | 01-01 | Pari cohérent. Les règles définissent précisément les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidité et l'horizon. Pas de doublon. |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | NO | $8.93 | 0.24 | $13.49 | 01-08 | Pari cohérent avec une liquidité suffisante et un edge fondé. Pas d'aberration réglementaire ou de source détectée. |
 | Jensen Huang announced resignation or removal again by December 31, 2026? | NO | $2.00 | 0.85 | $2.23 | 01-01 | exploration gemini edge +0.102 |
@@ -75,7 +75,7 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 | Howard Lutnick out as Secretary of Commerce by December 31? | NO | $2.00 | 0.85 | $2.08 | 01-01 | exploration gemini edge +0.095 |
 | Will the average Ornn H100 rental price in December 2026 be above $3.20? | NO | $2.00 | 0.89 | $2.19 | 01-01 | exploration gemini edge +0.065 |
 | Will the average Ornn B200 rental price in December 2026 be above $8.60? | NO | $2.00 | 0.43 | $2.26 | 01-01 | exploration gemini edge +0.075 |
-| Government shutdown by December 12? | NO | $2.00 | 0.79 | $2.53 | 12-13 | exploration gemini edge +0.165 |
-| Marine Le Pen French presidential odds leader on December 31? | NO | $2.00 | 0.46 | $1.04 | 12-31 | exploration ml edge +0.081 |
+| Government shutdown by December 12? | NO | $2.00 | 0.79 | $2.52 | 12-13 | exploration gemini edge +0.165 |
+| Marine Le Pen French presidential odds leader on December 31? | NO | $2.00 | 0.46 | $1.09 | 12-31 | exploration ml edge +0.081 |
 | Will the average Ornn B300 rental price in December 2026 be above $11.00? | YES | $2.00 | 0.33 | $2.28 | 01-01 | exploration gemini edge +0.175 |
-| Will Ethereum dip to $1,000 in December? | NO | $2.00 | 0.89 | $2.01 | 01-01 | exploration gemini edge +0.065 |
+| Will Ethereum dip to $1,000 in December? | NO | $2.00 | 0.89 | $2.02 | 01-01 | exploration gemini edge +0.065 |
