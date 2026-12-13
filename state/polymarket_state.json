@@ -1,5 +1,5 @@
 {
- "cash": 839.8143181977464,
+ "cash": 852.717544004198,
  "bankroll0": 1000.0,
  "positions": {
   "1339768": {
@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.733,
+   "mark": 0.738,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -54,7 +54,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.08199999999999996,
-   "mark": 0.96,
+   "mark": 0.959,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -95,7 +95,7 @@
    "opened": "2026-12-06",
    "p_final": 0.3121400929241815,
    "edge": 0.15885990707581843,
-   "mark": 0.984,
+   "mark": 0.985,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de r\u00e9solution via Arkham sont claires, la liquidit\u00e9 est bonne et l'horizon temporel est valide. Aucun signal aberrant d\u00e9tect\u00e9.",
    "family": "generic",
    "audit": "APPROVE",
@@ -116,7 +116,7 @@
    "opened": "2026-12-06",
    "p_final": 0.05,
    "edge": 0.09499999999999997,
-   "mark": 0.91,
+   "mark": 0.92,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.728,
+   "mark": 0.736,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.9359999999999999,
+   "mark": 0.938,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -321,7 +321,7 @@
    "opened": "2026-12-11",
    "p_final": 0.15,
    "edge": 0.126,
-   "mark": 0.603,
+   "mark": 0.604,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -371,27 +371,6 @@
    "why": "exploration gemini edge +0.066",
    "srcs": {
     "gemini": 0.02
-   }
-  },
-  "7717773": {
-   "side": "YES",
-   "shares": 12.903225806451614,
-   "cost": 2.0,
-   "entry_price": 0.155,
-   "q": "Will the highest temperature in Helsinki be -2\u00b0C on December 12?",
-   "event": "1538005",
-   "end_ts": 1797076800.0,
-   "opened": "2026-12-12",
-   "p_final": 0.3413082586918901,
-   "edge": 0.18630825869189008,
-   "mark": 0.999,
-   "ver": "2026-12-08-learn1",
-   "family": "explore_weather",
-   "explore": true,
-   "audit": "NONE",
-   "why": "exploration weather edge +0.186",
-   "srcs": {
-    "weather": 0.3413
    }
   },
   "2420427": {
@@ -2023,6 +2002,31 @@
    "tier": null,
    "outcome": "NO",
    "comment": "Bon trade : edge m\u00e9t\u00e9o valid\u00e9 malgr\u00e9 un mod\u00e8le un peu trop confiant. La station m\u00e9t\u00e9o de r\u00e9f\u00e9rence a confirm\u00e9 la pr\u00e9vision. Le\u00e7on : maintenir cette approche statistique sur les seuils thermiques."
+  },
+  {
+   "id": "7717773",
+   "q": "Will the highest temperature in Helsinki be -2\u00b0C on December 12?",
+   "side": "YES",
+   "cost": 2.0,
+   "pnl": 10.9,
+   "kind": "settle",
+   "p_final": 0.3413082586918901,
+   "edge": 0.18630825869189008,
+   "opened": "2026-12-12",
+   "closed": "2026-12-13",
+   "ts": 1797127260.612827,
+   "family": "explore_weather",
+   "entry": 0.155,
+   "exit": 1.0,
+   "srcs": {
+    "weather": 0.3413
+   },
+   "why": "exploration weather edge +0.186",
+   "audit": "NONE",
+   "ver": "2026-12-08-learn1",
+   "tier": null,
+   "outcome": "YES",
+   "comment": "Erreur de mod\u00e8le : probabilit\u00e9 sous-estim\u00e9e malgr\u00e9 un edge favorable. La m\u00e9t\u00e9o hivernale est difficile \u00e0 calibrer pr\u00e9cis\u00e9ment \u00e0 court terme. Le\u00e7on : affiner les mod\u00e8les probabilistes sur les seuils de temp\u00e9rature extr\u00eame."
   }
  ],
  "pending_eval": {
@@ -4187,31 +4191,6 @@
    "dl": 0.16610157458318606,
    "ev": "1537990"
   },
-  "7717645": {
-   "ts": 1797066056.225882,
-   "p_mkt": 0.9995,
-   "weather": 0.9667914276125962,
-   "gemini": null,
-   "final": 0.9989999999999999,
-   "x": null,
-   "wspec": {
-    "city": "milan",
-    "icao": "LIMC",
-    "unit": "C",
-    "date": "2026-12-12",
-    "lo": 9,
-    "hi": null,
-    "mu_c": 9.666666666666666,
-    "lead": 0,
-    "sigma_c": 0.9856915351514062
-   },
-   "ask": 1.0,
-   "bid": 0.999,
-   "liq": 2319.39017,
-   "spread": 0.0010000000000000009,
-   "dl": 0.12429598068197568,
-   "ev": "1537993"
-  },
   "7704666": {
    "ts": 1797069655.726109,
    "p_mkt": 0.705,
@@ -4233,31 +4212,6 @@
    "spread": 0.010000000000000009,
    "dl": 19.790975005659792,
    "ev": "89502"
-  },
-  "7717773": {
-   "ts": 1797080460.555453,
-   "p_mkt": 0.115,
-   "weather": 0.3413082586918901,
-   "gemini": null,
-   "final": 0.11499999999999998,
-   "x": null,
-   "wspec": {
-    "city": "helsinki",
-    "icao": "EFHK",
-    "unit": "C",
-    "date": "2026-12-12",
-    "lo": -2,
-    "hi": -2,
-    "mu_c": -2.6999999999999997,
-    "lead": 0,
-    "sigma_c": 0.8674831017119756
-   },
-   "ask": 0.15,
-   "bid": 0.08,
-   "liq": 212.5825,
-   "spread": 0.06999999999999999,
-   "dl": -0.04244620263852455,
-   "ev": "1538005"
   },
   "2264328": {
    "ts": 1797080460.555453,
@@ -10621,6 +10575,12 @@
    "equity": 993.25,
    "cash": 839.81,
    "open": 20
+  },
+  {
+   "date": "2026-12-13",
+   "equity": 993.83,
+   "cash": 852.72,
+   "open": 19
   }
  ],
  "eval": {
@@ -10867,14 +10827,6 @@
    ]
   ],
   "final": [
-   [
-    0.004096,
-    0.004096
-   ],
-   [
-    1e-06,
-    0.0
-   ],
    [
     1e-06,
     0.0
@@ -12866,19 +12818,17 @@
    [
     0.1089,
     0.1089
+   ],
+   [
+    0.783225,
+    0.783225
+   ],
+   [
+    1e-06,
+    0.0
    ]
   ],
   "weather": [
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
    [
     0.455298,
     0.5929,
@@ -15368,6 +15318,16 @@
     0.157475,
     0.1089,
     0
+   ],
+   [
+    0.433875,
+    0.783225,
+    0
+   ],
+   [
+    0.001103,
+    0.0,
+    0
    ]
   ]
  },
@@ -15697,8 +15657,8 @@
    "q": "Will the average Ornn B300 rental price in December 2026 be above $12.00?"
   },
   "7276616": {
-   "date": "2026-12-10",
-   "p": 0.85,
+   "date": "2026-12-13",
+   "p": 0.15,
    "conf": "medium",
    "q": "Will the average Ornn H100 rental price in December 2026 be above $3.10?"
   },
@@ -17727,13 +17687,13 @@
    }
   },
   "2026-12-13": {
-   "equity": 993.25,
+   "equity": 993.83,
    "skill": {
     "stat": -0.0718,
     "ml": -0.0926,
-    "weather": -3.9953,
+    "weather": -3.5216,
     "gemini": -0.0583,
-    "final": 0.0007
+    "final": 0.0006
    },
    "n": {
     "stat": 21,
@@ -17752,7 +17712,7 @@
  },
  "last_email_ts": 1797116466.687059,
  "last_email_date": "2026-12-12",
- "weather_events": 560,
+ "weather_events": 562,
  "weather_cal": {
   "LEMD": [
    [
@@ -19060,6 +19020,10 @@
    [
     -0.767,
     1.2
+   ],
+   [
+    0.7,
+    1.2
    ]
   ],
   "ZUUU": [
@@ -20087,64 +20051,64 @@
  },
  "sim": {
   "weather|0.02": {
-   "n": 219,
-   "w": 68,
-   "pnl": -38.53921828670157,
-   "sq": 651.5454381237098
+   "n": 220,
+   "w": 69,
+   "pnl": -33.08760538347576,
+   "sq": 681.2655213703279
   },
   "weather_L0|0.02": {
-   "n": 217,
-   "w": 68,
-   "pnl": -36.53921828670157,
-   "sq": 649.5454381237098
+   "n": 218,
+   "w": 69,
+   "pnl": -31.08760538347576,
+   "sq": 679.2655213703279
   },
   "weather|0.03": {
-   "n": 210,
-   "w": 66,
-   "pnl": -33.4665755957014,
-   "sq": 640.940113450385
+   "n": 211,
+   "w": 67,
+   "pnl": -28.014962692475592,
+   "sq": 670.660196697003
   },
   "weather_L0|0.03": {
-   "n": 208,
-   "w": 66,
-   "pnl": -31.466575595701396,
-   "sq": 638.940113450385
+   "n": 209,
+   "w": 67,
+   "pnl": -26.01496269247559,
+   "sq": 668.660196697003
   },
   "weather|0.05": {
-   "n": 195,
-   "w": 61,
-   "pnl": -25.09618207189777,
-   "sq": 630.2024028454431
+   "n": 196,
+   "w": 62,
+   "pnl": -19.64456916867196,
+   "sq": 659.9224860920611
   },
   "weather_L0|0.05": {
-   "n": 194,
-   "w": 61,
-   "pnl": -24.09618207189777,
-   "sq": 629.2024028454431
+   "n": 195,
+   "w": 62,
+   "pnl": -18.64456916867196,
+   "sq": 658.9224860920611
   },
   "weather|0.08": {
-   "n": 165,
-   "w": 47,
-   "pnl": -19.33432080446418,
-   "sq": 588.3492680080911
+   "n": 166,
+   "w": 48,
+   "pnl": -13.882707901238373,
+   "sq": 618.0693512547092
   },
   "weather_L0|0.08": {
-   "n": 164,
-   "w": 47,
-   "pnl": -18.334320804464184,
-   "sq": 587.3492680080911
+   "n": 165,
+   "w": 48,
+   "pnl": -12.882707901238376,
+   "sq": 617.0693512547092
   },
   "weather|0.12": {
-   "n": 132,
-   "w": 36,
-   "pnl": -15.051287026947524,
-   "sq": 478.11733633585726
+   "n": 133,
+   "w": 37,
+   "pnl": -9.599674123721716,
+   "sq": 507.8374195824754
   },
   "weather_L0|0.12": {
-   "n": 131,
-   "w": 36,
-   "pnl": -14.051287026947524,
-   "sq": 477.11733633585726
+   "n": 132,
+   "w": 37,
+   "pnl": -8.599674123721716,
+   "sq": 506.8374195824754
   },
   "final|0.02": {
    "n": 20,
@@ -21298,7 +21262,6 @@
     -100,
     -100,
     -100,
-    -100,
     277,
     -100,
     -100,
@@ -21347,10 +21310,10 @@
     -100,
     -100,
     -100,
-    -100
+    -100,
+    545
    ],
    "e": [
-    0,
     855746,
     305048,
     509326,
@@ -21409,7 +21372,8 @@
     171720,
     868540,
     643047,
-    465164
+    465164,
+    11055
    ]
   },
   "weather|px<.15": {
@@ -21552,7 +21516,8 @@
     115,
     -100,
     98,
-    -100
+    -100,
+    545
    ],
    "e": [
     0,
@@ -21595,7 +21560,8 @@
     899624,
     847587,
     171720,
-    868540
+    868540,
+    11055
    ]
   },
   "weather|YES&px<.15": {
@@ -21691,7 +21657,6 @@
     -100,
     -100,
     -100,
-    -100,
     277,
     -100,
     -100,
@@ -21739,10 +21704,10 @@
     -100,
     -100,
     -100,
-    -100
+    -100,
+    545
    ],
    "e": [
-    0,
     0,
     855746,
     305048,
@@ -21801,7 +21766,8 @@
     847587,
     171720,
     868540,
-    465164
+    465164,
+    11055
    ]
   },
   "weather_L0|px<.15": {
@@ -21944,7 +21910,8 @@
     115,
     -100,
     98,
-    -100
+    -100,
+    545
    ],
    "e": [
     0,
@@ -21987,7 +21954,8 @@
     899624,
     847587,
     171720,
-    868540
+    868540,
+    11055
    ]
   },
   "weather_L0|YES&px<.15": {
@@ -22214,7 +22182,8 @@
     277,
     -100,
     -100,
-    -100
+    -100,
+    545
    ],
    "e": [
     0,
@@ -22241,7 +22210,8 @@
     93374,
     273766,
     847587,
-    643047
+    643047,
+    11055
    ]
   },
   "weather_L0|px.15-.30": {
@@ -22383,7 +22353,8 @@
     -100,
     277,
     -100,
-    -100
+    -100,
+    545
    ],
    "e": [
     0,
@@ -22409,7 +22380,8 @@
     860204,
     93374,
     273766,
-    847587
+    847587,
+    11055
    ]
   },
   "weather|px.50-.70": {
@@ -25483,9 +25455,9 @@
    "postmortem:OK": 6
   },
   "2026-12-13": {
-   "probs:CACHE": 62,
-   "probs:OK": 6,
-   "postmortem:OK": 6
+   "probs:CACHE": 95,
+   "probs:OK": 7,
+   "postmortem:OK": 7
   }
  },
  "versions": {
@@ -25493,10 +25465,10 @@
  },
  "diag": {
   "scored_total": 209,
-  "pool": 244,
+  "pool": 242,
   "gen_items": 35,
   "gen_scored": 35,
-  "ts": "2026-12-13 01:01 UTC",
+  "ts": "2026-12-13 02:01 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {

@@ -157,3 +157,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-13T00:00:27+00:00,settle,7717520,Will the highest temperature in Paris be 7°C on December 12?,YES,19.0476,0.0,-2.0,,
 2026-12-13T00:00:27+00:00,settle,7717574,Will the highest temperature in Munich be 3°C on December 12?,NO,3.3613,1.0,1.3613,,
 2026-12-13T01:00:51+00:00,settle,7717509,Will the highest temperature in London be 11°C on December 12?,NO,4.1237,1.0,2.1237,,
+2026-12-13T02:01:00+00:00,settle,7717773,Will the highest temperature in Helsinki be -2°C on December 12?,YES,12.9032,1.0,10.9032,,
