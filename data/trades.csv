@@ -151,3 +151,8 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-12T21:01:05+00:00,open,2420427,Will Peter Obi win the 2027 Nigerian Presidential Election?,YES,12.9032,0.155,,0.25,0.095
 2026-12-12T22:01:06+00:00,settle,7717730,Will the highest temperature in Moscow be -5°C on December 12?,NO,4.3011,1.0,2.3011,,
 2026-12-12T22:01:06+00:00,settle,7717542,Will the highest temperature in Ankara be 6°C on December 12?,YES,9.3023,0.0,-2.0,,
+2026-12-13T00:00:27+00:00,settle,7717212,Will the highest temperature in Warsaw be 1°C on December 12?,YES,8.5106,0.0,-2.0,,
+2026-12-13T00:00:27+00:00,settle,7717587,Will the highest temperature in Tel Aviv be 21°C on December 12?,NO,3.9604,1.0,1.9604,,
+2026-12-13T00:00:27+00:00,settle,7717761,Will the highest temperature in Amsterdam be 8°C on December 12?,NO,4.5977,0.0,-2.0,,
+2026-12-13T00:00:27+00:00,settle,7717520,Will the highest temperature in Paris be 7°C on December 12?,YES,19.0476,0.0,-2.0,,
+2026-12-13T00:00:27+00:00,settle,7717574,Will the highest temperature in Munich be 3°C on December 12?,NO,3.3613,1.0,1.3613,,
