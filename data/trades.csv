@@ -159,3 +159,6 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-13T01:00:51+00:00,settle,7717509,Will the highest temperature in London be 11°C on December 12?,NO,4.1237,1.0,2.1237,,
 2026-12-13T02:01:00+00:00,settle,7717773,Will the highest temperature in Helsinki be -2°C on December 12?,YES,12.9032,1.0,10.9032,,
 2026-12-13T06:01:03+00:00,open,7738820,Will the highest temperature in Warsaw be 0°C on December 13?,YES,17.3913,0.115,,0.2358,0.1208
+2026-12-13T07:01:06+00:00,open,7738917,Will the highest temperature in Paris be 11°C on December 13?,YES,16.0,0.125,,0.2904,0.1654
+2026-12-13T07:01:06+00:00,open,7738928,Will the highest temperature in Seoul (Incheon) be 8°C on December 13?,YES,7.5472,0.265,,0.4067,0.1417
+2026-12-13T07:01:06+00:00,open,7738940,Will the highest temperature in Ankara be 7°C on December 13?,YES,19.0476,0.105,,0.239,0.134
