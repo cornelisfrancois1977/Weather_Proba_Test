@@ -164,3 +164,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-13T07:01:06+00:00,open,7738940,Will the highest temperature in Ankara be 7°C on December 13?,YES,19.0476,0.105,,0.239,0.134
 2026-12-13T08:00:55+00:00,settle,6364436,Government shutdown by December 12?,NO,2.5478,1.0,0.5478,,
 2026-12-13T11:01:07+00:00,open,7738971,Will the highest temperature in Munich be 6°C on December 13?,NO,3.4188,0.585,,0.2652,0.1498
+2026-12-13T16:01:00+00:00,settle,7738928,Will the highest temperature in Seoul (Incheon) be 8°C on December 13?,YES,7.5472,0.0,-2.0,,
