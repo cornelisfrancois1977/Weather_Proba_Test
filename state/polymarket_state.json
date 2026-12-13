@@ -34,7 +34,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.10199999999999998,
-   "mark": 0.957,
+   "mark": 0.956,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -156,7 +156,7 @@
    "opened": "2026-12-06",
    "p_final": 0.05,
    "edge": 0.06499999999999995,
-   "mark": 0.9319999999999999,
+   "mark": 0.9339999999999999,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.952,
+   "mark": 0.943,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -238,7 +238,7 @@
    "opened": "2026-12-08",
    "p_final": 0.4604894745289895,
    "edge": 0.08051052547101056,
-   "mark": 0.19899999999999995,
+   "mark": 0.20999999999999996,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -322,7 +322,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.959,
+   "mark": 0.962,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -427,7 +427,7 @@
    "opened": "2026-12-13",
    "p_final": 0.26518014906721865,
    "edge": 0.14981985093278127,
-   "mark": 0.04500000000000004,
+   "mark": 0.050000000000000044,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -448,7 +448,7 @@
    "opened": "2026-12-13",
    "p_final": 0.35,
    "edge": 0.135,
-   "mark": 0.515,
+   "mark": 0.504,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -10638,6 +10638,12 @@
    "equity": 989.85,
    "cash": 846.03,
    "open": 22
+  },
+  {
+   "date": "2026-12-13",
+   "equity": 989.77,
+   "cash": 846.03,
+   "open": 22
   }
  ],
  "eval": {
@@ -15994,6 +16000,12 @@
    "p": 0.35,
    "conf": "medium",
    "q": "AI bubble burst in 2026?"
+  },
+  "7729422": {
+   "date": "2026-12-13",
+   "p": 0.98,
+   "conf": "high",
+   "q": "Will Bitcoin reach $50,000 in December?"
   }
  },
  "model_info": {
@@ -17900,7 +17912,7 @@
    }
   },
   "2026-12-13": {
-   "equity": 989.85,
+   "equity": 989.77,
    "skill": {
     "stat": -0.0503,
     "ml": -0.0521,
@@ -25972,8 +25984,8 @@
    "postmortem:OK": 6
   },
   "2026-12-13": {
-   "probs:CACHE": 718,
-   "probs:OK": 12,
+   "probs:CACHE": 750,
+   "probs:OK": 13,
    "postmortem:OK": 10
   }
  },
@@ -25981,13 +25993,13 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 191,
-  "pool": 236,
-  "gen_items": 37,
-  "gen_scored": 37,
-  "ts": "2026-12-13 20:01 UTC",
+  "scored_total": 146,
+  "pool": 235,
+  "gen_items": 36,
+  "gen_scored": 36,
+  "ts": "2026-12-13 21:01 UTC",
   "opened": 0,
-  "explored": 1,
+  "explored": 0,
   "flags": {
    "GEMINI_MODE": "blend",
    "GEMINI_PROBS": true,
