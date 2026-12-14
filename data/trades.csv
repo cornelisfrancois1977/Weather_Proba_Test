@@ -186,3 +186,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-14T08:01:28+00:00,open,7491738,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 415m and 430m?",NO,2.2857,0.875,,0.05,0.075
 2026-12-14T10:01:09+00:00,open,7761543,Will the highest temperature in Istanbul be 8°C on December 14?,NO,5.6338,0.355,,0.3988,0.2462
 2026-12-14T13:01:58+00:00,open,7761455,Will the highest temperature in Madrid be 12°C on December 14?,YES,19.0476,0.105,,0.2503,0.1453
+2026-12-14T19:01:02+00:00,settle,7761365,Will the highest temperature in Lucknow be 21°C on December 14?,YES,13.7931,0.0,-2.0,,
