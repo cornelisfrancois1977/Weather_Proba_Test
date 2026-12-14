@@ -189,3 +189,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-14T19:01:02+00:00,settle,7761365,Will the highest temperature in Lucknow be 21°C on December 14?,YES,13.7931,0.0,-2.0,,
 2026-12-14T22:01:00+00:00,settle,7761543,Will the highest temperature in Istanbul be 8°C on December 14?,NO,5.6338,0.0,-2.0,,
 2026-12-14T22:01:07+00:00,open,7763605,Will the highest temperature in New York City be between 62-63°F on December 14?,NO,5.6338,0.355,,0.4588,0.1862
+2026-12-14T23:00:55+00:00,settle,7761389,Will the highest temperature in Tel Aviv be 17°C on December 14?,NO,3.6697,0.0,-2.0,,
