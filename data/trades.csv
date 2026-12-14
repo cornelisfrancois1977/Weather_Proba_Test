@@ -168,3 +168,7 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-13T17:01:04+00:00,settle,6684994,Will Natus Vincere Win the PGL Major Singapore 2026?,NO,2.7624,1.0,0.7624,,
 2026-12-13T20:01:05+00:00,open,691340,AI bubble burst in 2026?,NO,3.8835,0.515,,0.35,0.135
 2026-12-13T22:00:50+00:00,settle,7738940,Will the highest temperature in Ankara be 7°C on December 13?,YES,19.0476,0.0,-2.0,,
+2026-12-14T00:01:08+00:00,settle,7738917,Will the highest temperature in Paris be 11°C on December 13?,YES,16.0,0.0,-2.0,,
+2026-12-14T00:01:08+00:00,settle,7738971,Will the highest temperature in Munich be 6°C on December 13?,NO,3.4188,0.0,-2.0,,
+2026-12-14T00:01:08+00:00,settle,7738820,Will the highest temperature in Warsaw be 0°C on December 13?,YES,17.3913,0.0,-2.0,,
+2026-12-14T00:02:57+00:00,open,7739918,Will the highest temperature in Atlanta be between 54-55°F on December 13?,NO,6.1538,0.325,,0.4398,0.2352
