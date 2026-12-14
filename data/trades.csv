@@ -172,3 +172,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-14T00:01:08+00:00,settle,7738971,Will the highest temperature in Munich be 6°C on December 13?,NO,3.4188,0.0,-2.0,,
 2026-12-14T00:01:08+00:00,settle,7738820,Will the highest temperature in Warsaw be 0°C on December 13?,YES,17.3913,0.0,-2.0,,
 2026-12-14T00:02:57+00:00,open,7739918,Will the highest temperature in Atlanta be between 54-55°F on December 13?,NO,6.1538,0.325,,0.4398,0.2352
+2026-12-14T03:01:01+00:00,settle,7717607,Will the highest temperature in Hong Kong be 22°C on December 12?,YES,13.7931,0.0,-2.0,,
