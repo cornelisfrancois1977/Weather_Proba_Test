@@ -1,5 +1,5 @@
 {
- "cash": 842.0277456440615,
+ "cash": 840.0277456440615,
  "bankroll0": 1000.0,
  "positions": {
   "1339768": {
@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.729,
+   "mark": 0.732,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -95,7 +95,7 @@
    "opened": "2026-12-06",
    "p_final": 0.3121400929241815,
    "edge": 0.15885990707581843,
-   "mark": 0.983,
+   "mark": 0.984,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de r\u00e9solution via Arkham sont claires, la liquidit\u00e9 est bonne et l'horizon temporel est valide. Aucun signal aberrant d\u00e9tect\u00e9.",
    "family": "generic",
    "audit": "APPROVE",
@@ -176,7 +176,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5,
    "edge": 0.07499999999999996,
-   "mark": 0.54,
+   "mark": 0.53,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.732,
+   "mark": 0.734,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.929,
+   "mark": 0.931,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -343,7 +343,7 @@
    "opened": "2026-12-13",
    "p_final": 0.35,
    "edge": 0.135,
-   "mark": 0.519,
+   "mark": 0.515,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -364,7 +364,7 @@
    "opened": "2026-12-14",
    "p_final": 0.439766521781486,
    "edge": 0.23523347821851404,
-   "mark": 0.06999999999999995,
+   "mark": 0.0010000000000000009,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -385,7 +385,7 @@
    "opened": "2026-12-14",
    "p_final": 0.3583003105299527,
    "edge": 0.2333003105299527,
-   "mark": 0.125,
+   "mark": 0.1,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -393,6 +393,27 @@
    "why": "exploration weather edge +0.233",
    "srcs": {
     "weather": 0.3583
+   }
+  },
+  "7761410": {
+   "side": "NO",
+   "shares": 4.938271604938271,
+   "cost": 2.0,
+   "entry_price": 0.405,
+   "q": "Will the highest temperature in Hong Kong be 23\u00b0C on December 14?",
+   "event": "1547909",
+   "end_ts": 1797249600.0,
+   "opened": "2026-12-14",
+   "p_final": 0.3752508600105144,
+   "edge": 0.21974913998948553,
+   "mark": 0.405,
+   "ver": "2026-12-08-learn1",
+   "family": "explore_weather",
+   "explore": true,
+   "audit": "NONE",
+   "why": "exploration weather edge +0.220",
+   "srcs": {
+    "weather": 0.3753
    }
   }
  },
@@ -8674,6 +8695,325 @@
    "spread": -0.005,
    "dl": 0.3326291065276773,
    "ev": "1547900"
+  },
+  "7761405": {
+   "ts": 1797224393.606742,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "hong kong",
+    "icao": "VHHH",
+    "unit": "C",
+    "date": "2026-12-14",
+    "lo": null,
+    "hi": 18,
+    "mu_c": 22.633333333333336,
+    "lead": 0,
+    "sigma_c": 0.9800947438830737
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 1979.02216,
+   "spread": -0.009000000000000001,
+   "dl": 0.29164670454959074,
+   "ev": "1547909"
+  },
+  "7761406": {
+   "ts": 1797224393.606742,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "hong kong",
+    "icao": "VHHH",
+    "unit": "C",
+    "date": "2026-12-14",
+    "lo": 19,
+    "hi": 19,
+    "mu_c": 22.633333333333336,
+    "lead": 0,
+    "sigma_c": 0.9800947438830737
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 4358.56531,
+   "spread": -0.009000000000000001,
+   "dl": 0.29164670427088385,
+   "ev": "1547909"
+  },
+  "7761407": {
+   "ts": 1797224393.606742,
+   "p_mkt": 0.0005,
+   "weather": 0.011388067209518571,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "hong kong",
+    "icao": "VHHH",
+    "unit": "C",
+    "date": "2026-12-14",
+    "lo": 20,
+    "hi": 20,
+    "mu_c": 22.633333333333336,
+    "lead": 0,
+    "sigma_c": 0.9800947438830737
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 4406.9821,
+   "spread": -0.009000000000000001,
+   "dl": 0.2916467040059743,
+   "ev": "1547909"
+  },
+  "7761408": {
+   "ts": 1797224393.606742,
+   "p_mkt": 0.0005,
+   "weather": 0.09561274135271663,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "hong kong",
+    "icao": "VHHH",
+    "unit": "C",
+    "date": "2026-12-14",
+    "lo": 21,
+    "hi": 21,
+    "mu_c": 22.633333333333336,
+    "lead": 0,
+    "sigma_c": 0.9800947438830737
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 4547.66925,
+   "spread": -0.009000000000000001,
+   "dl": 0.2916467037493432,
+   "ev": "1547909"
+  },
+  "7761409": {
+   "ts": 1797224393.606742,
+   "p_mkt": 0.001,
+   "weather": 0.30560303991570437,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "hong kong",
+    "icao": "VHHH",
+    "unit": "C",
+    "date": "2026-12-14",
+    "lo": 22,
+    "hi": 22,
+    "mu_c": 22.633333333333336,
+    "lead": 0,
+    "sigma_c": 0.9800947438830737
+   },
+   "ask": 0.002,
+   "bid": 0.01,
+   "liq": 7012.06724,
+   "spread": -0.008,
+   "dl": 0.2916467031146641,
+   "ev": "1547909"
+  },
+  "7761410": {
+   "ts": 1797224393.606742,
+   "p_mkt": 0.63,
+   "weather": 0.3752508600105144,
+   "gemini": null,
+   "final": 0.6299999999999999,
+   "x": null,
+   "wspec": {
+    "city": "hong kong",
+    "icao": "VHHH",
+    "unit": "C",
+    "date": "2026-12-14",
+    "lo": 23,
+    "hi": 23,
+    "mu_c": 22.633333333333336,
+    "lead": 0,
+    "sigma_c": 0.9800947438830737
+   },
+   "ask": 0.66,
+   "bid": 0.6,
+   "liq": 288.763,
+   "spread": 0.06000000000000005,
+   "dl": 0.2916467028690709,
+   "ev": "1547909"
+  },
+  "7761411": {
+   "ts": 1797224393.606742,
+   "p_mkt": 0.35,
+   "weather": 0.17733109496201904,
+   "gemini": null,
+   "final": 0.35,
+   "x": null,
+   "wspec": {
+    "city": "hong kong",
+    "icao": "VHHH",
+    "unit": "C",
+    "date": "2026-12-14",
+    "lo": 24,
+    "hi": 24,
+    "mu_c": 22.633333333333336,
+    "lead": 0,
+    "sigma_c": 0.9800947438830737
+   },
+   "ask": 0.39,
+   "bid": 0.31,
+   "liq": 271.2979,
+   "spread": 0.08000000000000002,
+   "dl": 0.29164670261519926,
+   "ev": "1547909"
+  },
+  "7761412": {
+   "ts": 1797224393.606742,
+   "p_mkt": 0.01,
+   "weather": 0.032050243352600316,
+   "gemini": null,
+   "final": 0.010000000000000002,
+   "x": null,
+   "wspec": {
+    "city": "hong kong",
+    "icao": "VHHH",
+    "unit": "C",
+    "date": "2026-12-14",
+    "lo": 25,
+    "hi": 25,
+    "mu_c": 22.633333333333336,
+    "lead": 0,
+    "sigma_c": 0.9800947438830737
+   },
+   "ask": 0.014,
+   "bid": 0.006,
+   "liq": 1274.01034,
+   "spread": 0.008,
+   "dl": 0.2916467023972008,
+   "ev": "1547909"
+  },
+  "7761413": {
+   "ts": 1797224393.606742,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "hong kong",
+    "icao": "VHHH",
+    "unit": "C",
+    "date": "2026-12-14",
+    "lo": 26,
+    "hi": 26,
+    "mu_c": 22.633333333333336,
+    "lead": 0,
+    "sigma_c": 0.9800947438830737
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 1057.21301,
+   "spread": -0.009000000000000001,
+   "dl": 0.2916467021405697,
+   "ev": "1547909"
+  },
+  "7761414": {
+   "ts": 1797224393.606742,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "hong kong",
+    "icao": "VHHH",
+    "unit": "C",
+    "date": "2026-12-14",
+    "lo": 27,
+    "hi": 27,
+    "mu_c": 22.633333333333336,
+    "lead": 0,
+    "sigma_c": 0.9800947438830737
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 1639.73809,
+   "spread": -0.009000000000000001,
+   "dl": 0.29164670188669806,
+   "ev": "1547909"
+  },
+  "7761415": {
+   "ts": 1797224393.606742,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "hong kong",
+    "icao": "VHHH",
+    "unit": "C",
+    "date": "2026-12-14",
+    "lo": 28,
+    "hi": null,
+    "mu_c": 22.633333333333336,
+    "lead": 0,
+    "sigma_c": 0.9800947438830737
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 2137.01073,
+   "spread": -0.009000000000000001,
+   "dl": 0.2916467016549022,
+   "ev": "1547909"
+  },
+  "3215013": {
+   "ts": 1797224393.606742,
+   "p_mkt": 0.775,
+   "stat": 0.793008149901534,
+   "ml": 0.7516195548821135,
+   "gemini": 0.25,
+   "final": 0.6576679279293312,
+   "x": {
+    "logit_p": 1.2367626271489272,
+    "chg_1d": 0.0,
+    "chg_7d": 0.0,
+    "std_7d": 0.0,
+    "log_days": 3.8286263703662544
+   },
+   "wspec": null,
+   "ask": 0.78,
+   "bid": 0.77,
+   "liq": 952608.0601,
+   "spread": 0.010000000000000009,
+   "dl": 44.99930880354234,
+   "ev": "770451"
+  },
+  "3215012": {
+   "ts": 1797224393.606742,
+   "p_mkt": 0.215,
+   "stat": 0.2672201921523938,
+   "ml": 0.2408813712102368,
+   "gemini": 0.7,
+   "final": 0.31876356050025273,
+   "x": {
+    "logit_p": -1.2950456896547458,
+    "chg_1d": 0.0,
+    "chg_7d": 0.0,
+    "std_7d": 0.0,
+    "log_days": 3.828626370363495
+   },
+   "wspec": null,
+   "ask": 0.22,
+   "bid": 0.21,
+   "liq": 962920.6656,
+   "spread": 0.010000000000000009,
+   "dl": 44.99930880341541,
+   "ev": "770451"
   }
  },
  "cooldown": {
@@ -10723,6 +11063,12 @@
    "equity": 988.15,
    "cash": 842.03,
    "open": 19
+  },
+  {
+   "date": "2026-12-14",
+   "equity": 987.51,
+   "cash": 840.03,
+   "open": 20
   }
  ],
  "eval": {
@@ -16085,6 +16431,18 @@
    "p": 0.98,
    "conf": "high",
    "q": "Will Bitcoin reach $50,000 in December?"
+  },
+  "3215012": {
+   "date": "2026-12-14",
+   "p": 0.7,
+   "conf": "medium",
+   "q": "Will there be no change in Fed interest rates after the January 2027 meeting?"
+  },
+  "3215013": {
+   "date": "2026-12-14",
+   "p": 0.25,
+   "conf": "medium",
+   "q": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?"
   }
  },
  "model_info": {
@@ -17600,6 +17958,20 @@
    "edge": 0.2333,
    "comment": "exploration weather edge +0.233",
    "family": "explore_weather"
+  },
+  {
+   "ts": 1797224416.654538,
+   "kind": "open",
+   "id": "7761410",
+   "q": "Will the highest temperature in Hong Kong be 23\u00b0C on December 14?",
+   "side": "NO",
+   "stake": 2.0,
+   "price": 0.405,
+   "p_side": 0.6247,
+   "p_mkt_side": 0.37,
+   "edge": 0.2197,
+   "comment": "exploration weather edge +0.220",
+   "family": "explore_weather"
   }
  ],
  "vetoes_open": {
@@ -18042,7 +18414,7 @@
    }
   },
   "2026-12-14": {
-   "equity": 988.15,
+   "equity": 987.51,
    "skill": {
     "stat": -0.0503,
     "ml": -0.0521,
@@ -26457,8 +26829,8 @@
    "postmortem:OK": 11
   },
   "2026-12-14": {
-   "probs:CACHE": 144,
-   "probs:OK": 19,
+   "probs:CACHE": 175,
+   "probs:OK": 21,
    "probs:ERR": 2,
    "postmortem:OK": 4
   }
@@ -26467,11 +26839,11 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 218,
-  "pool": 230,
-  "gen_items": 33,
-  "gen_scored": 33,
-  "ts": "2026-12-14 04:01 UTC",
+  "scored_total": 174,
+  "pool": 239,
+  "gen_items": 34,
+  "gen_scored": 34,
+  "ts": "2026-12-14 05:00 UTC",
   "opened": 0,
   "explored": 1,
   "flags": {
