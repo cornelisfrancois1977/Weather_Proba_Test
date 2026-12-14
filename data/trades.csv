@@ -177,3 +177,6 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-14T05:00:16+00:00,open,7761410,Will the highest temperature in Hong Kong be 23°C on December 14?,NO,4.9383,0.405,,0.3753,0.2197
 2026-12-14T06:01:03+00:00,open,7761323,Will the highest temperature in Paris be 11°C on December 14?,NO,4.3956,0.455,,0.2989,0.2461
 2026-12-14T06:01:03+00:00,open,7760968,Will the highest temperature in Warsaw be -1°C on December 14?,NO,5.1948,0.385,,0.3895,0.2255
+2026-12-14T07:00:49+00:00,settle,7739918,Will the highest temperature in Atlanta be between 54-55°F on December 13?,NO,6.1538,0.0,-2.0,,
+2026-12-14T07:01:07+00:00,open,7761365,Will the highest temperature in Lucknow be 21°C on December 14?,YES,13.7931,0.145,,0.3504,0.2054
+2026-12-14T07:01:07+00:00,open,7761389,Will the highest temperature in Tel Aviv be 17°C on December 14?,NO,3.6697,0.545,,0.3034,0.1516
