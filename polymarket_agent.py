@@ -115,7 +115,7 @@ SIM_MIN_ROI = 0.03             # ROI contrefactuel minimal pour déclarer une ce
 SIM_MIN_T = 1.0                # et t-stat minimal (les tranches d'un même événement sont corrélées: rester prudent)
 EXPLORE_ENABLED = os.environ.get("EXPLORE_BETS", "1") == "1"
 EXPLORE_FRAC = float(os.environ.get("EXPLORE_FRAC", "0.002"))   # mise = 0.2% de l'equity (min MIN_BET)
-EXPLORE_EDGE_MIN = 0.06        # seuil tant que la cellule (source, seuil) n'est pas prouvée par SIM
+EXPLORE_EDGE_MIN = 0.10        # seuil tant que la cellule (source, seuil) n'est pas prouvée par SIM
 EXPLORE_EDGE_MAX = 0.25        # au-delà: probable erreur de données, pas un edge
 EXPLORE_MAX_OPEN = int(os.environ.get("EXPLORE_MAX_OPEN", "30"))
 EXPLORE_MAX_NEW = int(os.environ.get("EXPLORE_MAX_NEW", "8"))            # par cycle
@@ -159,7 +159,7 @@ WEATHER_MIN_LIQ = 50.0        # les tranches météo sont peu profondes: seuil b
 WEATHER_MAX_SPREAD = 0.12
 WEATHER_EXPLORE_W = float(os.environ.get("WEATHER_EXPLORE_W", "0.30"))   # poids d'exploration (paper) avant d'avoir LIVE_MIN_N événements résolus
 W_WEATHER_MAX = 0.80
-WEATHER_MIN_Q = 0.10           # pas de pari sur une issue que le modèle juge < 10% (queues de loi normale peu fiables)
+WEATHER_MIN_Q = 0.20           # pas de pari sur une issue que le modèle juge < 20% (queues de loi normale peu fiables)
 
 
 # ==========================================
@@ -715,7 +715,7 @@ def exposure(state, key=None, val=None):
     return sum(p["cost"] for p in state["positions"].values() if key is None or p.get(key) == val)
 
 
-MIN_SIDE_PROB = 0.12           # pas de pari si notre modèle estime < 12% de chance de gagner
+MIN_SIDE_PROB = 0.18           # pas de pari si notre modèle estime < 18% de chance de gagner
 
 def stake_for(state, mk, side_info, equity, pos_frac=None):
     side, cost, q, edge = side_info
@@ -1307,7 +1307,7 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
             proven = next((t for t in (sim_proven_threshold(state, k) for k in keys) if t is not None), None)
             sk_, n_ = live_skill(state, src)
             wsig = sbr.is_weather_signal(keys, si[3], PROFILE)   # poche signal: météo L0 [0.12, 0.25], mise <= 2 $
-            if proven is None and not wsig and n_ >= LIVE_MIN_N and sk_ is not None and sk_ < EXPLORE_MIN_SKILL:   # la poche accumule les résolutions L0 manquantes malgré un skill global négatif
+            if proven is None and n_ >= LIVE_MIN_N and sk_ is not None and (sk_ < -0.50 or (not wsig and sk_ < EXPLORE_MIN_SKILL)):
                 why["skill"] += 1
                 continue
             thr = proven if proven is not None else EXPLORE_EDGE_MIN
