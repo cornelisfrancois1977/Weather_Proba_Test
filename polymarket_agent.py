@@ -49,6 +49,7 @@ import weather_markets as wm
 import shared_bot_rules as sbr
 import family_gate as fg
 import analysis_context as ac
+import api_signals as apis
 from dataclasses import replace as _dc_replace
 
 try:
@@ -559,13 +560,21 @@ def _gemini_json(client, prompt, search=False):
     return json.loads(m.group(0))
 
 
-def audit_context(state, mk, si, stake, srcs, wts, wsp):
+def audit_context(state, mk, si, stake, srcs, wts, wsp, gov=None, collab=None, api_sig=None):
     ctx = {"question": mk["q"], "rules": mk["desc"][:800], "market_yes_price": round(mk["p"], 3),
            "spread": round(mk["spread"], 3), "liquidity_usd": round(mk["liq"]), "days_left": round(mk["days_left"], 1),
            "proposed_side": si[0], "entry_price": round(si[1], 3), "model_prob_of_side": round(si[2], 3),
            "edge": round(si[3], 3), "stake_usd": stake, "family": "weather" if wsp else "generic",
            "source_probs_yes": {k: round(v, 3) for k, v in srcs.items() if v is not None}, "source_weights": wts,
            "open_positions_same_event": sum(1 for q in state["positions"].values() if q.get("event") == mk["event"])}
+    if gov:
+        ctx["governance"] = {"state": gov.get("state"), "mult": gov.get("mult"), "reason": gov.get("reason"),
+                             "niche_status": gov.get("niche_status"), "niche_cell": gov.get("niche_cell")}
+    if collab:
+        ctx["ml_collaboration"] = collab
+    if api_sig and (api_sig.get("signals") or api_sig.get("flags")):
+        ctx["api_signals"] = {"metrics": api_sig.get("signals"), "flags": api_sig.get("flags"),
+                              "stake_mult": api_sig.get("stake_mult")}
     if wsp:
         ctx["weather"] = {"station": wsp["icao"], "unit": wsp["unit"], "band": [wsp["lo"], wsp["hi"]],
                           "target_date": wsp["date"], "forecast_mean_c": round(wsp["mu_c"], 1), "lead_days": wsp["lead"],
@@ -574,23 +583,26 @@ def audit_context(state, mk, si, stake, srcs, wts, wsp):
 
 
 def gemini_audit(ctx):
-    """Veto des ABERRATIONS uniquement (question mal lue, unité / date / station incohérentes, edge peu crédible vu la liquidité,
-    règles ambiguës, doublon corrélé). Gemini ne rejette pas parce qu'il aurait une autre probabilité. Échec = on laisse passer."""
+    """Veto des ABERRATIONS uniquement (question mal lue, unité / date / station incohérentes, signaux API adverses,
+    divergence ML non justifiée ou niche faible). Gemini ne rejette pas pour une simple différence de probabilité."""
     client = get_gemini()
     if not client or not GEMINI_AUDIT:
         return {"verdict": "SKIP", "comment": ""}
     prompt = (
-        "You are the risk reviewer of a PAPER-trading bot on Polymarket. A quantitative model proposes the bet below. "
-        "Your only job is to catch aberrations: a misread question or rules, a unit/date/station mismatch, stale or "
-        "implausible inputs, an edge too large to be credible given the liquidity, a market likely to resolve ambiguously "
-        "or on a different source, or a correlated duplicate of an existing position. Do NOT reject merely because you "
-        "would estimate a different probability. Reply ONLY with JSON: "
-        '{"verdict": "APPROVE" or "REJECT", "comment": "<in French, max 35 words: why this bet is coherent, or what is aberrant>"}\n'
+        f"Today is {now_utc():%Y-%m-%d}. You are the risk and niche reviewer of a PAPER-trading bot on Polymarket. "
+        "A quantitative model + ML pipeline proposes the bet below, with governance, ML-divergence, and live API signals. "
+        "Reject if you see obvious data bugs (wrong C/F unit, date/station mismatch, contradictory intraday weather obs), "
+        "adverse live API anomalies (e.g. adverse_book_flow, high_ens_spread), "
+        "or uncompensated ML-vs-raw divergence on a weak/contained niche. "
+        "Do NOT reject merely because you would estimate a different probability. Reply ONLY with JSON: "
+        '{"verdict": "APPROVE" or "REJECT", "niche_tag": "validated|candidate|unclear|avoid", "comment": "<in French, max 35 words: why this bet is coherent, or what is aberrant>"}\n'
         + json.dumps(ctx, ensure_ascii=False))
     try:
         d = _gemini_json(client, prompt)
         v = str(d.get("verdict", "")).upper()
-        return {"verdict": v if v in ("APPROVE", "REJECT") else "SKIP", "comment": str(d.get("comment", ""))[:400]}
+        return {"verdict": v if v in ("APPROVE", "REJECT") else "SKIP",
+                "niche_tag": str(d.get("niche_tag", ""))[:24],
+                "comment": str(d.get("comment", ""))[:400]}
     except Exception as e:
         print(f"[GEMINI-AUDIT] Indisponible ({e}): pari laissé passer.")
         return {"verdict": "SKIP", "comment": ""}
@@ -1173,6 +1185,7 @@ def run_cycle():
             continue
         ranked.append((si[3], mid, si))
     audits = 0
+    api_cache = {}
     for _, mid, si in sorted(ranked, reverse=True):
         if opened >= MAX_NEW_PER_CYCLE or len(state["positions"]) >= MAX_OPEN:
             break
@@ -1201,7 +1214,8 @@ def run_cycle():
             print(f"[SKILL-GATE] {mk['q'][:60]} | {_s_why}")
             stake = min(stake, _s_cap)
         _w = scored[mid].get("wspec")
-        tier, tier_why = sbr.evidence_tier(state, fam, _w, sbr.candidate_features(fam, si, mk, _w), niche_found)
+        feats_ = sbr.candidate_features(fam, si, mk, _w)
+        tier, tier_why = sbr.evidence_tier(state, fam, _w, feats_, niche_found)
         if tier < 0:
             print(f"[SKIP-NICHE] {mk['q'][:60]} | zone à éviter: {tier_why}")
             continue
@@ -1212,14 +1226,29 @@ def run_cycle():
         stake = sbr.high_px_cap(si[1], stake, equity)      # prix > 0.75: gain max ~+15 %, perte max -100 % -> mise <= 0.5 % de l'equity
         if stake < _st0:
             print(f"[CAP-PRIX-ELEVE] {mk['q'][:60]} | prix {si[1]:.2f} > {sbr.HIGH_PX}: mise ${_st0:.2f} -> ${stake:.2f}")
+        gov = sbr.signal_governance(state, fam, _w, feats_, found=niche_found, profile=PROFILE, sim_proven=(tier == 2), now=now_utc().timestamp())
+        if gov["state"] == "STOPPED":
+            print(f"[SKIP-GOV] {mk['q'][:60]} | {gov['reason']}")
+            continue
+        if gov["state"] == "PROMOTED":
+            stake = round(min(stake * gov["mult"], MAX_POS_FRAC * equity, 0.02 * mk["liq"], state["cash"]), 2)
+            print(f"[PROMOTE] {mk['q'][:60]} | x{gov['mult']:.2f} ({gov['reason']})")
+        elif gov["state"] == "CONTAINED":
+            stake = min(stake, gov["cap"]) if gov["cap"] else round(stake * gov["mult"], 2)
+            print(f"[CONTAIN] {mk['q'][:60]} | mise <= ${stake:.2f} ({gov['reason']})")
+        api_sig = apis.collect_signals(http_get, mk, si[0], _w, cache=api_cache)
+        if api_sig["stake_mult"] != 1.0:
+            stake = round(stake * api_sig["stake_mult"], 2)
+            print(f"[API-SIGNAL] {mk['q'][:60]} | {api_sig['flags']} -> mult x{api_sig['stake_mult']:.2f}")
         if stake < MIN_BET:
             continue
         wts = w_weights if is_w else weights
         srcs_m = {**scored[mid]["srcs"], "gemini": None if is_w else g.get(mid)}
+        collab = sbr.ml_gemini_collaboration(srcs_m, mk["p"], _w, gov=gov, api_sig=api_sig)
         audit = {"verdict": "SKIP", "comment": ""}
         if audits < AUDIT_MAX_PER_CYCLE and GEMINI_AUDIT and get_gemini():
             audits += 1
-            audit = gemini_audit(audit_context(state, mk, si, stake, srcs_m, wts, scored[mid].get("wspec")))
+            audit = gemini_audit(audit_context(state, mk, si, stake, srcs_m, wts, scored[mid].get("wspec"), gov=gov, collab=collab, api_sig=api_sig))
             sbr.gemini_usage(state, "audit", audit["verdict"], today)
             time.sleep(0.5)
         elif GEMINI_AUDIT and get_gemini():
@@ -1244,6 +1273,7 @@ def run_cycle():
 
         open_position(state, mk, si, stake, finals[mid], extra={
             "why": audit["comment"] or "(audit Gemini indisponible)", "family": fam, "audit": audit["verdict"], "tier": tier,
+            "gov": gov["state"], "api_flags": api_sig["flags"],
             "srcs": {k: round(v, 4) for k, v in srcs_m.items() if v is not None}})
         opened += 1
         print(f"[OPEN] {si[0]} {mk['q'][:60]} | mise ${stake:.2f} @ {si[1]:.3f} | edge {si[3]:+.3f} | {audit['verdict']}")
@@ -1324,6 +1354,7 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
             cands.append((best[0], mid, best[1], best[2], best[3], best[4], best[5]))
     opened = 0
     x_audits = 0
+    api_cache = {}
     niche_found = sbr.discover_niches(state)      # niches confirmées d'abord, puis edge décroissant
     for edge, mid, src, p, si, proven, wsig in sorted(
             cands, reverse=True,
@@ -1335,7 +1366,8 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
             why["event"] += 1
             continue
         _w = scored[mid].get("wspec")
-        anti = sbr.in_anti_niche(state, src, _w, sbr.candidate_features(src, si, mk, _w), niche_found) if EXPLORE_ANTI_NICHE else None
+        feats_ = sbr.candidate_features(src, si, mk, _w)
+        anti = sbr.in_anti_niche(state, src, _w, feats_, niche_found) if EXPLORE_ANTI_NICHE else None
         if anti:
             why["niche"] = why.get("niche", 0) + 1
             print(f"[SKIP-NICHE] {mk['q'][:60]} | zone à éviter: {anti}")
@@ -1350,11 +1382,23 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
             why["famille_a_couper"] = why.get("famille_a_couper", 0) + 1
             print(f"[SKIP-FAMILLE] explore_{src} coupée: {g_info}")
             continue
+        gov = sbr.signal_governance(state, f"explore_{src}", _w, feats_, found=niche_found, profile=PROFILE, sim_proven=proven, now=now_utc().timestamp())
+        if gov["state"] == "STOPPED":
+            why["gov_stop"] = why.get("gov_stop", 0) + 1
+            print(f"[SKIP-GOV] {mk['q'][:60]} | {gov['reason']}")
+            continue
         stake = sbr.explore_stake(PROFILE, equity, EXPLORE_MIN_STAKE, EXPLORE_FRAC, proven, wsig)
         stake = min(stake, q_cap) if q_cap else stake
         if g_mult > 1.0:
             stake = min(stake * g_mult, max(stake, PROFILE.max_explore_stake))
             print(f"[BOOST-FAMILLE] explore_{src} x{g_mult}: {g_info}")
+        if gov["state"] == "PROMOTED":
+            stake = min(stake * gov["mult"], max(stake * 1.5, PROFILE.max_explore_stake))
+        elif gov["state"] == "CONTAINED" and gov["cap"]:
+            stake = min(stake, gov["cap"])
+        api_sig = apis.collect_signals(http_get, mk, si[0], _w, cache=api_cache)
+        if api_sig["stake_mult"] != 1.0:
+            stake = stake * api_sig["stake_mult"]
         stake = round(min(stake, state["cash"], 0.02 * mk["liq"]), 2)
         if stake < EXPLORE_MIN_STAKE:
             why["stake<min"] += 1
@@ -1365,9 +1409,10 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
         if sbr.correlation_error(mk["q"], mk["event"], stake, state["positions"].values(), equity, PROFILE, skip_event=True, end_ts=mk.get("end_ts")):
             why["corr"] = why.get("corr", 0) + 1
             continue
-        if EXPLORE_AUDIT and src in EXPLORE_AUDIT_SRCS and x_audits < EXPLORE_AUDIT_MAX and GEMINI_AUDIT and get_gemini():
+        collab = sbr.ml_gemini_collaboration({src: p}, mk["p"], _w, gov=gov, api_sig=api_sig)
+        if ((EXPLORE_AUDIT and src in EXPLORE_AUDIT_SRCS) or collab["force_audit"]) and x_audits < EXPLORE_AUDIT_MAX and GEMINI_AUDIT and get_gemini():
             x_audits += 1
-            _au = gemini_audit(audit_context(state, mk, si, stake, {src: p}, {}, scored[mid].get("wspec")))
+            _au = gemini_audit(audit_context(state, mk, si, stake, {src: p}, {}, _w, gov=gov, collab=collab, api_sig=api_sig))
             sbr.gemini_usage(state, "audit", _au["verdict"], today)
             if _au["verdict"] == "REJECT":
                 why["audit_explore_veto"] = why.get("audit_explore_veto", 0) + 1
@@ -1376,6 +1421,7 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
                 continue
         open_position(state, mk, si, stake, p, extra={
             "family": f"explore_{src}", "explore": True, "audit": "NONE",
+            "gov": gov["state"], "api_flags": api_sig["flags"],
             "why": f"exploration {src} edge {si[3]:+.3f}" + (" (cellule SIM prouvée, mise x2)" if proven else ""),
             "srcs": {src: round(p, 4)}})
         exp_x += stake
@@ -1474,6 +1520,7 @@ def _report_books_and_lab(state):
             out.append(f"| {name} | {thr} | {n} | {wr:.0%} | {roi:+.1%} | {'n/a' if t is None else format(t, '.1f')} | {sbr.sim_badge(name, thr, n, roi, t, ok, SIM_MIN_N, SIM_MIN_T)} |")
     out += sbr.quarantine_report(state, now_utc().timestamp())
     out += sbr.niche_report(state)
+    out += sbr.governance_report(state, now_utc().timestamp())
     return out
 
 
