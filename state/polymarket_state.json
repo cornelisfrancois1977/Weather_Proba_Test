@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.5700000000000001,
+   "mark": 0.5760000000000001,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.5569999999999999,
+   "mark": 0.5700000000000001,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -280,7 +280,7 @@
    "opened": "2026-12-10",
    "p_final": 0.05,
    "edge": 0.06499999999999995,
-   "mark": 0.884,
+   "mark": 0.887,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.96,
+   "mark": 0.961,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -343,7 +343,7 @@
    "opened": "2026-12-13",
    "p_final": 0.35,
    "edge": 0.135,
-   "mark": 0.15000000000000002,
+   "mark": 0.19099999999999995,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -406,7 +406,7 @@
    "opened": "2026-12-14",
    "p_final": 0.05,
    "edge": 0.07499999999999996,
-   "mark": 0.72,
+   "mark": 0.71,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -11252,6 +11252,12 @@
    "equity": 942.37,
    "cash": 822.42,
    "open": 20
+  },
+  {
+   "date": "2026-12-15",
+   "equity": 943.22,
+   "cash": 822.42,
+   "open": 20
   }
  ],
  "eval": {
@@ -18872,7 +18878,7 @@
    }
   },
   "2026-12-15": {
-   "equity": 942.37,
+   "equity": 943.22,
    "skill": {
     "stat": -0.0417,
     "ml": -0.0751,
@@ -28158,7 +28164,7 @@
    "postmortem:OK": 8
   },
   "2026-12-15": {
-   "probs:CACHE": 628,
+   "probs:CACHE": 664,
    "probs:OK": 17,
    "postmortem:OK": 7,
    "probs:ERR": 3
@@ -28168,11 +28174,11 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 213,
-  "pool": 224,
-  "gen_items": 40,
-  "gen_scored": 40,
-  "ts": "2026-12-15 16:43 UTC",
+  "scored_total": 211,
+  "pool": 222,
+  "gen_items": 39,
+  "gen_scored": 39,
+  "ts": "2026-12-15 17:01 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
