@@ -301,7 +301,10 @@ def fetch_forecast(http_get, icao):
             mu[t] = float(np.mean(vals))
     if mu:
         _OM_FAIL_STREAK = 0
-        return {"mu": mu, "today": times[0], "n_models": len(keys)}
+        if len(keys) < 2:
+            print(f"[WEATHER-LOW-INFO] {icao}: seulement {len(keys)} modèle(s) Open-Meteo disponible(s).", flush=True)
+        return {"mu": mu, "today": times[0], "n_models": len(keys), "utc_offset": d.get("utc_offset_seconds")}
+    print(f"[WEATHER-LOW-INFO] {icao}: aucune prévision Open-Meteo utilisable.", flush=True)
     return None
 
 def fetch_weather_raw(http_get, gamma, now):
