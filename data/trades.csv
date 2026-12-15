@@ -195,3 +195,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-15T00:01:07+00:00,settle,7761377,Will the highest temperature in Munich be 5°C on December 14?,YES,12.9032,0.0,-2.0,,
 2026-12-15T00:01:07+00:00,settle,7761323,Will the highest temperature in Paris be 11°C on December 14?,NO,4.3956,1.0,2.3956,,
 2026-12-15T01:01:05+00:00,settle,7761312,Will the highest temperature in London be 12°C on December 14?,YES,16.0,0.0,-2.0,,
+2026-12-15T03:00:52+00:00,settle,7761410,Will the highest temperature in Hong Kong be 23°C on December 14?,NO,4.9383,0.0,-2.0,,
