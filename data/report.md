@@ -1,12 +1,12 @@
-## Polymarket paper — 2026-12-15 18:01 UTC
+## Polymarket paper — 2026-12-15 19:01 UTC
 
-Equity $942.78 (départ $1,000, -5.7%) | cash $822.42 | 20 paris ouverts | exposition $95.66
+Equity $943.66 (départ $1,000, -5.6%) | cash $822.42 | 20 paris ouverts | exposition $95.66
 Paris clos: 89 | taux de réussite 37% | ROI sur mises -15.9%
 
 **Poids appris:** stat 0%, ml 0%, gemini 25% (le prix garde 75%)
 **Skill backtest vs prix (Brier):** {'platt': -0.0126, 'logit': -0.0154, 'hgb': -0.082} sur 564 marchés
-**Skill LIVE vs prix (résolutions réelles):** stat: -4.2% (n=28) | ml: -7.5% (n=28) | gemini: -57.1% (n=23) | weather: -627.0% (n=500) | final: -8.5% (n=500)
-**Météo:** poids 0% | 684 événements résolus (preuve requise: 25) | biais °C / échelle sigma: LEMD +0.2/x1.26, KDAL +0.4/x0.84, LTFM +0.2/x0.78, VHHH +0.1/x0.80, MPMG +0.4/x0.79, KAUS +0.2/x0.81, OEJN +0.6/x0.73, KDEN +0.2/x0.91, SBGR +0.0/x0.84, EPWA +0.3/x0.73, FACT +0.0/x0.86, KMIA +0.5/x0.81, RCSS +0.9/x1.00, CYYZ +0.6/x0.75, LLBG +0.2/x0.80, RJTT +0.3/x0.80, KSFO -0.0/x0.75, LIMC +0.6/x0.80, ZSPD +0.3/x0.91, WSSS +0.7/x0.76, LFPB +0.1/x1.06, NZWN +1.5/x0.90, EHAM +0.0/x0.67, EDDM -0.5/x1.13, KHOU +0.5/x0.82, EFHK +0.0/x0.71, ZUUU +0.3/x0.97, SAEZ +0.1/x0.87, EGLC +0.3/x0.76, ZBAA +0.6/x0.83, KLAX +0.2/x0.74, ZUCK -0.1/x0.79, WMKK +0.4/x0.94, KORD +0.1/x0.80, RKPK +0.1/x1.12, KATL +0.1/x0.75, KSEA +0.3/x0.76, OPKC +0.3/x0.84, ZHHH -0.1/x0.94, ZSQD -0.0/x0.95, MMMX +0.0/x0.75, LTAC +0.4/x0.92, UUWW +0.1/x0.79, KLGA +0.3/x0.74, ZGSZ -0.1/x0.93, RKSI +0.3/x0.77, RPLL +0.2/x1.02, VILK -0.1/x0.79, ZGGG +0.2/x1.07
+**Skill LIVE vs prix (résolutions réelles):** stat: -4.2% (n=28) | ml: -7.5% (n=28) | gemini: -57.1% (n=23) | weather: -519.6% (n=500) | final: -7.3% (n=500)
+**Météo:** poids 0% | 685 événements résolus (preuve requise: 25) | biais °C / échelle sigma: LEMD +0.2/x1.26, KDAL +0.4/x0.84, LTFM +0.2/x0.78, VHHH +0.1/x0.80, MPMG +0.4/x0.79, KAUS +0.2/x0.81, OEJN +0.6/x0.73, KDEN +0.2/x0.91, SBGR +0.0/x0.84, EPWA +0.3/x0.73, FACT +0.0/x0.86, KMIA +0.5/x0.81, RCSS +0.9/x1.00, CYYZ +0.6/x0.75, LLBG +0.2/x0.80, RJTT +0.3/x0.80, KSFO -0.0/x0.75, LIMC +0.6/x0.80, ZSPD +0.3/x0.91, WSSS +0.7/x0.76, LFPB +0.1/x1.06, NZWN +1.5/x0.90, EHAM +0.0/x0.67, EDDM -0.5/x1.13, KHOU +0.5/x0.82, EFHK +0.0/x0.71, ZUUU +0.3/x0.97, SAEZ +0.1/x0.87, EGLC +0.3/x0.76, ZBAA +0.6/x0.83, KLAX +0.2/x0.74, ZUCK -0.1/x0.79, WMKK +0.4/x0.94, KORD +0.1/x0.80, RKPK +0.1/x1.12, KATL +0.1/x0.75, KSEA +0.3/x0.76, OPKC +0.3/x0.84, ZHHH -0.1/x0.94, ZSQD -0.0/x0.95, MMMX +0.0/x0.75, LTAC +0.4/x0.92, UUWW +0.1/x0.79, KLGA +0.3/x0.74, ZGSZ -0.1/x0.93, RKSI +0.3/x0.77, RPLL +0.2/x1.02, VILK -0.1/x0.78, ZGGG +0.2/x1.07
 
 **Livre principal:** 38 clos | réussite 37% | P&L $-80.20 | ROI -19.4%
 **Livre exploration:** 51 clos | réussite 37% | P&L $-1.72 | ROI -1.7%
@@ -34,27 +34,27 @@ Exploration ouverte: 15 paris, $30.00 exposés
 | ml | 0.12 | 1 | 0% | -100.0% | n/a |  |
 | stat | 0.02 | 18 | 17% | -42.6% | -1.2 |  |
 | stat | 0.03 | 16 | 19% | -35.5% | -0.9 |  |
-| weather_L0 | 0.02 | 287 | 30% | -24.2% | -2.6 |  |
-| weather_L0 | 0.03 | 274 | 30% | -22.6% | -2.3 |  |
-| weather_L0 | 0.05 | 258 | 29% | -20.9% | -2.0 |  |
-| weather_L0 | 0.08 | 221 | 28% | -20.1% | -1.7 |  |
-| weather_L0 | 0.12 | 176 | 26% | -20.6% | -1.6 |  |
+| weather_L0 | 0.02 | 290 | 30% | -23.7% | -2.5 |  |
+| weather_L0 | 0.03 | 276 | 30% | -21.8% | -2.2 |  |
+| weather_L0 | 0.05 | 260 | 30% | -20.1% | -1.9 |  |
+| weather_L0 | 0.08 | 223 | 28% | -19.1% | -1.6 |  |
+| weather_L0 | 0.12 | 178 | 26% | -19.4% | -1.5 |  |
 | weather_L1 | 0.02 | 2 | 0% | -100.0% | n/a |  |
 | weather_L1 | 0.03 | 2 | 0% | -100.0% | n/a |  |
 | weather_L1 | 0.05 | 1 | 0% | -100.0% | n/a |  |
 | weather_L1 | 0.08 | 1 | 0% | -100.0% | n/a |  |
 | weather_L1 | 0.12 | 1 | 0% | -100.0% | n/a |  |
-| weather | 0.02 | 289 | 29% | -24.7% | -2.6 |  |
-| weather | 0.03 | 276 | 30% | -23.1% | -2.4 |  |
-| weather | 0.05 | 259 | 29% | -21.2% | -2.0 |  |
-| weather | 0.08 | 222 | 27% | -20.4% | -1.7 |  |
-| weather | 0.12 | 177 | 25% | -21.1% | -1.6 |  |
+| weather | 0.02 | 292 | 29% | -24.2% | -2.6 |  |
+| weather | 0.03 | 278 | 30% | -22.3% | -2.3 |  |
+| weather | 0.05 | 261 | 30% | -20.4% | -2.0 |  |
+| weather | 0.08 | 224 | 28% | -19.5% | -1.7 |  |
+| weather | 0.12 | 179 | 26% | -19.9% | -1.5 |  |
 
 **Quarantaine:** famille/poche exclue après des pertes (le labo contrefactuel continue de tourner)
 
 | Poche | État | Détail |
 |---|---|---|
-| explore_weather | QUARANTINED | encore 1859 min — ROI -28.2% < -20% sur 30 clos |
+| explore_weather | QUARANTINED | encore 1800 min — ROI -28.2% < -20% sur 30 clos |
 
 **Niches détectées** (labo contrefactuel, 54 cellules évaluées; ROI par $ au prix d'achat; confiance corrigée des tests multiples z=3.11; 2 moitiés chronologiques positives requises)
 
@@ -68,7 +68,7 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 | weather_L0|NO&px<.15 | 33 | -79.2% | À ÉVITER |
 | weather|px<.15 | 60 | -74.1% | À ÉVITER |
 | weather_L0|px<.15 | 60 | -74.1% | À ÉVITER |
-| weather|e<.05 | 23 | -62.5% | À ÉVITER |
+| weather|e<.05 | 24 | -64.1% | À ÉVITER |
 
 **Edge prédit vs ROI réalisé** (paris réels; ratio < 0 = le modèle voit un avantage qui n'existe pas):
 
@@ -80,27 +80,27 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will Satoshi move any Bitcoin in 2026? | NO | $18.23 | 0.53 | $33.88 | 01-01 | Pari cohérent. Les règles de résolution via Arkham sont claires, la liquidité est bonne et l'horizon temporel est valide. Aucun signal aberrant détecté. |
-| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $21.32 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
-| Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $20.92 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
-| Russia military action against an EU country by December 31, 2026? | NO | $9.33 | 0.72 | $12.25 | 01-01 | Pari cohérent. Les règles définissent précisément les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidité et l'horizon. Pas de doublon. |
-| Will Spider-Man: Brand New Day be the top grossing movie of 2026? | NO | $8.93 | 0.24 | $4.37 | 01-08 | Pari cohérent avec une liquidité suffisante et un edge fondé. Pas d'aberration réglementaire ou de source détectée. |
+| Will Satoshi move any Bitcoin in 2026? | NO | $18.23 | 0.53 | $33.91 | 01-01 | Pari cohérent. Les règles de résolution via Arkham sont claires, la liquidité est bonne et l'horizon temporel est valide. Aucun signal aberrant détecté. |
+| Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $22.14 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
+| Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $21.80 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
+| Russia military action against an EU country by December 31, 2026? | NO | $9.33 | 0.72 | $12.27 | 01-01 | Pari cohérent. Les règles définissent précisément les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidité et l'horizon. Pas de doublon. |
+| Will Spider-Man: Brand New Day be the top grossing movie of 2026? | NO | $8.93 | 0.24 | $3.64 | 01-08 | Pari cohérent avec une liquidité suffisante et un edge fondé. Pas d'aberration réglementaire ou de source détectée. |
 | Jensen Huang announced resignation or removal again by December 31, 2026? | NO | $2.00 | 0.85 | $2.26 | 01-01 | exploration gemini edge +0.102 |
 | Will Ethereum dip to $800 by December 31, 2026? | NO | $2.00 | 0.87 | $2.24 | 01-01 | exploration gemini edge +0.082 |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | NO | $2.00 | 0.85 | $2.15 | 01-01 | exploration gemini edge +0.095 |
-| Howard Lutnick out as Secretary of Commerce by December 31? | NO | $2.00 | 0.85 | $1.99 | 01-01 | exploration gemini edge +0.095 |
+| Howard Lutnick out as Secretary of Commerce by December 31? | NO | $2.00 | 0.85 | $2.01 | 01-01 | exploration gemini edge +0.095 |
 | Will the average Ornn H100 rental price in December 2026 be above $3.20? | NO | $2.00 | 0.89 | $2.22 | 01-01 | exploration gemini edge +0.065 |
-| Will the average Ornn B200 rental price in December 2026 be above $8.60? | NO | $2.00 | 0.43 | $2.68 | 01-01 | exploration gemini edge +0.075 |
-| Marine Le Pen French presidential odds leader on December 31? | NO | $2.00 | 0.46 | $1.06 | 12-31 | exploration ml edge +0.081 |
+| Will the average Ornn B200 rental price in December 2026 be above $8.60? | NO | $2.00 | 0.43 | $2.59 | 01-01 | exploration gemini edge +0.075 |
+| Marine Le Pen French presidential odds leader on December 31? | NO | $2.00 | 0.46 | $1.05 | 12-31 | exploration ml edge +0.081 |
 | Will the average Ornn B300 rental price in December 2026 be above $11.00? | YES | $2.00 | 0.33 | $0.80 | 01-01 | exploration gemini edge +0.175 |
-| Will Ethereum dip to $1,000 in December? | NO | $2.00 | 0.89 | $2.03 | 01-01 | exploration gemini edge +0.065 |
+| Will Ethereum dip to $1,000 in December? | NO | $2.00 | 0.89 | $2.04 | 01-01 | exploration gemini edge +0.065 |
 | Will the U.S. invade Cuba in 2026? | NO | $2.00 | 0.91 | $2.12 | 01-01 | exploration gemini edge +0.066 |
 
 ## Contexte d'analyse (à coller avec le rapport dans Claude)
 
 Consigne: Tu analyses un rapport de paper trading Polymarket (3 bots comparés ou un seul). Règles: (1) échantillons petits: ne conclus rien sur n<30 grappes; (2) les paris d'une même grappe (même sous-jacent, même jour) comptent pour un seul résultat; (3) sépare ce que les changements listés ci-dessous ont pu modifier de ce qui est antérieur; (4) traite les « Alertes automatiques » en premier; (5) ne propose aucun réglage automatique de seuil: suggestions à valider par un humain. Termine par 3 actions priorisées et ce qu'il faudra regarder dans le prochain rapport.
 
-Généré: 2026-12-15 18:01 UTC
+Généré: 2026-12-15 19:01 UTC
 
 Bot: bot1_weather_generic | version stratégie: 2026-12-08-learn1
 
@@ -119,7 +119,7 @@ Changements livrés (dates de livraison, pas forcément de déploiement):
 - 2026-12-12 — Skill gate: mise plafonnée à la probation si skill live de la source < -15 % (n>=30, fenêtre 100); ne bloque pas, se libère seul [SKILL_GATE=0]
 
 Réglages actifs: GEMINI_MODE=blend, GEMINI_PROBS=True, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'equity'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
-Dernier cycle (2026-12-15 18:01 UTC): marchés scorés 222/233, génériques 38/38, nouveaux paris principal 0 + exploration 0
-Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-15; aujourd'hui {'probs:CACHE': 700, 'probs:OK': 17, 'postmortem:OK': 7, 'probs:ERR': 3}; hier {'probs:CACHE': 803, 'probs:OK': 32, 'probs:ERR': 2, 'postmortem:OK': 8}
+Dernier cycle (2026-12-15 19:01 UTC): marchés scorés 200/222, génériques 39/39, nouveaux paris principal 0 + exploration 0
+Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-15; aujourd'hui {'probs:CACHE': 736, 'probs:OK': 17, 'postmortem:OK': 7, 'probs:ERR': 3}; hier {'probs:CACHE': 803, 'probs:OK': 32, 'probs:ERR': 2, 'postmortem:OK': 8}
 Vetos d'exploration en attente de résolution: 0
 Familles d'exploration (grappes, 45 j): explore_gemini: keep (n=5, grappes=5<10); explore_ml: keep (n=1, grappes=1<10); explore_weather: keep (n=45 grappes=45 ROI/grappe -8% IC95 unilat [-52%, +36%])
