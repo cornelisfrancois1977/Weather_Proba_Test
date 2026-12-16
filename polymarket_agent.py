@@ -73,7 +73,7 @@ EXPLORE_ANTI_NICHE = os.environ.get("EXPLORE_ANTI_NICHE", "1") == "1"
 EXPLORE_QUARANTINE = os.environ.get("EXPLORE_QUARANTINE", "1") == "1"
 EXPLORE_BANDIT = os.environ.get("EXPLORE_BANDIT", "1") == "1"   # coupe/favorise les familles d'exploration selon les bornes d'ROI (family_gate.py)
 EXPLORE_BREAKER = os.environ.get("EXPLORE_BREAKER", "1") == "1"   # frein de sécurité: pas de nouvelles positions d'exploration si les pertes dépassent 5 % du capital sur 30 j
-PROFILE = _dc_replace(sbr.BOT_1_PROFILE, bankroll=BANKROLL0)   # règles communes: shared_bot_rules.py
+PROFILE = _dc_replace(sbr.BOT_1_PROFILE, bankroll=BANKROLL0, weather_signal_edge=0.25, weather_signal_max_edge=0.35)   # aligné sur Bot 2 (seuil météo sélectif)
 STATE_FILE = "state/polymarket_state.json"
 TRAIN_FILE = "data/train.csv"
 SNAP_FILE = "data/snapshots.jsonl"
@@ -85,7 +85,7 @@ GENERIC_ENABLED = os.environ.get("GENERIC", "1") == "1"
 SCAN_MAX = 300                 # marchés lus par cycle (triés par volume 24h)
 HIST_MAX = int(os.environ.get("HIST_MAX", "25"))   # marchés avec historique de prix (coûte 1 appel chacun)
 MIN_LIQ, MIN_VOL = 5_000.0, 20_000.0
-DAYS_MIN, DAYS_MAX = 1.0, 45.0 # résolution rapide = apprentissage rapide, capital qui tourne
+DAYS_MIN, DAYS_MAX = 1.0, 14.0 # résolution rapide = apprentissage rapide, capital qui tourne (aligné Bot 3)
 PRICE_MIN, PRICE_MAX = 0.05, 0.95
 MAX_SPREAD = 0.04
 
@@ -121,7 +121,7 @@ EXPLORE_EDGE_MAX = 0.25        # au-delà: probable erreur de données, pas un e
 EXPLORE_MAX_OPEN = int(os.environ.get("EXPLORE_MAX_OPEN", "30"))
 EXPLORE_MAX_NEW = int(os.environ.get("EXPLORE_MAX_NEW", "8"))            # par cycle
 EXPLORE_MAX_FRAC = float(os.environ.get("EXPLORE_MAX_FRAC", "0.08"))        # exposition totale du livre d'exploration, en part de l'equity
-EXPLORE_MIN_Q, EXPLORE_MIN_COST = 0.15, 0.10
+EXPLORE_MIN_Q, EXPLORE_MIN_COST = 0.18, 0.15
 EXPLORE_MIN_STAKE = float(os.environ.get("EXPLORE_MIN_STAKE", "2.0"))   # les tranches météo sont peu profondes: 2% de la liquidité < 5$
 EXPLORE_MIN_SKILL = -0.25      # pas d'exploration sur une source dont le skill LIVE (n>=LIVE_MIN_N) est < -25%, sauf cellule SIM prouvée
 COOLDOWN_DAYS = 7
@@ -139,7 +139,7 @@ EVAL_KEEP = 500
 # Gemini
 GEMINI_MODE = os.environ.get("GEMINI_MODE", "blend")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "auto")
-GEMINI_PROBS = os.environ.get("GEMINI_PROBS", "1") == "1"   # 0 = plus d'appels de probabilité (le veto/audit reste actif)
+GEMINI_PROBS = os.environ.get("GEMINI_PROBS", "0") == "1"   # 0 = plus d'appels de probabilité (veto/audit reste actif, aligné Bot 3)
 GEMINI_N, GEMINI_EXPLORE, GEMINI_TTL_DAYS = 12, 4, 3
 EXPLORE_AUDIT = os.environ.get("EXPLORE_AUDIT", "1") == "1"            # veto Gemini aussi sur certaines familles d'exploration
 EXPLORE_AUDIT_SRCS = set(os.environ.get("EXPLORE_AUDIT_SRCS", "equity").split(","))
