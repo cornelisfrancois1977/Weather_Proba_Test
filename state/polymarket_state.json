@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.45099999999999996,
+   "mark": 0.44199999999999995,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -54,7 +54,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.08199999999999996,
-   "mark": 0.968,
+   "mark": 0.97,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -74,7 +74,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5372080863900855,
    "edge": 0.21779191360991446,
-   "mark": 0.049000000000000044,
+   "mark": 0.05300000000000005,
    "why": "Pari coh\u00e9rent avec une liquidit\u00e9 suffisante et un edge fond\u00e9. Pas d'aberration r\u00e9glementaire ou de source d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -176,7 +176,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5,
    "edge": 0.07499999999999996,
-   "mark": 0.54,
+   "mark": 0.51,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.44499999999999995,
+   "mark": 0.43500000000000005,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -259,7 +259,7 @@
    "opened": "2026-12-09",
    "p_final": 0.5,
    "edge": 0.175,
-   "mark": 0.051,
+   "mark": 0.055,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -280,7 +280,7 @@
    "opened": "2026-12-10",
    "p_final": 0.05,
    "edge": 0.06499999999999995,
-   "mark": 0.868,
+   "mark": 0.87,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.959,
+   "mark": 0.958,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -12334,6 +12334,128 @@
    "spread": 0.014999999999999993,
    "dl": 2.2909095323720465,
    "ev": "1526684"
+  },
+  "7808764": {
+   "ts": 1797418853.599245,
+   "p_mkt": 0.965,
+   "weather": 0.3283735236741052,
+   "gemini": null,
+   "final": 0.9649999999999999,
+   "x": null,
+   "wspec": {
+    "city": "moscow",
+    "icao": "UUWW",
+    "unit": "C",
+    "date": "2026-12-16",
+    "lo": -6,
+    "hi": -6,
+    "mu_c": -6.766666666666667,
+    "lead": 0,
+    "sigma_c": 0.9295875855176404
+   },
+   "ask": 0.97,
+   "bid": 0.96,
+   "liq": 100.0826,
+   "spread": 0.010000000000000009,
+   "dl": 0.04095733422372076,
+   "ev": "1558619"
+  },
+  "7808765": {
+   "ts": 1797418853.599245,
+   "p_mkt": 0.03,
+   "weather": 0.09803332632901385,
+   "gemini": null,
+   "final": 0.03,
+   "x": null,
+   "wspec": {
+    "city": "moscow",
+    "icao": "UUWW",
+    "unit": "C",
+    "date": "2026-12-16",
+    "lo": -5,
+    "hi": -5,
+    "mu_c": -6.766666666666667,
+    "lead": 0,
+    "sigma_c": 0.9295875855176404
+   },
+   "ask": 0.048,
+   "bid": 0.012,
+   "liq": 234.337512,
+   "spread": 0.036000000000000004,
+   "dl": 0.04095733396984913,
+   "ev": "1558619"
+  },
+  "7808797": {
+   "ts": 1797418853.599245,
+   "p_mkt": 0.0005,
+   "weather": 0.3810545168045219,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "amsterdam",
+    "icao": "EHAM",
+    "unit": "C",
+    "date": "2026-12-16",
+    "lo": 10,
+    "hi": 10,
+    "mu_c": 10.533333333333333,
+    "lead": 0,
+    "sigma_c": 0.7851429379528837
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 6411.43189,
+   "spread": -0.009000000000000001,
+   "dl": 0.04095732612190423,
+   "ev": "1558622"
+  },
+  "7808798": {
+   "ts": 1797418853.599245,
+   "p_mkt": 0.9775,
+   "weather": 0.4148426759564679,
+   "gemini": null,
+   "final": 0.9774999999999999,
+   "x": null,
+   "wspec": {
+    "city": "amsterdam",
+    "icao": "EHAM",
+    "unit": "C",
+    "date": "2026-12-16",
+    "lo": 11,
+    "hi": 11,
+    "mu_c": 10.533333333333333,
+    "lead": 0,
+    "sigma_c": 0.7851429379528837
+   },
+   "ask": 0.994,
+   "bid": 0.961,
+   "liq": 1198.99015,
+   "spread": 0.03300000000000003,
+   "dl": 0.04095732587907049,
+   "ev": "1558622"
+  },
+  "7807938": {
+   "ts": 1797418853.599245,
+   "p_mkt": 0.0525,
+   "stat": 0.07587755973704499,
+   "ml": 0.07952344940298996,
+   "gemini": null,
+   "final": 0.0525,
+   "x": {
+    "logit_p": -2.8930137673590033,
+    "chg_1d": 0.0,
+    "chg_7d": 0.0,
+    "std_7d": 0.0,
+    "log_days": 1.7490793144286494
+   },
+   "wspec": null,
+   "ask": 0.053,
+   "bid": 0.052,
+   "liq": 36390.16026,
+   "spread": 0.0010000000000000009,
+   "dl": 4.749306934583518,
+   "ev": "1558463"
   }
  },
  "cooldown": {
@@ -14711,6 +14833,12 @@
   {
    "date": "2026-12-16",
    "equity": 930.07,
+   "cash": 822.42,
+   "open": 19
+  },
+  {
+   "date": "2026-12-16",
+   "equity": 929.4,
    "cash": 822.42,
    "open": 19
   }
@@ -22412,7 +22540,7 @@
    }
   },
   "2026-12-16": {
-   "equity": 930.07,
+   "equity": 929.4,
    "skill": {
     "stat": -0.0279,
     "ml": -0.0677,
@@ -32145,11 +32273,11 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 326,
-  "pool": 326,
+  "scored_total": 320,
+  "pool": 331,
   "gen_items": 44,
   "gen_scored": 44,
-  "ts": "2026-12-16 10:01 UTC",
+  "ts": "2026-12-16 11:01 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
@@ -32173,7 +32301,7 @@
    "GENERIC_BET": null,
    "STRATEGY_VERSION": "2026-12-08-learn1"
   },
-  "raw": 156,
+  "raw": 157,
   "cands": 25
  }
 }
