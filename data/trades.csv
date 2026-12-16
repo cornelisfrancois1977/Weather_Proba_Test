@@ -197,3 +197,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-15T01:01:05+00:00,settle,7761312,Will the highest temperature in London be 12°C on December 14?,YES,16.0,0.0,-2.0,,
 2026-12-15T03:00:52+00:00,settle,7761410,Will the highest temperature in Hong Kong be 23°C on December 14?,NO,4.9383,0.0,-2.0,,
 2026-12-15T07:00:53+00:00,settle,7763605,Will the highest temperature in New York City be between 62-63°F on December 14?,NO,5.6338,0.0,-2.0,,
+2026-12-16T06:01:02+00:00,settle,691340,AI bubble burst in 2026?,NO,3.8835,0.0,-2.0,,
