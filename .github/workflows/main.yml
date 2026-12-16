@@ -46,6 +46,7 @@ jobs:
       GEMINI_MODE: blend           # Gemini mesuré mais ne décide pas (passer à blend après preuve)
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'auto' }}
       GEMINI_AUDIT: "1"             # veto des aberrations + commentaire de chaque pari et de chaque résultat
+      GEMINI_PROBS: "0"             # désactive les appels de probabilités Gemini (skill négatif)
       EMAIL_HOUR_UTC: "23"
       DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
       FORCE_EMAIL: ${{ inputs.force_email && '1' || '0' }}

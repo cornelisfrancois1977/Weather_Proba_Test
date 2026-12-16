@@ -139,7 +139,24 @@ EVAL_KEEP = 500
 # Gemini
 GEMINI_MODE = os.environ.get("GEMINI_MODE", "blend")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "auto")
-GEMINI_PROBS = os.environ.get("GEMINI_PROBS", "0") == "1"   # 0 = plus d'appels de probabilité (veto/audit reste actif, aligné Bot 3)
+_FLAG_TRUE = {"1", "true", "yes", "on", "oui"}
+_FLAG_FALSE = {"0", "false", "no", "off", "non"}
+
+
+def _flag(name, default="0"):
+    raw = os.environ.get(name)
+    if raw is None or raw.strip() == "":
+        return default.strip().lower() in _FLAG_TRUE
+    v = raw.strip().lower()
+    if v in _FLAG_TRUE:
+        return True
+    if v in _FLAG_FALSE:
+        return False
+    print(f"[CFG] ATTENTION: {name}={raw!r} non reconnu -> défaut {default!r} appliqué")
+    return default.strip().lower() in _FLAG_TRUE
+
+
+GEMINI_PROBS = _flag("GEMINI_PROBS", "0")   # 0 = plus d'appels de probabilité (veto/audit reste actif, aligné Bot 3)
 GEMINI_N, GEMINI_EXPLORE, GEMINI_TTL_DAYS = 12, 4, 3
 EXPLORE_AUDIT = os.environ.get("EXPLORE_AUDIT", "1") == "1"            # veto Gemini aussi sur certaines familles d'exploration
 EXPLORE_AUDIT_SRCS = set(os.environ.get("EXPLORE_AUDIT_SRCS", "equity").split(","))
@@ -147,7 +164,7 @@ EXPLORE_AUDIT_MAX = int(os.environ.get("EXPLORE_AUDIT_MAX", "3"))          # aud
 GEMINI_HARM_SKILL = float(os.environ.get("GEMINI_HARM_SKILL", "-0.30"))     # skill live sous ce seuil (n >= GEMINI_HARM_N): plus d'appels de probabilité
 GEMINI_HARM_N = int(os.environ.get("GEMINI_HARM_N", "30"))
 WEATHER_BLOCK_SKILL = float(os.environ.get("WEATHER_BLOCK_SKILL", "-0.15"))   # skill météo live sous ce seuil (n >= 100): pas de pari météo au livre principal
-GEMINI_AUDIT = os.environ.get("GEMINI_AUDIT", "1") == "1"   # Gemini peut OPPOSER SON VETO à un pari (jamais en ajouter)
+GEMINI_AUDIT = _flag("GEMINI_AUDIT", "1")   # Gemini peut OPPOSER SON VETO à un pari (jamais en ajouter)
 AUDIT_MAX_PER_CYCLE = 15
 EMAIL_HOUR_UTC = int(os.environ.get("EMAIL_HOUR_UTC", "23"))     # 23h UTC = 18h EST
 FORCE_EMAIL = os.environ.get("FORCE_EMAIL", "0") == "1"
@@ -524,6 +541,8 @@ def _ask_gemini(client, mk, today):
 
 
 def gemini_probs(state, mks, today):
+    if not GEMINI_PROBS or gemini_harmful(state):
+        return {}
     client = get_gemini()
     if not client:
         return {}
@@ -1027,6 +1046,7 @@ def run_cycle():
         print("[ML] Pas assez de données d'entraînement (lance --bootstrap). Seul le prix du marché est utilisé: aucun pari.")
     weights = source_weights(state, models)
     print(f"[WEIGHTS] {weights} | Gemini mode: {GEMINI_MODE}")
+    print(f"[CFG] GENERIC_ENABLED={GENERIC_ENABLED} | HIST_MAX={HIST_MAX} | GEMINI_PROBS={GEMINI_PROBS} | GEMINI_AUDIT={GEMINI_AUDIT} | GEMINI_HARM_SKILL={GEMINI_HARM_SKILL} | WEATHER_BLOCK_SKILL={WEATHER_BLOCK_SKILL}")
 
     raw = fetch_open_markets() if GENERIC_ENABLED else []
     cands = [mk for mk in (parse_market(m) for m in raw) if tradable(mk)]
@@ -1089,20 +1109,25 @@ def run_cycle():
     # 3. Scorer les marchés génériques en parallèle (8 threads au lieu de 80 appels séquentiels)
     gen_items = [(mid, mk) for mid, mk in pool.items() if mid not in wspec]
     ex = ThreadPoolExecutor(max_workers=8)
+    gen_err, gen_first_err = 0, None
     try:
         futs = {ex.submit(score_market, mk, models, now_ts): mid for mid, mk in gen_items}
-        for fut in as_completed(futs, timeout=60):
+        for fut in as_completed(futs, timeout=float(os.environ.get("SCORE_TIMEOUT", "90"))):
             mid = futs[fut]
             try:
                 s = fut.result(timeout=1)
                 if s:
                     scored[mid] = s
-            except Exception:
-                pass
+            except Exception as _e:
+                gen_err += 1
+                if gen_first_err is None:
+                    gen_first_err = f"{type(_e).__name__}: {_e}"
     except TimeoutError:
         print("[SCORE] Timeout partiel sur le scoring générique, poursuite du cycle...", flush=True)
     finally:
         ex.shutdown(wait=False, cancel_futures=True)
+    if gen_err:
+        print(f"[SCORE] {gen_err} erreur(s) sur le scoring générique (ex: {gen_first_err})", flush=True)
     print(f"[SCORE] Total scorés : {len(scored)}/{len(pool)}", flush=True)
     ac.record_cycle(state, scored_total=len(scored), pool=len(pool), gen_items=len(gen_items),
                     gen_scored=sum(1 for _m in scored if _m not in wspec))
