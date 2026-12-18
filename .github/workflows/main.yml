@@ -112,20 +112,20 @@ jobs:
 
       - name: Tests internes (sans réseau)
         if: steps.check_schedule.outputs.should_run == 'true'
-        run: python polymarket_agent.py --selftest
+        run: python polymarket_agent_llm_arena.py --selftest
 
       - name: Bootstrap historique
         if: steps.check_schedule.outputs.should_run == 'true'
         run: |
           if [ "${{ inputs.bootstrap }}" = "true" ] || [ ! -f data/train.csv ] || [ $(wc -l < data/train.csv) -lt 200 ]; then
-            python polymarket_agent.py --bootstrap
+            python polymarket_agent_llm_arena.py --bootstrap
           else
             echo "data/train.csv déjà prêt ($(wc -l < data/train.csv) lignes), bootstrap ignoré."
           fi
 
       - name: Cycle paper (météo + générique)
         if: steps.check_schedule.outputs.should_run == 'true'
-        run: python polymarket_agent.py
+        run: python polymarket_agent_llm_arena.py
 
       - name: Commit état et données
         if: ${{ steps.check_schedule.outputs.should_run == 'true' && always() && !inputs.dry_run }}
