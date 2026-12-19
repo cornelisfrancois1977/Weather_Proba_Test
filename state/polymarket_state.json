@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.764,
+   "mark": 0.769,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -34,7 +34,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.10199999999999998,
-   "mark": 0.962,
+   "mark": 0.964,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -176,7 +176,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5,
    "edge": 0.07499999999999996,
-   "mark": 0.89,
+   "mark": 0.88,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.757,
+   "mark": 0.763,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -238,7 +238,7 @@
    "opened": "2026-12-08",
    "p_final": 0.4604894745289895,
    "edge": 0.08051052547101056,
-   "mark": 0.07599999999999996,
+   "mark": 0.07699999999999996,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -259,7 +259,7 @@
    "opened": "2026-12-09",
    "p_final": 0.5,
    "edge": 0.175,
-   "mark": 0.036,
+   "mark": 0.035,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.946,
+   "mark": 0.947,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -385,7 +385,7 @@
    "opened": "2026-12-14",
    "p_final": 0.05,
    "edge": 0.07499999999999996,
-   "mark": 0.991,
+   "mark": 0.987,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -13051,6 +13051,12 @@
    "equity": 953.07,
    "cash": 822.42,
    "open": 19
+  },
+  {
+   "date": "2026-12-19",
+   "equity": 953.43,
+   "cash": 822.42,
+   "open": 19
   }
  ],
  "eval": {
@@ -21027,7 +21033,7 @@
    }
   },
   "2026-12-19": {
-   "equity": 953.07,
+   "equity": 953.43,
    "skill": {
     "stat": 0.0196,
     "ml": -0.0061,
@@ -32191,11 +32197,11 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 203,
-  "pool": 214,
-  "gen_items": 38,
-  "gen_scored": 38,
-  "ts": "2026-12-19 04:01 UTC",
+  "scored_total": 127,
+  "pool": 215,
+  "gen_items": 39,
+  "gen_scored": 39,
+  "ts": "2026-12-19 05:02 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
