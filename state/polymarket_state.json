@@ -156,7 +156,7 @@
    "opened": "2026-12-06",
    "p_final": 0.05,
    "edge": 0.06499999999999995,
-   "mark": 0.99,
+   "mark": 0.988,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -280,7 +280,7 @@
    "opened": "2026-12-10",
    "p_final": 0.05,
    "edge": 0.06499999999999995,
-   "mark": 0.962,
+   "mark": 0.963,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -14819,6 +14819,12 @@
   {
    "date": "2026-12-19",
    "equity": 955.3,
+   "cash": 822.42,
+   "open": 19
+  },
+  {
+   "date": "2026-12-19",
+   "equity": 955.47,
    "cash": 822.42,
    "open": 19
   },
@@ -34051,7 +34057,7 @@
   "pool": 278,
   "gen_items": 40,
   "gen_scored": 40,
-  "ts": "2026-12-19 14:01 UTC",
+  "ts": "2026-12-19 14:03 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
