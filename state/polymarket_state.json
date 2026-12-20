@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.754,
+   "mark": 0.76,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -136,7 +136,7 @@
    "opened": "2026-12-06",
    "p_final": 0.05,
    "edge": 0.09499999999999997,
-   "mark": 0.961,
+   "mark": 0.962,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -176,7 +176,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5,
    "edge": 0.07499999999999996,
-   "mark": 0.953,
+   "mark": 0.954,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.742,
+   "mark": 0.747,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.9359999999999999,
+   "mark": 0.94,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -385,7 +385,7 @@
    "opened": "2026-12-14",
    "p_final": 0.05,
    "edge": 0.07499999999999996,
-   "mark": 0.999,
+   "mark": 0.992,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -10737,6 +10737,12 @@
    "equity": 952.02,
    "cash": 822.42,
    "open": 19
+  },
+  {
+   "date": "2026-12-20",
+   "equity": 952.43,
+   "cash": 822.42,
+   "open": 19
   }
  ],
  "eval": {
@@ -18816,7 +18822,7 @@
    }
   },
   "2026-12-20": {
-   "equity": 952.02,
+   "equity": 952.43,
    "skill": {
     "stat": 0.0324,
     "ml": 0.0052,
@@ -30374,7 +30380,7 @@
   "pool": 127,
   "gen_items": 39,
   "gen_scored": 39,
-  "ts": "2026-12-20 06:01 UTC",
+  "ts": "2026-12-20 06:12 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
