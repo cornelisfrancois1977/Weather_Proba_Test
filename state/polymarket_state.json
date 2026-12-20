@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.781,
+   "mark": 0.78,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -10647,6 +10647,12 @@
    "equity": 954.87,
    "cash": 822.42,
    "open": 19
+  },
+  {
+   "date": "2026-12-20",
+   "equity": 954.83,
+   "cash": 822.42,
+   "open": 19
   }
  ],
  "eval": {
@@ -18726,7 +18732,7 @@
    }
   },
   "2026-12-20": {
-   "equity": 954.87,
+   "equity": 954.83,
    "skill": {
     "stat": 0.0324,
     "ml": 0.0052,
@@ -30268,7 +30274,7 @@
   "pool": 124,
   "gen_items": 38,
   "gen_scored": 38,
-  "ts": "2026-12-20 00:53 UTC",
+  "ts": "2026-12-20 01:01 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
