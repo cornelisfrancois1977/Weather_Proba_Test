@@ -204,3 +204,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-23T10:01:05+00:00,open,7957871,Will the highest temperature in Tel Aviv be 26°C or higher on December 23?,NO,3.1496,0.635,,0.0995,0.2655
 2026-12-23T12:01:11+00:00,open,7957791,Will the highest temperature in London be 12°C on December 23?,NO,6.7797,0.295,,0.4481,0.2569
 2026-12-23T17:13:27+00:00,open,7958055,Will the highest temperature in Amsterdam be 12°C on December 23?,NO,3.8095,0.525,,0.2032,0.2718
+2026-12-23T22:51:48+00:00,settle,7957871,Will the highest temperature in Tel Aviv be 26°C or higher on December 23?,NO,3.1496,1.0,1.1496,,
