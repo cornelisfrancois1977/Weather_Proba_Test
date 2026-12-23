@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.881,
+   "mark": 0.878,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.874,
+   "mark": 0.873,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.942,
+   "mark": 0.9299999999999999,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -427,7 +427,7 @@
    "opened": "2026-12-23",
    "p_final": 0.44813696806498204,
    "edge": 0.2568630319350179,
-   "mark": 0.03700000000000003,
+   "mark": 0.038000000000000034,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -448,7 +448,7 @@
    "opened": "2026-12-23",
    "p_final": 0.2031760784862141,
    "edge": 0.27182392151378587,
-   "mark": 0.76,
+   "mark": 0.999,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -8624,6 +8624,114 @@
    "spread": -0.009000000000000001,
    "dl": -0.4173877143859863,
    "ev": "1595663"
+  },
+  "7960122": {
+   "ts": 1798066858.165271,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "austin",
+    "icao": "KAUS",
+    "unit": "F",
+    "date": "2026-12-23",
+    "lo": null,
+    "hi": 51,
+    "mu_c": 17.066666666666666,
+    "lead": 0,
+    "sigma_c": 0.956327848978848
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 9183.14109,
+   "spread": -0.009000000000000001,
+   "dl": -0.4590568610059994,
+   "ev": "1595664"
+  },
+  "7960132": {
+   "ts": 1798066858.165271,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "austin",
+    "icao": "KAUS",
+    "unit": "F",
+    "date": "2026-12-23",
+    "lo": 70,
+    "hi": null,
+    "mu_c": 17.066666666666666,
+    "lead": 0,
+    "sigma_c": 0.956327848978848
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 2087.49674,
+   "spread": -0.009000000000000001,
+   "dl": -0.4590568642594196,
+   "ev": "1595664"
+  },
+  "7960133": {
+   "ts": 1798066858.165271,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "houston",
+    "icao": "KHOU",
+    "unit": "F",
+    "date": "2026-12-23",
+    "lo": null,
+    "hi": 61,
+    "mu_c": 21.833333333333332,
+    "lead": 0,
+    "sigma_c": 0.916521805349965
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 9246.26989,
+   "spread": -0.009000000000000001,
+   "dl": -0.4590568645822781,
+   "ev": "1595665"
+  },
+  "7960143": {
+   "ts": 1798066858.165271,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "houston",
+    "icao": "KHOU",
+    "unit": "F",
+    "date": "2026-12-23",
+    "lo": 80,
+    "hi": null,
+    "mu_c": 21.833333333333332,
+    "lead": 0,
+    "sigma_c": 0.916521805349965
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 5030.4839,
+   "spread": -0.009000000000000001,
+   "dl": -0.45905686790468514,
+   "ev": "1595665"
   }
  },
  "cooldown": {
@@ -12267,6 +12375,12 @@
   {
    "date": "2026-12-23",
    "equity": 962.56,
+   "cash": 817.86,
+   "open": 22
+  },
+  {
+   "date": "2026-12-23",
+   "equity": 963.31,
    "cash": 817.86,
    "open": 22
   }
@@ -20783,7 +20897,7 @@
    }
   },
   "2026-12-23": {
-   "equity": 962.56,
+   "equity": 963.31,
    "skill": {
     "stat": 0.0125,
     "ml": -0.0071,
@@ -20810,8 +20924,8 @@
    }
   }
  },
- "last_email_ts": 1797980475.243169,
- "last_email_date": "2026-12-22",
+ "last_email_ts": 1798066870.683837,
+ "last_email_date": "2026-12-23",
  "weather_events": 1007,
  "weather_cal": {
   "LEMD": [
@@ -33416,11 +33530,11 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 40,
+  "scored_total": 76,
   "pool": 153,
   "gen_items": 40,
   "gen_scored": 40,
-  "ts": "2026-12-23 22:52 UTC",
+  "ts": "2026-12-23 23:01 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
