@@ -1,5 +1,5 @@
 {
- "cash": 822.7090643253803,
+ "cash": 818.7090643253803,
  "bankroll0": 1000.0,
  "positions": {
   "1339768": {
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.858,
+   "mark": 0.862,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -364,7 +364,7 @@
    "opened": "2026-12-14",
    "p_final": 0.85,
    "edge": 0.135,
-   "mark": 0.49,
+   "mark": 0.51,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -385,7 +385,7 @@
    "opened": "2026-12-23",
    "p_final": 0.2832976997817085,
    "edge": 0.25170230021829154,
-   "mark": 0.44999999999999996,
+   "mark": 0.41000000000000003,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -393,6 +393,48 @@
    "why": "exploration weather edge +0.252",
    "srcs": {
     "weather": 0.2833
+   }
+  },
+  "7957802": {
+   "side": "NO",
+   "shares": 6.349206349206348,
+   "cost": 2.0,
+   "entry_price": 0.31500000000000006,
+   "q": "Will the highest temperature in Paris be 10\u00b0C on December 23?",
+   "event": "1595259",
+   "end_ts": 1798027200.0,
+   "opened": "2026-12-23",
+   "p_final": 0.33533379076095593,
+   "edge": 0.349666209239044,
+   "mark": 0.31500000000000006,
+   "ver": "2026-12-08-learn1",
+   "family": "explore_weather",
+   "explore": true,
+   "audit": "NONE",
+   "why": "exploration weather edge +0.350",
+   "srcs": {
+    "weather": 0.3353
+   }
+  },
+  "7957871": {
+   "side": "NO",
+   "shares": 3.149606299212598,
+   "cost": 2.0,
+   "entry_price": 0.635,
+   "q": "Will the highest temperature in Tel Aviv be 26\u00b0C or higher on December 23?",
+   "event": "1595265",
+   "end_ts": 1798027200.0,
+   "opened": "2026-12-23",
+   "p_final": 0.09954343292452861,
+   "edge": 0.2654565670754714,
+   "mark": 0.635,
+   "ver": "2026-12-08-learn1",
+   "family": "explore_weather",
+   "explore": true,
+   "audit": "NONE",
+   "why": "exploration weather edge +0.265",
+   "srcs": {
+    "weather": 0.0995
    }
   }
  },
@@ -12226,6 +12268,60 @@
    "spread": 0.0040000000000000036,
    "dl": 4.797580605590785,
    "ev": "1595169"
+  },
+  "7958032": {
+   "ts": 1798020048.872142,
+   "p_mkt": 0.525,
+   "weather": 0.22941014009491006,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.525,
+   "x": null,
+   "wspec": {
+    "city": "istanbul",
+    "icao": "LTFM",
+    "unit": "C",
+    "date": "2026-12-23",
+    "lo": 15,
+    "hi": 15,
+    "mu_c": 15.700000000000001,
+    "lead": 0,
+    "sigma_c": 0.8438707141192591
+   },
+   "ask": 0.58,
+   "bid": 0.47,
+   "liq": 304.8382,
+   "spread": 0.10999999999999999,
+   "dl": 0.0826428991197436,
+   "ev": "1595289"
+  },
+  "7958033": {
+   "ts": 1798020048.872142,
+   "p_mkt": 0.32,
+   "weather": 0.44620015539736224,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.32,
+   "x": null,
+   "wspec": {
+    "city": "istanbul",
+    "icao": "LTFM",
+    "unit": "C",
+    "date": "2026-12-23",
+    "lo": 16,
+    "hi": 16,
+    "mu_c": 15.700000000000001,
+    "lead": 0,
+    "sigma_c": 0.8438707141192591
+   },
+   "ask": 0.35,
+   "bid": 0.29,
+   "liq": 288.32482604,
+   "spread": 0.06,
+   "dl": 0.08264289891278302,
+   "ev": "1595289"
   }
  },
  "cooldown": {
@@ -15781,6 +15877,12 @@
    "equity": 960.66,
    "cash": 822.71,
    "open": 19
+  },
+  {
+   "date": "2026-12-23",
+   "equity": 960.7,
+   "cash": 818.71,
+   "open": 21
   }
  ],
  "eval": {
@@ -23570,6 +23672,34 @@
    "edge": 0.2517,
    "comment": "exploration weather edge +0.252",
    "family": "explore_weather"
+  },
+  {
+   "ts": 1798020065.836508,
+   "kind": "open",
+   "id": "7957802",
+   "q": "Will the highest temperature in Paris be 10\u00b0C on December 23?",
+   "side": "NO",
+   "stake": 2.0,
+   "price": 0.315,
+   "p_side": 0.6647,
+   "p_mkt_side": 0.275,
+   "edge": 0.3497,
+   "comment": "exploration weather edge +0.350",
+   "family": "explore_weather"
+  },
+  {
+   "ts": 1798020065.837024,
+   "kind": "open",
+   "id": "7957871",
+   "q": "Will the highest temperature in Tel Aviv be 26\u00b0C or higher on December 23?",
+   "side": "NO",
+   "stake": 2.0,
+   "price": 0.635,
+   "p_side": 0.9005,
+   "p_mkt_side": 0.575,
+   "edge": 0.2655,
+   "comment": "exploration weather edge +0.265",
+   "family": "explore_weather"
   }
  ],
  "vetoes_open": {
@@ -24239,7 +24369,7 @@
    }
   },
   "2026-12-23": {
-   "equity": 960.66,
+   "equity": 960.7,
    "skill": {
     "stat": 0.0125,
     "ml": -0.0071,
@@ -36748,9 +36878,9 @@
   "pool": 291,
   "gen_items": 41,
   "gen_scored": 41,
-  "ts": "2026-12-23 09:51 UTC",
+  "ts": "2026-12-23 10:01 UTC",
   "opened": 0,
-  "explored": 0,
+  "explored": 2,
   "flags": {
    "GEMINI_MODE": "blend",
    "GEMINI_PROBS": false,

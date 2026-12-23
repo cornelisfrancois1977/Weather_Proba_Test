@@ -200,3 +200,5 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-16T06:01:02+00:00,settle,691340,AI bubble burst in 2026?,NO,3.8835,0.0,-2.0,,
 2026-12-23T02:01:02+00:00,settle,7491738,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 415m and 430m?",NO,2.2857,1.0,0.2857,,
 2026-12-23T09:01:28+00:00,open,7957939,Will the highest temperature in Madrid be 13°C on December 23?,NO,4.3011,0.465,,0.2833,0.2517
+2026-12-23T10:01:05+00:00,open,7957802,Will the highest temperature in Paris be 10°C on December 23?,NO,6.3492,0.315,,0.3353,0.3497
+2026-12-23T10:01:05+00:00,open,7957871,Will the highest temperature in Tel Aviv be 26°C or higher on December 23?,NO,3.1496,0.635,,0.0995,0.2655
