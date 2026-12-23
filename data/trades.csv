@@ -199,3 +199,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-15T07:00:53+00:00,settle,7763605,Will the highest temperature in New York City be between 62-63°F on December 14?,NO,5.6338,0.0,-2.0,,
 2026-12-16T06:01:02+00:00,settle,691340,AI bubble burst in 2026?,NO,3.8835,0.0,-2.0,,
 2026-12-23T02:01:02+00:00,settle,7491738,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 415m and 430m?",NO,2.2857,1.0,0.2857,,
+2026-12-23T09:01:28+00:00,open,7957939,Will the highest temperature in Madrid be 13°C on December 23?,NO,4.3011,0.465,,0.2833,0.2517
