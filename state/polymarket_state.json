@@ -1,5 +1,5 @@
 {
- "cash": 821.9692697029338,
+ "cash": 819.9692697029338,
  "bankroll0": 1000.0,
  "positions": {
   "1339768": {
@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.9339999999999999,
+   "mark": 0.931,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -136,7 +136,7 @@
    "opened": "2026-12-06",
    "p_final": 0.05,
    "edge": 0.09499999999999997,
-   "mark": 0.989,
+   "mark": 0.99,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.933,
+   "mark": 0.9319999999999999,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.96,
+   "mark": 0.959,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -238,7 +238,7 @@
    "opened": "2026-12-08",
    "p_final": 0.4604894745289895,
    "edge": 0.08051052547101056,
-   "mark": 0.01100000000000001,
+   "mark": 0.010000000000000009,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.963,
+   "mark": 0.958,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -364,7 +364,7 @@
    "opened": "2026-12-14",
    "p_final": 0.85,
    "edge": 0.135,
-   "mark": 0.48,
+   "mark": 0.53,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -385,7 +385,7 @@
    "opened": "2026-12-24",
    "p_final": 0.31803288557366316,
    "edge": 0.06003288557366315,
-   "mark": 0.227,
+   "mark": 0.222,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -406,7 +406,7 @@
    "opened": "2026-12-24",
    "p_final": 0.4012527402033209,
    "edge": 0.31374725979667906,
-   "mark": 0.19999999999999996,
+   "mark": 0.09999999999999998,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -414,6 +414,27 @@
    "why": "exploration weather edge +0.314",
    "srcs": {
     "weather": 0.4013
+   }
+  },
+  "7978842": {
+   "side": "NO",
+   "shares": 6.557377049180327,
+   "cost": 2.0,
+   "entry_price": 0.30500000000000005,
+   "q": "Will the highest temperature in Istanbul be 11\u00b0C on December 24?",
+   "event": "1600403",
+   "end_ts": 1798113600.0,
+   "opened": "2026-12-24",
+   "p_final": 0.3691292050540024,
+   "edge": 0.3258707949459976,
+   "mark": 0.30500000000000005,
+   "ver": "2026-12-08-learn1",
+   "family": "explore_weather",
+   "explore": true,
+   "audit": "NONE",
+   "why": "exploration weather edge +0.326",
+   "srcs": {
+    "weather": 0.3691
    }
   }
  },
@@ -12981,6 +13002,60 @@
    "spread": 0.013000000000000001,
    "dl": 0.08252920279072391,
    "ev": "1600403"
+  },
+  "7978841": {
+   "ts": 1798110068.238774,
+   "p_mkt": 0.0005,
+   "weather": 0.09344790935170111,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "istanbul",
+    "icao": "LTFM",
+    "unit": "C",
+    "date": "2026-12-24",
+    "lo": 10,
+    "hi": 10,
+    "mu_c": 11.233333333333334,
+    "lead": 0,
+    "sigma_c": 0.8302750711460473
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 6616.78414,
+   "spread": -0.009000000000000001,
+   "dl": 0.04075723722301148,
+   "ev": "1600403"
+  },
+  "7978842": {
+   "ts": 1798110068.238774,
+   "p_mkt": 0.75,
+   "weather": 0.3691292050540024,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.75,
+   "x": null,
+   "wspec": {
+    "city": "istanbul",
+    "icao": "LTFM",
+    "unit": "C",
+    "date": "2026-12-24",
+    "lo": 11,
+    "hi": 11,
+    "mu_c": 11.233333333333334,
+    "lead": 0,
+    "sigma_c": 0.8302750711460473
+   },
+   "ask": 0.8,
+   "bid": 0.7,
+   "liq": 338.6305,
+   "spread": 0.10000000000000009,
+   "dl": 0.04075723698017774,
+   "ev": "1600403"
   }
  },
  "cooldown": {
@@ -16704,6 +16779,12 @@
    "equity": 966.45,
    "cash": 821.97,
    "open": 20
+  },
+  {
+   "date": "2026-12-24",
+   "equity": 965.67,
+   "cash": 819.97,
+   "open": 21
   }
  ],
  "eval": {
@@ -24585,6 +24666,20 @@
    "edge": 0.3137,
    "comment": "exploration weather edge +0.314",
    "family": "explore_weather"
+  },
+  {
+   "ts": 1798110084.451603,
+   "kind": "open",
+   "id": "7978842",
+   "q": "Will the highest temperature in Istanbul be 11\u00b0C on December 24?",
+   "side": "NO",
+   "stake": 2.0,
+   "price": 0.305,
+   "p_side": 0.6309,
+   "p_mkt_side": 0.25,
+   "edge": 0.3259,
+   "comment": "exploration weather edge +0.326",
+   "family": "explore_weather"
   }
  ],
  "vetoes_open": {
@@ -25281,7 +25376,7 @@
    }
   },
   "2026-12-24": {
-   "equity": 966.45,
+   "equity": 965.67,
    "skill": {
     "stat": 0.0107,
     "ml": -0.0089,
@@ -38061,13 +38156,13 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 291,
-  "pool": 291,
-  "gen_items": 42,
-  "gen_scored": 42,
-  "ts": "2026-12-24 10:01 UTC",
+  "scored_total": 283,
+  "pool": 294,
+  "gen_items": 41,
+  "gen_scored": 41,
+  "ts": "2026-12-24 11:01 UTC",
   "opened": 0,
-  "explored": 0,
+  "explored": 1,
   "flags": {
    "GEMINI_MODE": "blend",
    "GEMINI_PROBS": false,
