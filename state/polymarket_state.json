@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.886,
+   "mark": 0.903,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -54,7 +54,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.08199999999999996,
-   "mark": 0.989,
+   "mark": 0.99,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -74,7 +74,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5372080863900855,
    "edge": 0.21779191360991446,
-   "mark": 0.007000000000000006,
+   "mark": 0.0050000000000000044,
    "why": "Pari coh\u00e9rent avec une liquidit\u00e9 suffisante et un edge fond\u00e9. Pas d'aberration r\u00e9glementaire ou de source d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -95,7 +95,7 @@
    "opened": "2026-12-06",
    "p_final": 0.3121400929241815,
    "edge": 0.15885990707581843,
-   "mark": 0.983,
+   "mark": 0.984,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de r\u00e9solution via Arkham sont claires, la liquidit\u00e9 est bonne et l'horizon temporel est valide. Aucun signal aberrant d\u00e9tect\u00e9.",
    "family": "generic",
    "audit": "APPROVE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.885,
+   "mark": 0.896,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.963,
+   "mark": 0.96,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -280,7 +280,7 @@
    "opened": "2026-12-10",
    "p_final": 0.05,
    "edge": 0.06499999999999995,
-   "mark": 0.976,
+   "mark": 0.98,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.948,
+   "mark": 0.947,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -364,7 +364,7 @@
    "opened": "2026-12-14",
    "p_final": 0.85,
    "edge": 0.135,
-   "mark": 0.53,
+   "mark": 0.5,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -385,7 +385,7 @@
    "opened": "2026-12-24",
    "p_final": 0.31803288557366316,
    "edge": 0.06003288557366315,
-   "mark": 0.266,
+   "mark": 0.265,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -406,7 +406,7 @@
    "opened": "2026-12-24",
    "p_final": 0.4012527402033209,
    "edge": 0.31374725979667906,
-   "mark": 0.25,
+   "mark": 0.24,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -8508,6 +8508,30 @@
    "spread": 0.010000000000000009,
    "dl": 3.5200473987255934,
    "ev": "1587419"
+  },
+  "7506658": {
+   "ts": 1798088453.937867,
+   "p_mkt": 0.35,
+   "stat": 0.40821185130601195,
+   "ml": 0.3964417301678881,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.35,
+   "x": {
+    "logit_p": -0.6190392084062235,
+    "chg_1d": 0.0,
+    "chg_7d": 0.0,
+    "std_7d": 0.0,
+    "log_days": 2.1970714177530892
+   },
+   "wspec": null,
+   "ask": 0.37,
+   "bid": 0.33,
+   "liq": 44282.17770299,
+   "spread": 0.03999999999999998,
+   "dl": 7.998621669306799,
+   "ev": "1463102"
   }
  },
  "cooldown": {
@@ -12193,6 +12217,12 @@
   {
    "date": "2026-12-24",
    "equity": 963.82,
+   "cash": 821.97,
+   "open": 20
+  },
+  {
+   "date": "2026-12-24",
+   "equity": 964.62,
    "cash": 821.97,
    "open": 20
   }
@@ -20764,7 +20794,7 @@
    }
   },
   "2026-12-24": {
-   "equity": 963.82,
+   "equity": 964.62,
    "skill": {
     "stat": 0.0125,
     "ml": -0.0071,
@@ -33492,11 +33522,11 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 139,
-  "pool": 139,
+  "scored_total": 112,
+  "pool": 140,
   "gen_items": 42,
   "gen_scored": 42,
-  "ts": "2026-12-24 04:01 UTC",
+  "ts": "2026-12-24 05:01 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
