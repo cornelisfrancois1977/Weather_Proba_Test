@@ -208,3 +208,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-24T00:01:06+00:00,settle,7957939,Will the highest temperature in Madrid be 13°C on December 23?,NO,4.3011,1.0,2.3011,,
 2026-12-24T00:01:06+00:00,settle,7958055,Will the highest temperature in Amsterdam be 12°C on December 23?,NO,3.8095,1.0,1.8095,,
 2026-12-24T00:01:06+00:00,settle,7957802,Will the highest temperature in Paris be 10°C on December 23?,NO,6.3492,0.0,-2.0,,
+2026-12-24T01:01:06+00:00,settle,7957791,Will the highest temperature in London be 12°C on December 23?,NO,6.7797,0.0,-2.0,,
