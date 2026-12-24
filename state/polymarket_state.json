@@ -1,5 +1,5 @@
 {
- "cash": 819.9692697029338,
+ "cash": 817.9692697029338,
  "bankroll0": 1000.0,
  "positions": {
   "1339768": {
@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.933,
+   "mark": 0.9359999999999999,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -54,7 +54,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.08199999999999996,
-   "mark": 0.993,
+   "mark": 0.99,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -74,7 +74,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5372080863900855,
    "edge": 0.21779191360991446,
-   "mark": 0.009000000000000008,
+   "mark": 0.007000000000000006,
    "why": "Pari coh\u00e9rent avec une liquidit\u00e9 suffisante et un edge fond\u00e9. Pas d'aberration r\u00e9glementaire ou de source d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -136,7 +136,7 @@
    "opened": "2026-12-06",
    "p_final": 0.05,
    "edge": 0.09499999999999997,
-   "mark": 0.988,
+   "mark": 0.984,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.9339999999999999,
+   "mark": 0.937,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.959,
+   "mark": 0.96,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -238,7 +238,7 @@
    "opened": "2026-12-08",
    "p_final": 0.4604894745289895,
    "edge": 0.08051052547101056,
-   "mark": 0.01200000000000001,
+   "mark": 0.016000000000000014,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -280,7 +280,7 @@
    "opened": "2026-12-10",
    "p_final": 0.05,
    "edge": 0.06499999999999995,
-   "mark": 0.982,
+   "mark": 0.983,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.958,
+   "mark": 0.959,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -343,7 +343,7 @@
    "opened": "2026-12-14",
    "p_final": 0.05,
    "edge": 0.15499999999999992,
-   "mark": 0.88,
+   "mark": 0.87,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -385,7 +385,7 @@
    "opened": "2026-12-24",
    "p_final": 0.31803288557366316,
    "edge": 0.06003288557366315,
-   "mark": 0.221,
+   "mark": 0.223,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -406,7 +406,7 @@
    "opened": "2026-12-24",
    "p_final": 0.4012527402033209,
    "edge": 0.31374725979667906,
-   "mark": 0.030000000000000027,
+   "mark": 0.016000000000000014,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -427,7 +427,7 @@
    "opened": "2026-12-24",
    "p_final": 0.3691292050540024,
    "edge": 0.3258707949459976,
-   "mark": 0.06000000000000005,
+   "mark": 0.0030000000000000027,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -435,6 +435,27 @@
    "why": "exploration weather edge +0.326",
    "srcs": {
     "weather": 0.3691
+   }
+  },
+  "7978732": {
+   "side": "NO",
+   "shares": 2.9325513196480935,
+   "cost": 2.0,
+   "entry_price": 0.682,
+   "q": "Will the highest temperature in Milan be 5\u00b0C on December 24?",
+   "event": "1600389",
+   "end_ts": 1798113600.0,
+   "opened": "2026-12-24",
+   "p_final": 0.045431344319260325,
+   "edge": 0.2725686556807396,
+   "mark": 0.682,
+   "ver": "2026-12-08-learn1",
+   "family": "explore_weather",
+   "explore": true,
+   "audit": "NONE",
+   "why": "exploration weather edge +0.273",
+   "srcs": {
+    "weather": 0.0454
    }
   }
  },
@@ -16797,6 +16818,12 @@
    "equity": 963.8,
    "cash": 819.97,
    "open": 21
+  },
+  {
+   "date": "2026-12-24",
+   "equity": 963.48,
+   "cash": 817.97,
+   "open": 22
   }
  ],
  "eval": {
@@ -24692,6 +24719,20 @@
    "edge": 0.3259,
    "comment": "exploration weather edge +0.326",
    "family": "explore_weather"
+  },
+  {
+   "ts": 1798117279.439467,
+   "kind": "open",
+   "id": "7978732",
+   "q": "Will the highest temperature in Milan be 5\u00b0C on December 24?",
+   "side": "NO",
+   "stake": 2.0,
+   "price": 0.682,
+   "p_side": 0.9546,
+   "p_mkt_side": 0.6365,
+   "edge": 0.2726,
+   "comment": "exploration weather edge +0.273",
+   "family": "explore_weather"
   }
  ],
  "vetoes_open": {
@@ -25388,7 +25429,7 @@
    }
   },
   "2026-12-24": {
-   "equity": 963.8,
+   "equity": 963.48,
    "skill": {
     "stat": 0.0107,
     "ml": -0.0089,
@@ -38172,13 +38213,13 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 292,
-  "pool": 292,
+  "scored_total": 293,
+  "pool": 293,
   "gen_items": 41,
   "gen_scored": 41,
-  "ts": "2026-12-24 12:01 UTC",
+  "ts": "2026-12-24 13:01 UTC",
   "opened": 0,
-  "explored": 0,
+  "explored": 1,
   "flags": {
    "GEMINI_MODE": "blend",
    "GEMINI_PROBS": false,
