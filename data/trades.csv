@@ -213,3 +213,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-24T03:01:10+00:00,open,7978269,Will the highest temperature in Warsaw be 5°C on December 24?,NO,7.0175,0.285,,0.4013,0.3137
 2026-12-24T11:01:24+00:00,open,7978842,Will the highest temperature in Istanbul be 11°C on December 24?,NO,6.5574,0.305,,0.3691,0.3259
 2026-12-24T13:01:19+00:00,open,7978732,Will the highest temperature in Milan be 5°C on December 24?,NO,2.9326,0.682,,0.0454,0.2726
+2026-12-24T15:01:42+00:00,open,7978598,Will the highest temperature in London be 14°C on December 24?,NO,9.7561,0.205,,0.4506,0.3444
