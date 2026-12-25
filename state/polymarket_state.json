@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.95,
+   "mark": 0.953,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -176,7 +176,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5,
    "edge": 0.07499999999999996,
-   "mark": 0.99,
+   "mark": 0.991,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.946,
+   "mark": 0.947,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.948,
+   "mark": 0.951,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -238,7 +238,7 @@
    "opened": "2026-12-08",
    "p_final": 0.4604894745289895,
    "edge": 0.08051052547101056,
-   "mark": 0.017000000000000015,
+   "mark": 0.019000000000000017,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -364,7 +364,7 @@
    "opened": "2026-12-14",
    "p_final": 0.85,
    "edge": 0.135,
-   "mark": 0.48,
+   "mark": 0.49,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -385,7 +385,7 @@
    "opened": "2026-12-24",
    "p_final": 0.31803288557366316,
    "edge": 0.06003288557366315,
-   "mark": 0.503,
+   "mark": 0.504,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -13726,6 +13726,12 @@
    "equity": 964.82,
    "cash": 818.9,
    "open": 19
+  },
+  {
+   "date": "2026-12-25",
+   "equity": 965.06,
+   "cash": 818.9,
+   "open": 19
   }
  ],
  "eval": {
@@ -22388,7 +22394,7 @@
    }
   },
   "2026-12-25": {
-   "equity": 964.82,
+   "equity": 965.06,
    "skill": {
     "stat": 0.0106,
     "ml": -0.0101,
@@ -35373,11 +35379,11 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 153,
-  "pool": 175,
-  "gen_items": 43,
-  "gen_scored": 43,
-  "ts": "2026-12-25 01:01 UTC",
+  "scored_total": 154,
+  "pool": 176,
+  "gen_items": 44,
+  "gen_scored": 44,
+  "ts": "2026-12-25 02:01 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
