@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.962,
+   "mark": 0.961,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.955,
+   "mark": 0.956,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.967,
+   "mark": 0.968,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -15202,6 +15202,12 @@
    "equity": 962.24,
    "cash": 818.9,
    "open": 18
+  },
+  {
+   "date": "2026-12-25",
+   "equity": 962.22,
+   "cash": 818.9,
+   "open": 18
   }
  ],
  "eval": {
@@ -23920,7 +23926,7 @@
    }
   },
   "2026-12-25": {
-   "equity": 962.24,
+   "equity": 962.22,
    "skill": {
     "stat": 0.0147,
     "ml": -0.0049,
@@ -37019,7 +37025,7 @@
   "pool": 222,
   "gen_items": 43,
   "gen_scored": 43,
-  "ts": "2026-12-25 19:46 UTC",
+  "ts": "2026-12-25 20:01 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
