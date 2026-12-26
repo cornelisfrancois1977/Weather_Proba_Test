@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.949,
+   "mark": 0.95,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -12489,6 +12489,12 @@
    "equity": 962.77,
    "cash": 818.9,
    "open": 18
+  },
+  {
+   "date": "2026-12-26",
+   "equity": 962.77,
+   "cash": 818.9,
+   "open": 18
   }
  ],
  "eval": {
@@ -18688,7 +18694,7 @@
   "ml": "logit",
   "n_rows": 1448,
   "n_markets": 648,
-  "date": "2026-12-25"
+  "date": "2026-12-26"
  },
  "journal": [
   {
@@ -21223,6 +21229,33 @@
    }
   },
   "2026-12-25": {
+   "equity": 962.77,
+   "skill": {
+    "stat": 0.0165,
+    "ml": -0.0048,
+    "weather": -1.8309,
+    "gemini": -0.1088,
+    "groq": null,
+    "openrouter": null,
+    "final": -0.0
+   },
+   "n": {
+    "stat": 112,
+    "ml": 112,
+    "weather": 500,
+    "gemini": 31,
+    "groq": 0,
+    "openrouter": 0,
+    "final": 500
+   },
+   "w": {
+    "stat": 0.0,
+    "ml": 0.0,
+    "gemini": 0.0,
+    "weather": 0.0
+   }
+  },
+  "2026-12-26": {
    "equity": 962.77,
    "skill": {
     "stat": 0.0165,
@@ -34538,11 +34571,11 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 99,
-  "pool": 132,
-  "gen_items": 42,
-  "gen_scored": 42,
-  "ts": "2026-12-25 23:54 UTC",
+  "scored_total": 78,
+  "pool": 133,
+  "gen_items": 43,
+  "gen_scored": 43,
+  "ts": "2026-12-26 00:03 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
