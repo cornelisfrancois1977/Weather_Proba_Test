@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.944,
+   "mark": 0.949,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -54,7 +54,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.08199999999999996,
-   "mark": 0.996,
+   "mark": 0.997,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -176,7 +176,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5,
    "edge": 0.07499999999999996,
-   "mark": 0.992,
+   "mark": 0.993,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.952,
+   "mark": 0.948,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.972,
+   "mark": 0.969,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.924,
+   "mark": 0.911,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -8394,6 +8394,30 @@
    "spread": -0.009000000000000001,
    "dl": -0.6673796456362362,
    "ev": "1606583"
+  },
+  "7745901": {
+   "ts": 1798261258.383992,
+   "p_mkt": 0.745,
+   "stat": 0.7741309193135112,
+   "ml": 0.7520323964077075,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.745,
+   "x": {
+    "logit_p": 1.0721206732211332,
+    "chg_1d": 0.0,
+    "chg_7d": 0.0,
+    "std_7d": 0.0,
+    "log_days": 2.7079540649611404
+   },
+   "wspec": null,
+   "ask": 0.75,
+   "bid": 0.74,
+   "liq": 58413.640501,
+   "spread": 0.010000000000000009,
+   "dl": 13.998558027197918,
+   "ev": "1486517"
   }
  },
  "cooldown": {
@@ -12409,6 +12433,12 @@
   {
    "date": "2026-12-26",
    "equity": 961.28,
+   "cash": 818.9,
+   "open": 18
+  },
+  {
+   "date": "2026-12-26",
+   "equity": 961.26,
    "cash": 818.9,
    "open": 18
   }
@@ -21172,7 +21202,7 @@
    }
   },
   "2026-12-26": {
-   "equity": 961.28,
+   "equity": 961.26,
    "skill": {
     "stat": 0.0165,
     "ml": -0.0048,
@@ -34499,11 +34529,11 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 81,
-  "pool": 114,
-  "gen_items": 39,
-  "gen_scored": 39,
-  "ts": "2026-12-26 04:01 UTC",
+  "scored_total": 67,
+  "pool": 117,
+  "gen_items": 42,
+  "gen_scored": 42,
+  "ts": "2026-12-26 05:01 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
