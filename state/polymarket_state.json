@@ -136,7 +136,7 @@
    "opened": "2026-12-06",
    "p_final": 0.05,
    "edge": 0.09499999999999997,
-   "mark": 0.992,
+   "mark": 0.991,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.964,
+   "mark": 0.966,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.953,
+   "mark": 0.958,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.916,
+   "mark": 0.908,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -364,7 +364,7 @@
    "opened": "2026-12-14",
    "p_final": 0.85,
    "edge": 0.135,
-   "mark": 0.4,
+   "mark": 0.42,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -14094,6 +14094,12 @@
    "equity": 962.13,
    "cash": 818.9,
    "open": 18
+  },
+  {
+   "date": "2026-12-26",
+   "equity": 962.3,
+   "cash": 818.9,
+   "open": 18
   }
  ],
  "eval": {
@@ -22855,7 +22861,7 @@
    }
   },
   "2026-12-26": {
-   "equity": 962.13,
+   "equity": 962.3,
    "skill": {
     "stat": 0.0165,
     "ml": -0.0048,
@@ -36190,11 +36196,11 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 130,
+  "scored_total": 119,
   "pool": 163,
   "gen_items": 42,
   "gen_scored": 42,
-  "ts": "2026-12-26 14:01 UTC",
+  "ts": "2026-12-26 15:01 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
