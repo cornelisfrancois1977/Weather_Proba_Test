@@ -1,5 +1,5 @@
 {
- "cash": 818.9018210225819,
+ "cash": 816.9018210225819,
  "bankroll0": 1000.0,
  "positions": {
   "1339768": {
@@ -74,7 +74,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5372080863900855,
    "edge": 0.21779191360991446,
-   "mark": 0.0010000000000000009,
+   "mark": 0.0030000000000000027,
    "why": "Pari coh\u00e9rent avec une liquidit\u00e9 suffisante et un edge fond\u00e9. Pas d'aberration r\u00e9glementaire ou de source d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -95,7 +95,7 @@
    "opened": "2026-12-06",
    "p_final": 0.3121400929241815,
    "edge": 0.15885990707581843,
-   "mark": 0.988,
+   "mark": 0.99,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de r\u00e9solution via Arkham sont claires, la liquidit\u00e9 est bonne et l'horizon temporel est valide. Aucun signal aberrant d\u00e9tect\u00e9.",
    "family": "generic",
    "audit": "APPROVE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.965,
+   "mark": 0.966,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -238,7 +238,7 @@
    "opened": "2026-12-08",
    "p_final": 0.4604894745289895,
    "edge": 0.08051052547101056,
-   "mark": 0.019000000000000017,
+   "mark": 0.02100000000000002,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.949,
+   "mark": 0.9410000000000001,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -372,6 +372,27 @@
    "why": "exploration gemini edge +0.135",
    "srcs": {
     "gemini": 0.85
+   }
+  },
+  "8031702": {
+   "side": "NO",
+   "shares": 2.8694404591104736,
+   "cost": 2.0,
+   "entry_price": 0.697,
+   "q": "Will the highest temperature in Milan be 5\u00b0C or below on December 27?",
+   "event": "1614742",
+   "end_ts": 1798372800.0,
+   "opened": "2026-12-27",
+   "p_final": 0.005,
+   "edge": 0.29800000000000004,
+   "mark": 0.697,
+   "ver": "2026-12-08-learn1",
+   "family": "explore_weather",
+   "explore": true,
+   "audit": "NONE",
+   "why": "exploration weather edge +0.298",
+   "srcs": {
+    "weather": 0.005
    }
   }
  },
@@ -7167,6 +7188,303 @@
    "spread": 0.0020000000000000018,
    "dl": 1.6658601731255098,
    "ev": "1597569"
+  },
+  "8031702": {
+   "ts": 1798336851.341638,
+   "p_mkt": 0.3305,
+   "weather": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.3305,
+   "x": null,
+   "wspec": {
+    "city": "milan",
+    "icao": "LIMC",
+    "unit": "C",
+    "date": "2026-12-27",
+    "lo": null,
+    "hi": 5,
+    "mu_c": 9.299999999999999,
+    "lead": 0,
+    "sigma_c": 1.0723358839034414
+   },
+   "ask": 0.353,
+   "bid": 0.308,
+   "liq": 887.145586322,
+   "spread": 0.044999999999999984,
+   "dl": 0.4160256640613079,
+   "ev": "1614742"
+  },
+  "8031703": {
+   "ts": 1798336851.341638,
+   "p_mkt": 0.1875,
+   "weather": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.1875,
+   "x": null,
+   "wspec": {
+    "city": "milan",
+    "icao": "LIMC",
+    "unit": "C",
+    "date": "2026-12-27",
+    "lo": 6,
+    "hi": 6,
+    "mu_c": 9.299999999999999,
+    "lead": 0,
+    "sigma_c": 1.0723358839034414
+   },
+   "ask": 0.207,
+   "bid": 0.168,
+   "liq": 1227.80637,
+   "spread": 0.03899999999999998,
+   "dl": 0.4160256638433094,
+   "ev": "1614742"
+  },
+  "8031704": {
+   "ts": 1798336851.341638,
+   "p_mkt": 0.165,
+   "weather": 0.01854934205063513,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.16500000000000004,
+   "x": null,
+   "wspec": {
+    "city": "milan",
+    "icao": "LIMC",
+    "unit": "C",
+    "date": "2026-12-27",
+    "lo": 7,
+    "hi": 7,
+    "mu_c": 9.299999999999999,
+    "lead": 0,
+    "sigma_c": 1.0723358839034414
+   },
+   "ask": 0.19,
+   "bid": 0.14,
+   "liq": 900.1374,
+   "spread": 0.04999999999999999,
+   "dl": 0.4160256636225515,
+   "ev": "1614742"
+  },
+  "8031705": {
+   "ts": 1798336851.341638,
+   "p_mkt": 0.13,
+   "weather": 0.11095477923298147,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.13,
+   "x": null,
+   "wspec": {
+    "city": "milan",
+    "icao": "LIMC",
+    "unit": "C",
+    "date": "2026-12-27",
+    "lo": 8,
+    "hi": 8,
+    "mu_c": 9.299999999999999,
+    "lead": 0,
+    "sigma_c": 1.0723358839034414
+   },
+   "ask": 0.15,
+   "bid": 0.11,
+   "liq": 649.73435127,
+   "spread": 0.039999999999999994,
+   "dl": 0.41602566341559094,
+   "ev": "1614742"
+  },
+  "8031706": {
+   "ts": 1798336851.341638,
+   "p_mkt": 0.08,
+   "weather": 0.2939201052652261,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.08000000000000002,
+   "x": null,
+   "wspec": {
+    "city": "milan",
+    "icao": "LIMC",
+    "unit": "C",
+    "date": "2026-12-27",
+    "lo": 9,
+    "hi": 9,
+    "mu_c": 9.299999999999999,
+    "lead": 0,
+    "sigma_c": 1.0723358839034414
+   },
+   "ask": 0.1,
+   "bid": 0.06,
+   "liq": 1288.8742,
+   "spread": 0.04000000000000001,
+   "dl": 0.41602566320587087,
+   "ev": "1614742"
+  },
+  "8031708": {
+   "ts": 1798336851.341638,
+   "p_mkt": 0.075,
+   "weather": 0.3464260804886701,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.075,
+   "x": null,
+   "wspec": {
+    "city": "milan",
+    "icao": "LIMC",
+    "unit": "C",
+    "date": "2026-12-27",
+    "lo": 10,
+    "hi": 10,
+    "mu_c": 9.299999999999999,
+    "lead": 0,
+    "sigma_c": 1.0723358839034414
+   },
+   "ask": 0.08,
+   "bid": 0.07,
+   "liq": 1223.4939,
+   "spread": 0.009999999999999995,
+   "dl": 0.4160256629989103,
+   "ev": "1614742"
+  },
+  "8031709": {
+   "ts": 1798336851.341638,
+   "p_mkt": 0.041,
+   "weather": 0.1818277235489154,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.04100000000000001,
+   "x": null,
+   "wspec": {
+    "city": "milan",
+    "icao": "LIMC",
+    "unit": "C",
+    "date": "2026-12-27",
+    "lo": 11,
+    "hi": 11,
+    "mu_c": 9.299999999999999,
+    "lead": 0,
+    "sigma_c": 1.0723358839034414
+   },
+   "ask": 0.051,
+   "bid": 0.031,
+   "liq": 1397.50977,
+   "spread": 0.019999999999999997,
+   "dl": 0.41602566277815234,
+   "ev": "1614742"
+  },
+  "8031710": {
+   "ts": 1798336851.341638,
+   "p_mkt": 0.0175,
+   "weather": 0.04236160838517122,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.017500000000000005,
+   "x": null,
+   "wspec": {
+    "city": "milan",
+    "icao": "LIMC",
+    "unit": "C",
+    "date": "2026-12-27",
+    "lo": 12,
+    "hi": 12,
+    "mu_c": 9.299999999999999,
+    "lead": 0,
+    "sigma_c": 1.0723358839034414
+   },
+   "ask": 0.024,
+   "bid": 0.011,
+   "liq": 1859.48039,
+   "spread": 0.013000000000000001,
+   "dl": 0.41602566258222967,
+   "ev": "1614742"
+  },
+  "8031711": {
+   "ts": 1798336851.341638,
+   "p_mkt": 0.011,
+   "weather": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.010999999999999998,
+   "x": null,
+   "wspec": {
+    "city": "milan",
+    "icao": "LIMC",
+    "unit": "C",
+    "date": "2026-12-27",
+    "lo": 13,
+    "hi": 13,
+    "mu_c": 9.299999999999999,
+    "lead": 0,
+    "sigma_c": 1.0723358839034414
+   },
+   "ask": 0.017,
+   "bid": 0.005,
+   "liq": 1627.47836,
+   "spread": 0.012,
+   "dl": 0.41602566237250965,
+   "ev": "1614742"
+  },
+  "8031712": {
+   "ts": 1798336851.341638,
+   "p_mkt": 0.006,
+   "weather": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.006,
+   "x": null,
+   "wspec": {
+    "city": "milan",
+    "icao": "LIMC",
+    "unit": "C",
+    "date": "2026-12-27",
+    "lo": 14,
+    "hi": 14,
+    "mu_c": 9.299999999999999,
+    "lead": 0,
+    "sigma_c": 1.0723358839034414
+   },
+   "ask": 0.01,
+   "bid": 0.002,
+   "liq": 2034.66465,
+   "spread": 0.008,
+   "dl": 0.416025662176587,
+   "ev": "1614742"
+  },
+  "8031714": {
+   "ts": 1798336851.341638,
+   "p_mkt": 0.003,
+   "weather": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0030000000000000014,
+   "x": null,
+   "wspec": {
+    "city": "milan",
+    "icao": "LIMC",
+    "unit": "C",
+    "date": "2026-12-27",
+    "lo": 15,
+    "hi": null,
+    "mu_c": 9.299999999999999,
+    "lead": 0,
+    "sigma_c": 1.0723358839034414
+   },
+   "ask": 0.005,
+   "bid": 0.001,
+   "liq": 2229.99818,
+   "spread": 0.004,
+   "dl": 0.4160256619668669,
+   "ev": "1614742"
   }
  },
  "cooldown": {
@@ -11334,6 +11652,12 @@
    "equity": 962.51,
    "cash": 818.9,
    "open": 18
+  },
+  {
+   "date": "2026-12-27",
+   "equity": 962.68,
+   "cash": 816.9,
+   "open": 19
   }
  ],
  "eval": {
@@ -19377,6 +19701,20 @@
    "edge": 0.3444,
    "comment": "exploration weather edge +0.344",
    "family": "explore_weather"
+  },
+  {
+   "ts": 1798336856.732235,
+   "kind": "open",
+   "id": "8031702",
+   "q": "Will the highest temperature in Milan be 5\u00b0C or below on December 27?",
+   "side": "NO",
+   "stake": 2.0,
+   "price": 0.697,
+   "p_side": 0.995,
+   "p_mkt_side": 0.6695,
+   "edge": 0.298,
+   "comment": "exploration weather edge +0.298",
+   "family": "explore_weather"
   }
  ],
  "vetoes_open": {
@@ -20154,7 +20492,7 @@
    }
   },
   "2026-12-27": {
-   "equity": 962.51,
+   "equity": 962.68,
    "skill": {
     "stat": 0.0121,
     "ml": -0.0088,
@@ -33585,10 +33923,11 @@
  },
  "quarantine": {
   "explore_weather": {
-   "status": "QUARANTINED",
+   "status": "PROBATION",
    "until": 1798322471.884864,
-   "since": 1798149671.884864,
-   "why": "ROI -33.3% < +0% sur 30 clos"
+   "since": 1798336856.73173,
+   "why": "ROI -33.3% < +0% sur 30 clos",
+   "left": 5
   }
  },
  "gemini_usage": {
@@ -33659,13 +33998,13 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 46,
-  "pool": 89,
-  "gen_items": 42,
-  "gen_scored": 42,
-  "ts": "2026-12-27 01:26 UTC",
+  "scored_total": 56,
+  "pool": 100,
+  "gen_items": 41,
+  "gen_scored": 41,
+  "ts": "2026-12-27 02:00 UTC",
   "opened": 0,
-  "explored": 0,
+  "explored": 1,
   "flags": {
    "GEMINI_MODE": "blend",
    "GEMINI_PROBS": false,
