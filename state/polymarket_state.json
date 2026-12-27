@@ -116,7 +116,7 @@
    "opened": "2026-12-06",
    "p_final": 0.05,
    "edge": 0.09499999999999997,
-   "mark": 0.97,
+   "mark": 0.971,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -136,7 +136,7 @@
    "opened": "2026-12-06",
    "p_final": 0.05,
    "edge": 0.09499999999999997,
-   "mark": 0.992,
+   "mark": 0.985,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.98,
+   "mark": 0.978,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.965,
+   "mark": 0.969,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -364,7 +364,7 @@
    "opened": "2026-12-14",
    "p_final": 0.85,
    "edge": 0.135,
-   "mark": 0.45,
+   "mark": 0.46,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -406,7 +406,7 @@
    "opened": "2026-12-27",
    "p_final": 0.32803212946055466,
    "edge": 0.2869678705394454,
-   "mark": 0.0020000000000000018,
+   "mark": 0.0030000000000000027,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -427,7 +427,7 @@
    "opened": "2026-12-27",
    "p_final": 0.44121812936650057,
    "edge": 0.25378187063349944,
-   "mark": 0.29000000000000004,
+   "mark": 0.26,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -12894,6 +12894,12 @@
    "equity": 962.39,
    "cash": 812.9,
    "open": 21
+  },
+  {
+   "date": "2026-12-27",
+   "equity": 962.18,
+   "cash": 812.9,
+   "open": 21
   }
  ],
  "eval": {
@@ -21788,7 +21794,7 @@
    }
   },
   "2026-12-27": {
-   "equity": 962.39,
+   "equity": 962.18,
    "skill": {
     "stat": 0.0119,
     "ml": -0.0094,
@@ -35376,7 +35382,7 @@
   "pool": 141,
   "gen_items": 42,
   "gen_scored": 42,
-  "ts": "2026-12-27 19:01 UTC",
+  "ts": "2026-12-27 20:01 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
