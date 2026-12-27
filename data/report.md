@@ -1,4 +1,4 @@
-## Polymarket paper — 2026-12-27 16:01 UTC
+## Polymarket paper — 2026-12-27 16:03 UTC
 
 Equity $961.33 (départ $1,000, -3.9%) | cash $812.90 | 21 paris ouverts | exposition $97.66
 Paris clos: 101 | taux de réussite 38% | ROI sur mises -16.6%
@@ -94,13 +94,13 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 | Marine Le Pen French presidential odds leader on December 31? | NO | $2.00 | 0.46 | $0.07 | 12-31 | exploration ml edge +0.081 |
 | Will the average Ornn B300 rental price in December 2026 be above $11.00? | YES | $2.00 | 0.33 | $0.02 | 01-01 | exploration gemini edge +0.175 |
 | Will Ethereum dip to $1,000 in December? | NO | $2.00 | 0.89 | $2.24 | 01-01 | exploration gemini edge +0.065 |
-| Will the U.S. invade Cuba in 2026? | NO | $2.00 | 0.91 | $2.07 | 01-01 | exploration gemini edge +0.066 |
+| Will the U.S. invade Cuba in 2026? | NO | $2.00 | 0.91 | $2.06 | 01-01 | exploration gemini edge +0.066 |
 
 ## Contexte d'analyse (à coller avec le rapport dans Claude)
 
 Consigne: Tu analyses un rapport de paper trading Polymarket (3 bots comparés ou un seul). Règles: (1) échantillons petits: ne conclus rien sur n<30 grappes; (2) les paris d'une même grappe (même sous-jacent, même jour) comptent pour un seul résultat; (3) sépare ce que les changements listés ci-dessous ont pu modifier de ce qui est antérieur; (4) traite les « Alertes automatiques » en premier; (5) ne propose aucun réglage automatique de seuil: suggestions à valider par un humain. Termine par 3 actions priorisées et ce qu'il faudra regarder dans le prochain rapport.
 
-Généré: 2026-12-27 16:01 UTC
+Généré: 2026-12-27 16:03 UTC
 
 Bot: bot1_weather_generic | version stratégie: 2026-12-08-learn1
 
@@ -119,7 +119,7 @@ Changements livrés (dates de livraison, pas forcément de déploiement):
 - 2026-12-12 — Skill gate: mise plafonnée à la probation si skill live de la source < -15 % (n>=30, fenêtre 100); ne bloque pas, se libère seul [SKILL_GATE=0]
 
 Réglages actifs: GEMINI_MODE=blend, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'equity'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
-Dernier cycle (2026-12-27 16:01 UTC): marchés scorés 97/141, génériques 42/42, nouveaux paris principal 0 + exploration 0
+Dernier cycle (2026-12-27 16:03 UTC): marchés scorés 97/141, génériques 42/42, nouveaux paris principal 0 + exploration 0
 Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-16; aujourd'hui rien; hier {'postmortem:OK': 5}
 Vetos d'exploration en attente de résolution: 0
 Familles d'exploration (grappes, 45 j): explore_gemini: keep (n=7, grappes=7<10); explore_ml: keep (n=2, grappes=2<10); explore_weather: keep (n=54 grappes=54 ROI/grappe -10% IC95 unilat [-48%, +27%])
