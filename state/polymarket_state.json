@@ -74,7 +74,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5372080863900855,
    "edge": 0.21779191360991446,
-   "mark": 0.0040000000000000036,
+   "mark": 0.0020000000000000018,
    "why": "Pari coh\u00e9rent avec une liquidit\u00e9 suffisante et un edge fond\u00e9. Pas d'aberration r\u00e9glementaire ou de source d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.972,
+   "mark": 0.973,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -238,7 +238,7 @@
    "opened": "2026-12-08",
    "p_final": 0.4604894745289895,
    "edge": 0.08051052547101056,
-   "mark": 0.016000000000000014,
+   "mark": 0.017000000000000015,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.94,
+   "mark": 0.944,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -385,7 +385,7 @@
    "opened": "2026-12-27",
    "p_final": 0.005,
    "edge": 0.29800000000000004,
-   "mark": 0.779,
+   "mark": 0.721,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -12501,6 +12501,12 @@
    "equity": 963.38,
    "cash": 816.9,
    "open": 19
+  },
+  {
+   "date": "2026-12-27",
+   "equity": 963.19,
+   "cash": 816.9,
+   "open": 19
   }
  ],
  "eval": {
@@ -21335,7 +21341,7 @@
    }
   },
   "2026-12-27": {
-   "equity": 963.38,
+   "equity": 963.19,
    "skill": {
     "stat": 0.0121,
     "ml": -0.0088,
@@ -34841,11 +34847,11 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 74,
-  "pool": 126,
-  "gen_items": 41,
-  "gen_scored": 41,
-  "ts": "2026-12-27 08:01 UTC",
+  "scored_total": 64,
+  "pool": 114,
+  "gen_items": 42,
+  "gen_scored": 42,
+  "ts": "2026-12-27 08:43 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
