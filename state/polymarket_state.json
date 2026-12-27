@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.978,
+   "mark": 0.979,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -136,7 +136,7 @@
    "opened": "2026-12-06",
    "p_final": 0.05,
    "edge": 0.09499999999999997,
-   "mark": 0.991,
+   "mark": 0.992,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.979,
+   "mark": 0.978,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -238,7 +238,7 @@
    "opened": "2026-12-08",
    "p_final": 0.4604894745289895,
    "edge": 0.08051052547101056,
-   "mark": 0.014000000000000012,
+   "mark": 0.015000000000000013,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.951,
+   "mark": 0.945,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -364,7 +364,7 @@
    "opened": "2026-12-14",
    "p_final": 0.85,
    "edge": 0.135,
-   "mark": 0.44,
+   "mark": 0.48,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -385,7 +385,7 @@
    "opened": "2026-12-27",
    "p_final": 0.005,
    "edge": 0.29800000000000004,
-   "mark": 0.909,
+   "mark": 0.999,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -406,7 +406,7 @@
    "opened": "2026-12-27",
    "p_final": 0.32803212946055466,
    "edge": 0.2869678705394454,
-   "mark": 0.385,
+   "mark": 0.15000000000000002,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -427,7 +427,7 @@
    "opened": "2026-12-27",
    "p_final": 0.44121812936650057,
    "edge": 0.25378187063349944,
-   "mark": 0.30500000000000005,
+   "mark": 0.21999999999999997,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -8928,30 +8928,6 @@
    "spread": -0.009000000000000001,
    "dl": 0.08258192175792323,
    "ev": "1614731"
-  },
-  "8057672": {
-   "ts": 1798369270.624143,
-   "p_mkt": 0.938,
-   "stat": 0.9417216647847382,
-   "ml": 0.9337956550352624,
-   "gemini": null,
-   "groq": null,
-   "openrouter": null,
-   "final": 0.938,
-   "x": {
-    "logit_p": 2.716615563961132,
-    "chg_1d": 0.0,
-    "chg_7d": 0.0,
-    "std_7d": 0.0,
-    "log_days": 1.7490436252931165
-   },
-   "wspec": null,
-   "ask": 0.945,
-   "bid": 0.931,
-   "liq": 57651.4066,
-   "spread": 0.013999999999999901,
-   "dl": 4.749101750450554,
-   "ev": "1488034"
   }
  },
  "cooldown": {
@@ -13191,6 +13167,12 @@
    "equity": 964.07,
    "cash": 812.9,
    "open": 21
+  },
+  {
+   "date": "2026-12-27",
+   "equity": 962.66,
+   "cash": 812.9,
+   "open": 21
   }
  ],
  "eval": {
@@ -13658,6 +13640,10 @@
    [
     0.092935,
     0.0625
+   ],
+   [
+    0.003396,
+    0.003844
    ]
   ],
   "ml": [
@@ -14124,6 +14110,10 @@
    [
     0.095384,
     0.0625
+   ],
+   [
+    0.004383,
+    0.003844
    ]
   ],
   "gemini": [
@@ -14253,10 +14243,6 @@
    ]
   ],
   "final": [
-   [
-    1e-06,
-    0.0
-   ],
    [
     1e-06,
     0.0
@@ -16252,6 +16238,10 @@
    [
     1e-06,
     0.0
+   ],
+   [
+    0.003844,
+    0.003844
    ]
   ],
   "weather": [
@@ -19415,13 +19405,13 @@
  },
  "model_info": {
   "skill": {
-   "platt": -0.0066,
-   "logit": -0.0056,
-   "hgb": -0.0589
+   "platt": -0.0073,
+   "logit": -0.0065,
+   "hgb": -0.0667
   },
   "ml": "logit",
-  "n_rows": 1452,
-  "n_markets": 652,
+  "n_rows": 1453,
+  "n_markets": 653,
   "date": "2026-12-27"
  },
  "journal": [
@@ -22053,10 +22043,10 @@
    }
   },
   "2026-12-27": {
-   "equity": 964.07,
+   "equity": 962.66,
    "skill": {
     "stat": 0.0121,
-    "ml": -0.0088,
+    "ml": -0.0089,
     "weather": -2.05,
     "gemini": -0.1088,
     "groq": null,
@@ -22064,8 +22054,8 @@
     "final": -0.0
    },
    "n": {
-    "stat": 116,
-    "ml": 116,
+    "stat": 117,
+    "ml": 117,
     "weather": 500,
     "gemini": 31,
     "groq": 0,
@@ -35563,13 +35553,13 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 93,
-  "pool": 137,
+  "scored_total": 95,
+  "pool": 139,
   "gen_items": 42,
   "gen_scored": 42,
-  "ts": "2026-12-27 12:01 UTC",
+  "ts": "2026-12-27 13:01 UTC",
   "opened": 0,
-  "explored": 2,
+  "explored": 0,
   "flags": {
    "GEMINI_MODE": "blend",
    "GEMINI_PROBS": false,
