@@ -222,3 +222,5 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-27T02:00:56+00:00,open,8031702,Will the highest temperature in Milan be 5°C or below on December 27?,NO,2.8694,0.697,,0.005,0.298
 2026-12-27T12:01:04+00:00,open,8031586,Will the highest temperature in Paris be 11°C on December 27?,NO,5.1948,0.385,,0.328,0.287
 2026-12-27T12:01:04+00:00,open,8031576,Will the highest temperature in London be 12°C on December 27?,NO,6.5574,0.305,,0.4412,0.2538
+2026-12-28T00:01:05+00:00,settle,8031702,Will the highest temperature in Milan be 5°C or below on December 27?,NO,2.8694,1.0,0.8694,,
+2026-12-28T00:01:05+00:00,settle,8031586,Will the highest temperature in Paris be 11°C on December 27?,NO,5.1948,0.0,-2.0,,
