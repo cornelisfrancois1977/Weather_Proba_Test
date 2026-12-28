@@ -158,7 +158,7 @@ def _flag(name, default="0"):
 GEMINI_PROBS = _flag("GEMINI_PROBS", "0")   # 0 = plus d'appels de probabilité (veto/audit reste actif, aligné Bot 3)
 GEMINI_N, GEMINI_EXPLORE, GEMINI_TTL_DAYS = 12, 4, 3
 EXPLORE_AUDIT = os.environ.get("EXPLORE_AUDIT", "1") == "1"            # veto Gemini aussi sur certaines familles d'exploration
-EXPLORE_AUDIT_SRCS = set(os.environ.get("EXPLORE_AUDIT_SRCS", "equity").split(","))
+EXPLORE_AUDIT_SRCS = set(os.environ.get("EXPLORE_AUDIT_SRCS", "equity,crypto,gemini,ml").split(","))
 EXPLORE_AUDIT_MAX = int(os.environ.get("EXPLORE_AUDIT_MAX", "3"))          # audits d'exploration max par cycle
 GEMINI_HARM_SKILL = float(os.environ.get("GEMINI_HARM_SKILL", "-0.30"))     # skill live sous ce seuil (n >= GEMINI_HARM_N): plus d'appels de probabilité
 GEMINI_HARM_N = int(os.environ.get("GEMINI_HARM_N", "30"))
@@ -171,7 +171,7 @@ FORCE_EMAIL = os.environ.get("FORCE_EMAIL", "0") == "1"
 BOOT_MARKETS, BOOT_MONTHS, BOOT_MIN_VOL = 250, 6, 50_000.0
 
 # Météo (marchés "Highest temperature in <ville> on <date>?")
-WEATHER_ENABLED = os.environ.get("WEATHER", "1") == "1"
+WEATHER_ENABLED = os.environ.get("WEATHER", "0") == "1"  # V2: désactivé par défaut (skill météo négatif)
 WEATHER_MIN_LIQ = 50.0        # les tranches météo sont peu profondes: seuil bien plus bas que l'univers générique
 WEATHER_MAX_SPREAD = 0.12
 WEATHER_EXPLORE_W = float(os.environ.get("WEATHER_EXPLORE_W", "0.30"))   # poids d'exploration (paper) avant d'avoir LIVE_MIN_N événements résolus
@@ -420,7 +420,7 @@ def fit_models(df, n_splits=4):
     if not b_mkt:
         return None
     skill = {k: float(1 - np.mean(v) / np.mean(b_mkt)) for k, v in b_mod.items()}
-    ml_name = max(("logit", "hgb"), key=lambda k: skill[k])
+    ml_name = max(("logit", "hgb"), key=lambda k: skill[k]) if os.environ.get("ENABLE_HGB", "0") == "1" else "logit"  # V2: hgb écarté par défaut
     fitted = {k: CANDS[k][1]().fit(df[CANDS[k][0]], df["y"]) for k in ("platt", ml_name)}
     return {"fitted": fitted, "ml_name": ml_name, "skill": skill, "n_rows": int(len(df)), "n_markets": len(mids)}
 
@@ -449,7 +449,7 @@ def resolve_best_free_model(client):
     # Liste de priorité (du plus performant au plus léger, incluant les modèles gratuits actifs)
     preferred = [
         "gemini-4-hydrogen",
-        "gemini-3.5-flash-lite",
+        "gemini-3.8-flash",
         "gemini-3.6-flash",
         "gemini-3.5-flash-lite",
     ]
@@ -484,7 +484,7 @@ def resolve_best_free_model(client):
     except Exception as e:
         print(f"[GEMINI] Détection auto échouée ({e}), repli par défaut.")
 
-    _ACTIVE_MODEL = "gemini-3.5-flash-lite"
+    _ACTIVE_MODEL = "gemini-3.8-flash"
     return _ACTIVE_MODEL
 
 def get_gemini():
@@ -501,27 +501,35 @@ def get_gemini():
 
 
 # ==========================================
-# MULTI-LLM PARALLEL BENCHMARK (Gemini vs Groq vs OpenRouter Free)
+# MULTI-LLM PARALLEL BENCHMARK (Gemini vs Mistral 5 vs DeepSeek)
 # Env:
-#   GROQ_API_KEY, GROQ_MODEL (default: openai/gpt-oss-120b), GROQ_FALLBACK_MODEL (default: openai/gpt-oss-20b)
-#   GROQ_PROBS (default: 1 if key present), GROQ_AUDIT (default: 1 if key present)
-#   OPENROUTER_API_KEY, OPENROUTER_MODEL (default: openrouter/free), OPENROUTER_FALLBACK_MODEL (default: openrouter/free)
-#   OPENROUTER_PROBS (default: 1 if key present), OPENROUTER_AUDIT (default: 1 if key present)
+#   MISTRAL_API_KEY, MISTRAL_MODEL (default: mistral-5-nano), MISTRAL_FALLBACK_MODEL (default: mistral-5-flash)
+#   MISTRAL_PROBS (default: 1 if key present), MISTRAL_AUDIT (default: 1 if key present)
+#   DEEPSEEK_API_KEY, DEEPSEEK_MODEL (default: deepseek-flash), DEEPSEEK_FALLBACK_MODEL (default: deepseek-v4-pro)
+#   DEEPSEEK_PROBS (default: 1 if key present), DEEPSEEK_AUDIT (default: 1 if key present)
 #   LLM_SHADOW_TTL_DAYS (default: uses GEMINI_TTL_DAYS)
-# Note: Groq & OpenRouter Free run in SHADOW mode alongside Gemini: their probabilities and audits
+# Note: Mistral & DeepSeek run in SHADOW mode alongside Gemini: their probabilities and audits
 # are logged in state["eval"], state["pending_eval"], state["skill_log"], and state["llm_usage"]
 # so compare_bots.py can compare Brier skill, calls/day, and audit verdicts side by side.
 # ==========================================
+MISTRAL_URL = "https://api.mistral.ai/v1/chat/completions"
+MISTRAL_MODEL = os.environ.get("MISTRAL_MODEL", "mistral-5-nano")
+MISTRAL_FALLBACK_MODEL = os.environ.get("MISTRAL_FALLBACK_MODEL", "mistral-5-flash")
+DEEPSEEK_URL = "https://api.deepseek.com/chat/completions"
+DEEPSEEK_MODEL = os.environ.get("DEEPSEEK_MODEL", "deepseek-flash")
+DEEPSEEK_FALLBACK_MODEL = os.environ.get("DEEPSEEK_FALLBACK_MODEL", "deepseek-v4-pro")
+
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 GROQ_MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b")
 GROQ_FALLBACK_MODEL = os.environ.get("GROQ_FALLBACK_MODEL", "openai/gpt-oss-20b")
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 OPENROUTER_MODEL = os.environ.get("OPENROUTER_MODEL", "openrouter/free")
 OPENROUTER_FALLBACK_MODEL = os.environ.get("OPENROUTER_FALLBACK_MODEL", "openrouter/free")
-
 _LLM_CFG = {
     "groq": (GROQ_URL, "GROQ_API_KEY", GROQ_MODEL, GROQ_FALLBACK_MODEL),
+    "mistral": (MISTRAL_URL, "MISTRAL_API_KEY", MISTRAL_MODEL, MISTRAL_FALLBACK_MODEL),
     "openrouter": (OPENROUTER_URL, "OPENROUTER_API_KEY", OPENROUTER_MODEL, OPENROUTER_FALLBACK_MODEL),
+    "deepseek": (DEEPSEEK_URL, "DEEPSEEK_API_KEY", DEEPSEEK_MODEL, DEEPSEEK_FALLBACK_MODEL),
 }
 
 
@@ -560,8 +568,8 @@ def _call_openai_compat(provider: str, prompt: str, json_mode: bool = False,
     if json_mode:
         payload["response_format"] = {"type": "json_object"}
     for m in dict.fromkeys([primary, fallback]):
-        if provider == "openrouter" and m == "openrouter/free":
-            payload_m = {**payload, "model": m, "max_tokens": 512}
+        if provider == "deepseek" and m == "deepseek-flash":
+            payload_m = {**payload, "model": m, "reasoning_effort": "none", "max_tokens": 512}
         else:
             payload_m = {**payload, "model": m}
         try:
@@ -646,7 +654,7 @@ def shadow_llm_audit(provider: str, state, ctx: dict, today: str) -> dict | None
         print(f"[{provider.upper()}-AUDIT] erreur ({e})")
         return None
 
-_FALLBACK_MODELS = ["gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
+_FALLBACK_MODELS = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
 
 
 def _call_gemini(client, prompt, config_fn):
@@ -760,6 +768,114 @@ def gemini_audit(ctx):
     except Exception as e:
         print(f"[GEMINI-AUDIT] Indisponible ({e}): pari laissé passer.")
         return {"verdict": "SKIP", "comment": ""}
+
+
+
+
+# ==========================================
+# V2: COMITÉ DE VETO MULTI-LLM INDÉPENDANT + APIs GRATUITES
+# ==========================================
+VETO_COMMITTEE_MIN_REJECT = int(os.environ.get("VETO_COMMITTEE_MIN_REJECT", "2"))
+VETO_COMMITTEE_PROVIDERS = [
+    p.strip() for p in os.environ.get("VETO_COMMITTEE_PROVIDERS", "gemini,groq,mistral,openrouter,deepseek").split(",")
+    if p.strip()
+]
+ENABLE_HGB = os.environ.get("ENABLE_HGB", "0") == "1"
+
+
+def fetch_deribit_index(currency: str = "BTC") -> float | None:
+    """Prix d'indice spot public Deribit (sans clé API)."""
+    try:
+        r = requests.get(
+            "https://www.deribit.com/api/v2/public/get_index_price",
+            params={"index_name": f"{currency.lower()}_usd"},
+            timeout=6,
+        )
+        if r.status_code == 200:
+            return float(r.json().get("result", {}).get("index_price"))
+    except Exception:
+        pass
+    return None
+
+
+def fetch_clob_imbalance(token_id: str) -> float | None:
+    """Déséquilibre bid/ask du carnet CLOB Polymarket (-1 à +1, sans clé API)."""
+    if not token_id:
+        return None
+    try:
+        r = requests.get(
+            "https://clob.polymarket.com/book",
+            params={"token_id": str(token_id)},
+            timeout=6,
+        )
+        if r.status_code != 200:
+            return None
+        d = r.json()
+        bids = sum(float(x.get("size", 0)) for x in (d.get("bids") or [])[:5])
+        asks = sum(float(x.get("size", 0)) for x in (d.get("asks") or [])[:5])
+        tot = bids + asks
+        return round((bids - asks) / tot, 4) if tot > 0 else None
+    except Exception:
+        return None
+
+
+def fetch_binance_spot(symbol: str = "BTCUSDT") -> float | None:
+    """Prix spot public Binance (sans clé API)."""
+    try:
+        r = requests.get(
+            "https://api.binance.com/api/v3/ticker/price",
+            params={"symbol": symbol.upper()},
+            timeout=6,
+        )
+        if r.status_code == 200:
+            return float(r.json().get("price"))
+    except Exception:
+        pass
+    return None
+
+
+def multi_llm_veto_committee(state, ctx: dict, today: str, max_voters: int = 3) -> dict:
+    """Comité de veto parallèle et INDÉPENDANT (aucun LLM ne voit la réponse des autres).
+    Règle: REJECT si >= VETO_COMMITTEE_MIN_REJECT votes REJECT (ou 1/1 si un seul votant disponible)."""
+    ctx_enriched = dict(ctx)
+    tok = ctx.get("token_id") or ctx.get("yes_token")
+    if tok and "clob_imbalance" not in ctx_enriched:
+        imb = fetch_clob_imbalance(tok)
+        if imb is not None:
+            ctx_enriched["clob_imbalance"] = imb
+
+    votes = {}
+    reasons = []
+    for prov in VETO_COMMITTEE_PROVIDERS:
+        if len(votes) >= max_voters:
+            break
+        if prov == "gemini":
+            if not (GEMINI_AUDIT and get_gemini()):
+                continue
+            res = gemini_audit(ctx_enriched)
+            v = res.get("verdict", "SKIP")
+            if v in ("APPROVE", "REJECT"):
+                votes["gemini"] = v
+                if res.get("comment"):
+                    reasons.append(f"gemini:{v}({res['comment'][:60]})")
+            continue
+        if prov in _LLM_CFG and _llm_flag_on(prov, "audit"):
+            res = shadow_llm_audit(prov, state, ctx_enriched, today)
+            if res and res.get("verdict") in ("APPROVE", "REJECT"):
+                votes[prov] = res["verdict"]
+                if res.get("reason"):
+                    reasons.append(f"{prov}:{res['verdict']}({res['reason'][:60]})")
+
+    if not votes:
+        return {"verdict": "SKIP", "comment": "aucun LLM disponible", "votes": {}}
+
+    n_votes = len(votes)
+    n_reject = sum(1 for v in votes.values() if v == "REJECT")
+    quorum = 1 if n_votes == 1 else min(VETO_COMMITTEE_MIN_REJECT, n_votes)
+    verdict = "REJECT" if n_reject >= quorum else "APPROVE"
+    summary = f"[{n_reject}/{n_votes} REJECT] " + " | ".join(reasons)
+    print(f"[COMMITTEE] {verdict} {summary[:180]}")
+    return {"verdict": verdict, "comment": summary[:400], "votes": votes}
 
 
 def gemini_postmortem(c):
@@ -910,7 +1026,7 @@ def load_state():
     else:
         s = {"cash": BANKROLL0, "bankroll0": BANKROLL0}
     for k, v in (("positions", {}), ("closed", []), ("pending_eval", {}), ("cooldown", {}), ("equity_log", []),
-                 ("eval", {"stat": [], "ml": [], "gemini": [], "groq": [], "openrouter": [], "final": []}), ("gemini_cache", {}), ("groq_cache", {}), ("openrouter_cache", {}), ("llm_usage", {}), ("model_info", {}),
+                 ("eval", {"stat": [], "ml": [], "gemini": [], "mistral": [], "deepseek": [], "final": []}), ("gemini_cache", {}), ("mistral_cache", {}), ("deepseek_cache", {}), ("llm_usage", {}), ("model_info", {}),
                  ("journal", []), ("vetoes_open", {}), ("veto_results", []), ("skill_log", {}), ("sim", {})):
         s.setdefault(k, v)
     return s
@@ -1084,7 +1200,7 @@ def evaluate_snapshot(state, mid, outcome):
         return
     y = 1.0 if outcome == "YES" else 0.0
     bm = (snap["p_mkt"] - y) ** 2
-    for src in ("stat", "ml", "gemini", "groq", "openrouter", "weather", "final"):
+    for src in ("stat", "ml", "gemini", "mistral", "deepseek", "weather", "final"):
         v = snap.get(src)
         if v is not None:
             lst = state["eval"].setdefault(src, [])
@@ -1282,14 +1398,14 @@ def run_cycle():
             pick += list(rng.choice(rest, size=min(GEMINI_EXPLORE, len(rest)), replace=False))
         _llm_mks = [pool[i] for i in pick] + [pool[i] for i in held if i in scored and i not in wspec]
         g = gemini_probs(state, _llm_mks, today)
-        ms_p = llm_probs("groq", state, _llm_mks, today)
-        ds_p = llm_probs("openrouter", state, _llm_mks, today)
+        ms_p = llm_probs("mistral", state, _llm_mks, today)
+        ds_p = llm_probs("deepseek", state, _llm_mks, today)
 
     snaps, finals = [], {}
     for mid, s in scored.items():
         mk = pool[mid]
         wts = w_weights if mid in wspec else weights
-        srcs = {**s["srcs"], "gemini": None if mid in wspec else g.get(mid), "groq": None if mid in wspec else ms_p.get(mid), "openrouter": None if mid in wspec else ds_p.get(mid)}
+        srcs = {**s["srcs"], "gemini": None if mid in wspec else g.get(mid), "mistral": None if mid in wspec else ms_p.get(mid), "deepseek": None if mid in wspec else ds_p.get(mid)}
         p_final = blend(mk["p"], srcs, wts)
         finals[mid] = p_final
         snaps.append({"ts": now_ts, "id": mid, "q": mk["q"][:100], "p_mkt": round(mk["p"], 4),
@@ -1395,11 +1511,7 @@ def run_cycle():
         if audits < AUDIT_MAX_PER_CYCLE and GEMINI_AUDIT and get_gemini():
             audits += 1
             _actx = audit_context(state, mk, si, stake, srcs_m, wts, scored[mid].get("wspec"))
-            audit = gemini_audit(_actx)
-            for _prov in ("groq", "openrouter"):
-                _sa = shadow_llm_audit(_prov, state, _actx, today)
-                if _sa:
-                    print(f"[{_prov.upper()}-AUDIT] {mid}: {_sa['verdict']} ({_sa['reason']})")
+            audit = multi_llm_veto_committee(state, _actx, today, max_voters=3)
             sbr.gemini_usage(state, "audit", audit["verdict"], today)
             time.sleep(0.5)
         elif GEMINI_AUDIT and get_gemini():
@@ -1547,7 +1659,7 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
             continue
         if EXPLORE_AUDIT and src in EXPLORE_AUDIT_SRCS and x_audits < EXPLORE_AUDIT_MAX and GEMINI_AUDIT and get_gemini():
             x_audits += 1
-            _au = gemini_audit(audit_context(state, mk, si, stake, {src: p}, {}, scored[mid].get("wspec")))
+            _au = multi_llm_veto_committee(state, audit_context(state, mk, si, stake, {src: p}, {}, scored[mid].get("wspec")), today, max_voters=3)
             sbr.gemini_usage(state, "audit", _au["verdict"], today)
             if _au["verdict"] == "REJECT":
                 why["audit_explore_veto"] = why.get("audit_explore_veto", 0) + 1
@@ -1577,7 +1689,7 @@ def fill_postmortems(state, max_n=10):
 
 
 def log_skill(state, equity, weights, w_weights, today):
-    srcs = ("stat", "ml", "weather", "gemini", "groq", "openrouter", "final")
+    srcs = ("stat", "ml", "weather", "gemini", "mistral", "deepseek", "final")
     sk = {k: live_skill(state, k) for k in srcs}
     state["skill_log"][today] = {
         "equity": round(equity, 2), "skill": {k: (None if v[0] is None else round(v[0], 4)) for k, v in sk.items()},
@@ -1596,8 +1708,8 @@ def maybe_send_daily_email(state, equity, weights, w_weights, today, now_ts):
     brief = gemini_brief({
         "capital": round(equity, 2), "depart": b0, "paris_clos": st["n"], "taux_reussite": st["win_rate"],
         "prix_moyen_paye": st["avg_entry"], "pnl_realise": round(st["pnl"], 2), "roi_sur_mises": st["roi"],
-        "skill_live_vs_prix": {k: dr.skill(state, k)[0] for k in ("stat", "ml", "weather", "gemini", "groq", "openrouter", "final")},
-        "observations": {k: dr.skill(state, k)[1] for k in ("stat", "ml", "weather", "gemini", "groq", "openrouter", "final")},
+        "skill_live_vs_prix": {k: dr.skill(state, k)[0] for k in ("stat", "ml", "weather", "gemini", "mistral", "deepseek", "final")},
+        "observations": {k: dr.skill(state, k)[1] for k in ("stat", "ml", "weather", "gemini", "mistral", "deepseek", "final")},
         "poids_generique": weights, "poids_meteo": w_weights["weather"], "evenements_meteo": state.get("weather_events", 0),
         "vetos_resolus": len(state.get("veto_results", []))})
     png = dr.make_chart(state, b0)
@@ -1672,7 +1784,7 @@ def build_report(state, equity, weights):
     if mi:
         lines.append(f"**Skill backtest vs prix (Brier):** {mi['skill']} sur {mi['n_markets']} marchés")
     ev = []
-    for src in ("stat", "ml", "gemini", "groq", "openrouter", "weather", "final"):
+    for src in ("stat", "ml", "gemini", "mistral", "deepseek", "weather", "final"):
         sk, n = live_skill(state, src)
         ev.append(f"{src}: " + (f"{sk:+.1%} (n={n})" if sk is not None else f"n={n}, trop tôt"))
     lines.append("**Skill LIVE vs prix (résolutions réelles):** " + " | ".join(ev))
@@ -1991,7 +2103,7 @@ def selftest():
         # 3. Repli par défaut si models.list() échoue
         _ACTIVE_MODEL = None
         c3 = _FakeClient(fail_list=True)
-        assert resolve_best_free_model(c3) == "gemini-3.5-flash-lite"
+        assert resolve_best_free_model(c3) == "gemini-3.8-flash"
 
         # 4. Repli de gemini_audit et gemini_postmortem si generate_content() échoue
         GEMINI_MODE = "shadow"
