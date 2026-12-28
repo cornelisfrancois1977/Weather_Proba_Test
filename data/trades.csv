@@ -227,3 +227,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-28T00:58:08+00:00,settle,8031576,Will the highest temperature in London be 12°C on December 27?,NO,6.5574,0.0,-2.0,,
 2026-12-28T09:01:01+00:00,open,8046930,Will the highest temperature in Munich be 9°C on December 28?,NO,3.7383,0.535,,0.1156,0.3494
 2026-12-28T10:01:12+00:00,open,8046944,Will the highest temperature in Tel Aviv be 18°C on December 28?,NO,3.1496,0.635,,0.1142,0.2508
+2026-12-28T18:56:12+00:00,open,8047057,Will the highest temperature in Warsaw be 6°C on December 28?,NO,7.2727,0.275,,0.4137,0.3113

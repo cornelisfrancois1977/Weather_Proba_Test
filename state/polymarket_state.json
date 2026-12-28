@@ -1,5 +1,5 @@
 {
- "cash": 811.7712614816924,
+ "cash": 809.7712614816924,
  "bankroll0": 1000.0,
  "positions": {
   "1339768": {
@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.969,
+   "mark": 0.975,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -54,7 +54,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.08199999999999996,
-   "mark": 0.995,
+   "mark": 0.996,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.971,
+   "mark": 0.973,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.97,
+   "mark": 0.972,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.958,
+   "mark": 0.954,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -385,7 +385,7 @@
    "opened": "2026-12-28",
    "p_final": 0.11562002999996968,
    "edge": 0.3493799700000303,
-   "mark": 0.992,
+   "mark": 0.987,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -414,6 +414,27 @@
    "why": "exploration weather edge +0.251",
    "srcs": {
     "weather": 0.1142
+   }
+  },
+  "8047057": {
+   "side": "NO",
+   "shares": 7.2727272727272725,
+   "cost": 2.0,
+   "entry_price": 0.275,
+   "q": "Will the highest temperature in Warsaw be 6\u00b0C on December 28?",
+   "event": "1619372",
+   "end_ts": 1798459200.0,
+   "opened": "2026-12-28",
+   "p_final": 0.4137459446304837,
+   "edge": 0.31125405536951634,
+   "mark": 0.275,
+   "ver": "2026-12-08-learn1",
+   "family": "explore_weather",
+   "explore": true,
+   "audit": "NONE",
+   "why": "exploration weather edge +0.311",
+   "srcs": {
+    "weather": 0.4137
    }
   }
  },
@@ -9915,6 +9936,60 @@
    "spread": 0.022000000000000006,
    "dl": 3.4576598637164744,
    "ev": "89525"
+  },
+  "8047056": {
+   "ts": 1798484162.869778,
+   "p_mkt": 0.205,
+   "weather": 0.2691293357322955,
+   "gemini": null,
+   "mistral": null,
+   "deepseek": null,
+   "final": 0.20499999999999996,
+   "x": null,
+   "wspec": {
+    "city": "warsaw",
+    "icao": "EPWA",
+    "unit": "C",
+    "date": "2026-12-28",
+    "lo": 5,
+    "hi": 5,
+    "mu_c": 5.333333333333333,
+    "lead": 0,
+    "sigma_c": 0.9127136066277943
+   },
+   "ask": 0.22,
+   "bid": 0.19,
+   "liq": 735.889,
+   "spread": 0.03,
+   "dl": -0.2889942590036878,
+   "ev": "1619372"
+  },
+  "8047057": {
+   "ts": 1798484162.869778,
+   "p_mkt": 0.755,
+   "weather": 0.4137459446304837,
+   "gemini": null,
+   "mistral": null,
+   "deepseek": null,
+   "final": 0.7549999999999999,
+   "x": null,
+   "wspec": {
+    "city": "warsaw",
+    "icao": "EPWA",
+    "unit": "C",
+    "date": "2026-12-28",
+    "lo": 6,
+    "hi": 6,
+    "mu_c": 5.333333333333333,
+    "lead": 0,
+    "sigma_c": 0.9127136066277943
+   },
+   "ask": 0.78,
+   "bid": 0.73,
+   "liq": 352.9166,
+   "spread": 0.050000000000000044,
+   "dl": -0.2889942594093305,
+   "ev": "1619372"
   }
  },
  "cooldown": {
@@ -14370,6 +14445,12 @@
    "equity": 959.64,
    "cash": 811.77,
    "open": 20
+  },
+  {
+   "date": "2026-12-28",
+   "equity": 959.94,
+   "cash": 809.77,
+   "open": 21
   }
  ],
  "eval": {
@@ -22627,6 +22708,20 @@
    "edge": 0.2508,
    "comment": "exploration weather edge +0.251",
    "family": "explore_weather"
+  },
+  {
+   "ts": 1798484172.863036,
+   "kind": "open",
+   "id": "8047057",
+   "q": "Will the highest temperature in Warsaw be 6\u00b0C on December 28?",
+   "side": "NO",
+   "stake": 2.0,
+   "price": 0.275,
+   "p_side": 0.5863,
+   "p_mkt_side": 0.245,
+   "edge": 0.3113,
+   "comment": "exploration weather edge +0.311",
+   "family": "explore_weather"
   }
  ],
  "vetoes_open": {
@@ -23431,7 +23526,7 @@
    }
   },
   "2026-12-28": {
-   "equity": 959.64,
+   "equity": 959.94,
    "skill": {
     "stat": 0.007,
     "ml": -0.0114,
@@ -37192,13 +37287,13 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 151,
-  "pool": 173,
+  "scored_total": 153,
+  "pool": 175,
   "gen_items": 43,
   "gen_scored": 43,
-  "ts": "2026-12-28 18:01 UTC",
+  "ts": "2026-12-28 18:56 UTC",
   "opened": 0,
-  "explored": 0,
+  "explored": 1,
   "flags": {
    "GEMINI_MODE": "blend",
    "GEMINI_PROBS": false,
