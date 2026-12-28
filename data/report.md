@@ -1,11 +1,11 @@
-## Polymarket paper — 2026-12-28 18:56 UTC
+## Polymarket paper — 2026-12-28 19:01 UTC
 
-Equity $959.94 (départ $1,000, -4.0%) | cash $809.77 | 21 paris ouverts | exposition $97.66
+Equity $958.67 (départ $1,000, -4.1%) | cash $809.77 | 21 paris ouverts | exposition $97.66
 Paris clos: 104 | taux de réussite 38% | ROI sur mises -17.0%
 
 **Poids appris:** stat 0%, ml 0%, gemini 0% (le prix garde 100%)
 **Skill backtest vs prix (Brier):** {'platt': -0.0091, 'logit': -0.0092, 'hgb': -0.0559} sur 670 marchés
-**Skill LIVE vs prix (résolutions réelles):** stat: +0.7% (n=134) | ml: -1.1% (n=134) | gemini: -10.9% (n=31) | mistral: n=0, trop tôt | deepseek: n=0, trop tôt | weather: -161.7% (n=500) | final: -0.0% (n=500)
+**Skill LIVE vs prix (résolutions réelles):** stat: +0.7% (n=134) | ml: -1.1% (n=134) | gemini: -10.9% (n=31) | mistral: n=0, trop tôt | deepseek: n=0, trop tôt | weather: -157.0% (n=500) | final: -0.0% (n=500)
 **Météo:** poids 0% | 1105 événements résolus (preuve requise: 25) | biais °C / échelle sigma: LEMD +0.4/x1.07, KDAL +0.4/x0.78, LTFM +0.3/x0.68, VHHH +0.3/x0.84, MPMG +0.3/x0.71, KAUS +0.3/x0.80, OEJN +0.8/x0.66, KDEN +0.2/x0.89, SBGR +0.2/x0.80, EPWA +0.6/x0.76, FACT -0.1/x0.81, KMIA +0.4/x0.82, RCSS +1.0/x0.89, CYYZ +0.6/x0.63, LLBG +0.4/x0.86, RJTT +0.4/x0.81, KSFO -0.1/x0.79, LIMC +0.4/x0.88, ZSPD +0.5/x0.85, WSSS +0.7/x0.81, LFPB +0.1/x0.94, NZWN +1.7/x0.93, EHAM +0.1/x0.60, EDDM -0.4/x1.19, KHOU +0.5/x0.76, EFHK +0.0/x0.64, ZUUU +0.2/x1.03, SAEZ +0.3/x0.90, EGLC +0.4/x0.66, ZBAA +0.9/x0.88, KLAX +0.2/x0.70, ZUCK -0.1/x0.72, WMKK +0.5/x0.88, KORD +0.2/x0.76, RKPK +0.3/x1.00, KATL +0.2/x0.76, KSEA +0.3/x0.71, OPKC +0.4/x0.78, ZHHH -0.0/x0.93, ZSQD -0.0/x0.95, MMMX -0.1/x0.75, LTAC +0.4/x0.92, UUWW +0.1/x0.69, KLGA +0.3/x0.82, ZGSZ -0.2/x0.89, RKSI +0.1/x0.71, RPLL +0.2/x1.02, VILK -0.4/x0.91, ZGGG -0.0/x1.21
 
 **Livre principal:** 38 clos | réussite 37% | P&L $-80.20 | ROI -19.4%
@@ -34,21 +34,21 @@ Exploration ouverte: 16 paris, $32.00 exposés
 | ml | 0.12 | 1 | 0% | -100.0% | n/a |  |
 | stat | 0.02 | 72 | 32% | +12.0% | 0.5 |  |
 | stat | 0.03 | 53 | 30% | +4.0% | 0.2 |  |
-| weather_L0 | 0.02 | 652 | 31% | -28.1% | -4.7 |  |
-| weather_L0 | 0.03 | 620 | 30% | -26.9% | -4.4 |  |
-| weather_L0 | 0.05 | 572 | 28% | -27.6% | -4.2 |  |
-| weather_L0 | 0.08 | 495 | 27% | -26.1% | -3.5 |  |
-| weather_L0 | 0.12 | 404 | 24% | -28.0% | -3.3 |  |
+| weather_L0 | 0.02 | 655 | 31% | -28.2% | -4.8 |  |
+| weather_L0 | 0.03 | 623 | 30% | -27.1% | -4.4 |  |
+| weather_L0 | 0.05 | 575 | 28% | -27.8% | -4.2 |  |
+| weather_L0 | 0.08 | 498 | 27% | -26.4% | -3.6 |  |
+| weather_L0 | 0.12 | 405 | 24% | -28.1% | -3.3 |  |
 | weather_L1 | 0.02 | 9 | 44% | -45.5% | -2.1 |  |
 | weather_L1 | 0.03 | 8 | 50% | -38.7% | -1.6 |  |
 | weather_L1 | 0.05 | 7 | 57% | -29.9% | -1.2 |  |
 | weather_L1 | 0.08 | 4 | 25% | -71.4% | -2.5 |  |
 | weather_L1 | 0.12 | 1 | 0% | -100.0% | n/a |  |
-| weather | 0.02 | 661 | 31% | -28.3% | -4.8 |  |
-| weather | 0.03 | 628 | 31% | -27.1% | -4.4 |  |
-| weather | 0.05 | 579 | 29% | -27.6% | -4.2 |  |
-| weather | 0.08 | 499 | 27% | -26.5% | -3.6 |  |
-| weather | 0.12 | 405 | 24% | -28.1% | -3.3 |  |
+| weather | 0.02 | 664 | 31% | -28.5% | -4.9 |  |
+| weather | 0.03 | 631 | 31% | -27.3% | -4.5 |  |
+| weather | 0.05 | 582 | 29% | -27.8% | -4.3 |  |
+| weather | 0.08 | 502 | 27% | -26.7% | -3.6 |  |
+| weather | 0.12 | 406 | 24% | -28.3% | -3.3 |  |
 
 **Quarantaine:** famille/poche exclue après des pertes (le labo contrefactuel continue de tourner)
 
@@ -100,7 +100,7 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 Consigne: Tu analyses un rapport de paper trading Polymarket (3 bots comparés ou un seul). Règles: (1) échantillons petits: ne conclus rien sur n<30 grappes; (2) les paris d'une même grappe (même sous-jacent, même jour) comptent pour un seul résultat; (3) sépare ce que les changements listés ci-dessous ont pu modifier de ce qui est antérieur; (4) traite les « Alertes automatiques » en premier; (5) ne propose aucun réglage automatique de seuil: suggestions à valider par un humain. Termine par 3 actions priorisées et ce qu'il faudra regarder dans le prochain rapport.
 
-Généré: 2026-12-28 18:56 UTC
+Généré: 2026-12-28 19:01 UTC
 
 Bot: bot1_weather_generic | version stratégie: 2026-12-08-learn1
 
@@ -118,8 +118,8 @@ Changements livrés (dates de livraison, pas forcément de déploiement):
 - 2026-12-12 — Vetos d'exploration suivis en contrefactuel (veto_results[].explore=True) [-]
 - 2026-12-12 — Skill gate: mise plafonnée à la probation si skill live de la source < -15 % (n>=30, fenêtre 100); ne bloque pas, se libère seul [SKILL_GATE=0]
 
-Réglages actifs: GEMINI_MODE=blend, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'equity', 'gemini', 'ml', 'crypto'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
-Dernier cycle (2026-12-28 18:56 UTC): marchés scorés 153/175, génériques 43/43, nouveaux paris principal 0 + exploration 1
+Réglages actifs: GEMINI_MODE=blend, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'ml', 'gemini', 'crypto', 'equity'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
+Dernier cycle (2026-12-28 19:01 UTC): marchés scorés 152/174, génériques 43/43, nouveaux paris principal 0 + exploration 0
 Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-16; aujourd'hui {'postmortem:OK': 3}; hier {'postmortem:EMPTY': 1, 'postmortem:OK': 4}
 Vetos d'exploration en attente de résolution: 0
 Familles d'exploration (grappes, 45 j): explore_gemini: keep (n=7, grappes=7<10); explore_ml: keep (n=2, grappes=2<10); explore_weather: keep (n=57 grappes=57 ROI/grappe -12% IC95 unilat [-48%, +23%]) [PROBATION]
