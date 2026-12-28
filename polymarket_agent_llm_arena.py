@@ -1039,7 +1039,7 @@ def load_state():
     else:
         s = {"cash": BANKROLL0, "bankroll0": BANKROLL0}
     for k, v in (("positions", {}), ("closed", []), ("pending_eval", {}), ("cooldown", {}), ("equity_log", []),
-                 ("eval", {"stat": [], "ml": [], "gemini": [], "mistral": [], "deepseek": [], "final": []}), ("gemini_cache", {}), ("mistral_cache", {}), ("deepseek_cache", {}), ("llm_usage", {}), ("model_info", {}),
+                 ("eval", {"stat": [], "ml": [], "gemini": [], "groq": [], "openrouter": [], "final": []}), ("gemini_cache", {}), ("groq_cache", {}), ("openrouter_cache", {}), ("llm_usage", {}), ("model_info", {}),
                  ("journal", []), ("vetoes_open", {}), ("veto_results", []), ("skill_log", {}), ("sim", {})):
         s.setdefault(k, v)
     return s
@@ -1213,7 +1213,7 @@ def evaluate_snapshot(state, mid, outcome):
         return
     y = 1.0 if outcome == "YES" else 0.0
     bm = (snap["p_mkt"] - y) ** 2
-    for src in ("stat", "ml", "gemini", "mistral", "deepseek", "weather", "final"):
+    for src in ("stat", "ml", "gemini", "groq", "openrouter", "weather", "final"):
         v = snap.get(src)
         if v is not None:
             lst = state["eval"].setdefault(src, [])
@@ -1411,14 +1411,14 @@ def run_cycle():
             pick += list(rng.choice(rest, size=min(GEMINI_EXPLORE, len(rest)), replace=False))
         _llm_mks = [pool[i] for i in pick] + [pool[i] for i in held if i in scored and i not in wspec]
         g = gemini_probs(state, _llm_mks, today)
-        ms_p = llm_probs("mistral", state, _llm_mks, today)
-        ds_p = llm_probs("deepseek", state, _llm_mks, today)
+        ms_p = llm_probs("groq", state, _llm_mks, today)
+        ds_p = llm_probs("openrouter", state, _llm_mks, today)
 
     snaps, finals = [], {}
     for mid, s in scored.items():
         mk = pool[mid]
         wts = w_weights if mid in wspec else weights
-        srcs = {**s["srcs"], "gemini": None if mid in wspec else g.get(mid), "mistral": None if mid in wspec else ms_p.get(mid), "deepseek": None if mid in wspec else ds_p.get(mid)}
+        srcs = {**s["srcs"], "gemini": None if mid in wspec else g.get(mid), "groq": None if mid in wspec else ms_p.get(mid), "openrouter": None if mid in wspec else ds_p.get(mid)}
         p_final = blend(mk["p"], srcs, wts)
         finals[mid] = p_final
         snaps.append({"ts": now_ts, "id": mid, "q": mk["q"][:100], "p_mkt": round(mk["p"], 4),
@@ -1702,7 +1702,7 @@ def fill_postmortems(state, max_n=10):
 
 
 def log_skill(state, equity, weights, w_weights, today):
-    srcs = ("stat", "ml", "weather", "gemini", "mistral", "deepseek", "final")
+    srcs = ("stat", "ml", "weather", "gemini", "groq", "openrouter", "final")
     sk = {k: live_skill(state, k) for k in srcs}
     state["skill_log"][today] = {
         "equity": round(equity, 2), "skill": {k: (None if v[0] is None else round(v[0], 4)) for k, v in sk.items()},
@@ -1721,8 +1721,8 @@ def maybe_send_daily_email(state, equity, weights, w_weights, today, now_ts):
     brief = gemini_brief({
         "capital": round(equity, 2), "depart": b0, "paris_clos": st["n"], "taux_reussite": st["win_rate"],
         "prix_moyen_paye": st["avg_entry"], "pnl_realise": round(st["pnl"], 2), "roi_sur_mises": st["roi"],
-        "skill_live_vs_prix": {k: dr.skill(state, k)[0] for k in ("stat", "ml", "weather", "gemini", "mistral", "deepseek", "final")},
-        "observations": {k: dr.skill(state, k)[1] for k in ("stat", "ml", "weather", "gemini", "mistral", "deepseek", "final")},
+        "skill_live_vs_prix": {k: dr.skill(state, k)[0] for k in ("stat", "ml", "weather", "gemini", "groq", "openrouter", "final")},
+        "observations": {k: dr.skill(state, k)[1] for k in ("stat", "ml", "weather", "gemini", "groq", "openrouter", "final")},
         "poids_generique": weights, "poids_meteo": w_weights["weather"], "evenements_meteo": state.get("weather_events", 0),
         "vetos_resolus": len(state.get("veto_results", []))})
     png = dr.make_chart(state, b0)
@@ -1797,7 +1797,7 @@ def build_report(state, equity, weights):
     if mi:
         lines.append(f"**Skill backtest vs prix (Brier):** {mi['skill']} sur {mi['n_markets']} marchés")
     ev = []
-    for src in ("stat", "ml", "gemini", "mistral", "deepseek", "weather", "final"):
+    for src in ("stat", "ml", "gemini", "groq", "openrouter", "weather", "final"):
         sk, n = live_skill(state, src)
         ev.append(f"{src}: " + (f"{sk:+.1%} (n={n})" if sk is not None else f"n={n}, trop tôt"))
     lines.append("**Skill LIVE vs prix (résolutions réelles):** " + " | ".join(ev))
