@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.984,
+   "mark": 0.983,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.97,
+   "mark": 0.972,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -238,7 +238,7 @@
    "opened": "2026-12-08",
    "p_final": 0.4604894745289895,
    "edge": 0.08051052547101056,
-   "mark": 0.010000000000000009,
+   "mark": 0.008000000000000007,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.965,
+   "mark": 0.968,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -385,7 +385,7 @@
    "opened": "2026-12-29",
    "p_final": 0.17040751522444075,
    "edge": 0.34459248477555926,
-   "mark": 0.86,
+   "mark": 0.9299999999999999,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -406,7 +406,7 @@
    "opened": "2026-12-29",
    "p_final": 0.4310815867836706,
    "edge": 0.3139184132163294,
-   "mark": 0.255,
+   "mark": 0.35,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -14965,6 +14965,12 @@
    "equity": 960.09,
    "cash": 809.51,
    "open": 20
+  },
+  {
+   "date": "2026-12-29",
+   "equity": 961.11,
+   "cash": 809.51,
+   "open": 20
   }
  ],
  "eval": {
@@ -24127,7 +24133,7 @@
    }
   },
   "2026-12-29": {
-   "equity": 960.09,
+   "equity": 961.11,
    "skill": {
     "stat": 0.0088,
     "ml": -0.0106,
@@ -37962,9 +37968,9 @@
   "pool": 173,
   "gen_items": 43,
   "gen_scored": 43,
-  "ts": "2026-12-29 12:02 UTC",
+  "ts": "2026-12-29 13:01 UTC",
   "opened": 0,
-  "explored": 1,
+  "explored": 0,
   "flags": {
    "GEMINI_MODE": "shadow",
    "GEMINI_PROBS": false,
