@@ -1,5 +1,5 @@
 {
- "cash": 813.5095792387017,
+ "cash": 811.5095792387017,
  "bankroll0": 1000.0,
  "positions": {
   "1339768": {
@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.984,
+   "mark": 0.985,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.984,
+   "mark": 0.985,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.973,
+   "mark": 0.975,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.96,
+   "mark": 0.962,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -364,7 +364,7 @@
    "opened": "2026-12-14",
    "p_final": 0.85,
    "edge": 0.135,
-   "mark": 0.42,
+   "mark": 0.43,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -372,6 +372,27 @@
    "why": "exploration gemini edge +0.135",
    "srcs": {
     "gemini": 0.85
+   }
+  },
+  "8066256": {
+   "side": "NO",
+   "shares": 4.123711340206186,
+   "cost": 2.0,
+   "entry_price": 0.485,
+   "q": "Will the highest temperature in Munich be 9\u00b0C on December 29?",
+   "event": "1624084",
+   "end_ts": 1798545600.0,
+   "opened": "2026-12-29",
+   "p_final": 0.17040751522444075,
+   "edge": 0.34459248477555926,
+   "mark": 0.485,
+   "ver": "2026-12-08-learn1",
+   "family": "explore_weather",
+   "explore": true,
+   "audit": "APPROVE",
+   "why": "exploration weather edge +0.345",
+   "srcs": {
+    "weather": 0.1704
    }
   }
  },
@@ -10240,6 +10261,81 @@
    "spread": -0.009000000000000001,
    "dl": 0.08259667606541404,
    "ev": "1624087"
+  },
+  "8066265": {
+   "ts": 1798541315.096321,
+   "p_mkt": 0.79,
+   "weather": 0.19408146655210934,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.79,
+   "x": null,
+   "wspec": {
+    "city": "tel aviv",
+    "icao": "LLBG",
+    "unit": "C",
+    "date": "2026-12-29",
+    "lo": 15,
+    "hi": 15,
+    "mu_c": 15.799999999999999,
+    "lead": 0,
+    "sigma_c": 1.0516747373054178
+   },
+   "ask": 0.83,
+   "bid": 0.75,
+   "liq": 499.6544,
+   "spread": 0.07999999999999996,
+   "dl": 0.049498979189881574,
+   "ev": "1624085"
+  },
+  "7989861": {
+   "ts": 1798541315.096321,
+   "p_mkt": 0.455,
+   "stat": 0.5109703862651641,
+   "ml": 0.5008475625158348,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.45499999999999996,
+   "x": {
+    "logit_p": -0.18048837571229354,
+    "chg_1d": 0.0,
+    "chg_7d": 0.0,
+    "std_7d": 0.0,
+    "log_days": 0.8595143091692137
+   },
+   "wspec": null,
+   "ask": 0.46,
+   "bid": 0.45,
+   "liq": 155989.93593343,
+   "spread": 0.010000000000000009,
+   "dl": 1.3620132069096522,
+   "ev": "1603514"
+  },
+  "7978151": {
+   "ts": 1798541315.096321,
+   "p_mkt": 0.155,
+   "stat": 0.1997616427710534,
+   "ml": 0.2009812826676424,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.155,
+   "x": {
+    "logit_p": -1.6959115104379272,
+    "chg_1d": 0.0,
+    "chg_7d": 0.0,
+    "std_7d": 0.0,
+    "log_days": 1.448763522523851
+   },
+   "wspec": null,
+   "ask": 0.16,
+   "bid": 0.15,
+   "liq": 46455.0839,
+   "spread": 0.010000000000000009,
+   "dl": 3.2578465276377067,
+   "ev": "1600262"
   }
  },
  "cooldown": {
@@ -14803,6 +14899,12 @@
    "equity": 958.53,
    "cash": 813.51,
    "open": 18
+  },
+  {
+   "date": "2026-12-29",
+   "equity": 958.66,
+   "cash": 811.51,
+   "open": 19
   }
  ],
  "eval": {
@@ -23106,6 +23208,20 @@
    "edge": 0.3113,
    "comment": "exploration weather edge +0.311",
    "family": "explore_weather"
+  },
+  {
+   "ts": 1798541376.655174,
+   "kind": "open",
+   "id": "8066256",
+   "q": "Will the highest temperature in Munich be 9\u00b0C on December 29?",
+   "side": "NO",
+   "stake": 2.0,
+   "price": 0.485,
+   "p_side": 0.8296,
+   "p_mkt_side": 0.47,
+   "edge": 0.3446,
+   "comment": "exploration weather edge +0.345",
+   "family": "explore_weather"
   }
  ],
  "vetoes_open": {
@@ -23937,7 +24053,7 @@
    }
   },
   "2026-12-29": {
-   "equity": 958.53,
+   "equity": 958.66,
    "skill": {
     "stat": 0.0088,
     "ml": -0.0106,
@@ -37756,7 +37872,8 @@
    "postmortem:OK": 4
   },
   "2026-12-29": {
-   "postmortem:OK": 2
+   "postmortem:OK": 2,
+   "audit:APPROVE": 1
   }
  },
  "versions": {
@@ -37767,9 +37884,9 @@
   "pool": 172,
   "gen_items": 43,
   "gen_scored": 43,
-  "ts": "2026-12-29 10:01 UTC",
+  "ts": "2026-12-29 10:49 UTC",
   "opened": 0,
-  "explored": 0,
+  "explored": 1,
   "flags": {
    "GEMINI_MODE": "shadow",
    "GEMINI_PROBS": false,
@@ -37800,7 +37917,18 @@
  },
  "groq_cache": {},
  "openrouter_cache": {},
- "llm_usage": {},
+ "llm_usage": {
+  "groq": {
+   "2026-12-29": {
+    "audit:APPROVE": 1
+   }
+  },
+  "openrouter": {
+   "2026-12-29": {
+    "audit:ERR": 1
+   }
+  }
+ },
  "mistral_cache": {},
  "deepseek_cache": {}
 }
