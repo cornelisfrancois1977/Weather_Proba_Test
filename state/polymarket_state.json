@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.985,
+   "mark": 0.984,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.975,
+   "mark": 0.976,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.962,
+   "mark": 0.965,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -385,7 +385,7 @@
    "opened": "2026-12-29",
    "p_final": 0.17040751522444075,
    "edge": 0.34459248477555926,
-   "mark": 0.485,
+   "mark": 0.29000000000000004,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -10336,6 +10336,33 @@
    "spread": 0.010000000000000009,
    "dl": 3.2578465276377067,
    "ev": "1600262"
+  },
+  "8066220": {
+   "ts": 1798542051.829677,
+   "p_mkt": 0.715,
+   "weather": 0.25580642579286245,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.715,
+   "x": null,
+   "wspec": {
+    "city": "ankara",
+    "icao": "LTAC",
+    "unit": "C",
+    "date": "2026-12-29",
+    "lo": 4,
+    "hi": 4,
+    "mu_c": 4.466666666666667,
+    "lead": 0,
+    "sigma_c": 1.0883253772219177
+   },
+   "ask": 0.76,
+   "bid": 0.67,
+   "liq": 362.07443505,
+   "spread": 0.08999999999999997,
+   "dl": 0.04098323176028552,
+   "ev": "1624081"
   }
  },
  "cooldown": {
@@ -14903,6 +14930,12 @@
   {
    "date": "2026-12-29",
    "equity": 958.66,
+   "cash": 811.51,
+   "open": 19
+  },
+  {
+   "date": "2026-12-29",
+   "equity": 957.84,
    "cash": 811.51,
    "open": 19
   }
@@ -24053,7 +24086,7 @@
    }
   },
   "2026-12-29": {
-   "equity": 958.66,
+   "equity": 957.84,
    "skill": {
     "stat": 0.0088,
     "ml": -0.0106,
@@ -37880,13 +37913,13 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 161,
-  "pool": 172,
+  "scored_total": 152,
+  "pool": 174,
   "gen_items": 43,
   "gen_scored": 43,
-  "ts": "2026-12-29 10:49 UTC",
+  "ts": "2026-12-29 11:01 UTC",
   "opened": 0,
-  "explored": 1,
+  "explored": 0,
   "flags": {
    "GEMINI_MODE": "shadow",
    "GEMINI_PROBS": false,
