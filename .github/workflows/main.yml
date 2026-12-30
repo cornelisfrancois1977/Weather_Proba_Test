@@ -140,4 +140,17 @@ jobs:
           git config user.name "pm-paper-bot"
           git config user.email "pm-paper-bot@users.noreply.github.com"
           git add -A state/ data/ 2>/dev/null || true
-          git diff --cached --quiet || (git commit -m "paper cycle $(date -u +'%F %H:%M')" && git pull --rebase && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "paper cycle $(date -u +'%F %H:%M')"
+            for i in 1 2 3; do
+              git fetch origin main
+              if git rebase -X ours origin/main; then
+                git push origin main && exit 0
+              else
+                git checkout --ours state/ data/ 2>/dev/null || true
+                git add -A state/ data/
+                git rebase --continue 2>/dev/null || git rebase --abort
+              fi
+              sleep 2
+            done
+          fi
