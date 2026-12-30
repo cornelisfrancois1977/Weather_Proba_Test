@@ -233,3 +233,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-29T00:01:07+00:00,settle,8046930,Will the highest temperature in Munich be 9°C on December 28?,NO,3.7383,1.0,1.7383,,
 2026-12-29T10:49:36+00:00,open,8066256,Will the highest temperature in Munich be 9°C on December 29?,NO,4.1237,0.485,,0.1704,0.3446
 2026-12-29T12:02:21+00:00,open,8066190,Will the highest temperature in London be 12°C on December 29?,NO,7.8431,0.255,,0.4311,0.3139
+2026-12-30T00:01:05+00:00,settle,8066256,Will the highest temperature in Munich be 9°C on December 29?,NO,4.1237,1.0,2.1237,,
