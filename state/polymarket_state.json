@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.44434407580602103,
    "edge": 0.21465592419397894,
-   "mark": 0.999,
+   "mark": 0.998,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de Binance sont claires, la liquidit\u00e9 est suffisante et l'horizon temporel correspond. Pas d'aberration d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -54,7 +54,7 @@
    "opened": "2026-12-05",
    "p_final": 0.05,
    "edge": 0.08199999999999996,
-   "mark": 0.997,
+   "mark": 0.998,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -116,7 +116,7 @@
    "opened": "2026-12-06",
    "p_final": 0.05,
    "edge": 0.09499999999999997,
-   "mark": 0.988,
+   "mark": 0.987,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -176,7 +176,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5,
    "edge": 0.07499999999999996,
-   "mark": 0.996,
+   "mark": 0.995,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.984,
+   "mark": 0.989,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -238,7 +238,7 @@
    "opened": "2026-12-08",
    "p_final": 0.4604894745289895,
    "edge": 0.08051052547101056,
-   "mark": 0.0010000000000000009,
+   "mark": 0.0020000000000000018,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.99,
+   "mark": 0.985,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -343,7 +343,7 @@
    "opened": "2026-12-14",
    "p_final": 0.05,
    "edge": 0.15499999999999992,
-   "mark": 0.88,
+   "mark": 0.87,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -364,7 +364,7 @@
    "opened": "2026-12-14",
    "p_final": 0.85,
    "edge": 0.135,
-   "mark": 0.52,
+   "mark": 0.53,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -8083,6 +8083,54 @@
    "spread": 0.010000000000000009,
    "dl": 4.790989302940391,
    "ev": "448179"
+  },
+  "8142541": {
+   "ts": 1798696860.164388,
+   "p_mkt": 0.205,
+   "stat": 0.2552736388699105,
+   "ml": 0.25433381501727675,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.20499999999999996,
+   "x": {
+    "logit_p": -1.3553321355159238,
+    "chg_1d": 0.0,
+    "chg_7d": 0.0,
+    "std_7d": 0.0,
+    "log_days": 1.6009220983822767
+   },
+   "wspec": null,
+   "ask": 0.21,
+   "bid": 0.2,
+   "liq": 41078.1693,
+   "spread": 0.009999999999999981,
+   "dl": 3.9576017139244963,
+   "ev": "1629305"
+  },
+  "2155367": {
+   "ts": 1798696860.164388,
+   "p_mkt": 0.935,
+   "stat": 0.9400527368336195,
+   "ml": 0.9319634785599682,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.9350000000000002,
+   "x": {
+    "logit_p": 2.666159259393051,
+    "chg_1d": 0.0,
+    "chg_7d": 0.0,
+    "std_7d": 0.0,
+    "log_days": 1.749072606932962
+   },
+   "wspec": null,
+   "ask": 0.95,
+   "bid": 0.92,
+   "liq": 24571.7641,
+   "spread": 0.029999999999999916,
+   "dl": 4.749268371261381,
+   "ev": "448179"
   }
  },
  "cooldown": {
@@ -12932,6 +12980,12 @@
   {
    "date": "2026-12-31",
    "equity": 962.4,
+   "cash": 815.93,
+   "open": 18
+  },
+  {
+   "date": "2026-12-31",
+   "equity": 962.42,
    "cash": 815.93,
    "open": 18
   }
@@ -22324,7 +22378,7 @@
    }
   },
   "2026-12-31": {
-   "equity": 962.4,
+   "equity": 962.42,
    "skill": {
     "stat": 0.0088,
     "ml": -0.0102,
@@ -36500,7 +36554,7 @@
   "pool": 43,
   "gen_items": 43,
   "gen_scored": 43,
-  "ts": "2026-12-31 05:00 UTC",
+  "ts": "2026-12-31 06:01 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
@@ -36528,7 +36582,7 @@
    "GENERIC_BET": null,
    "STRATEGY_VERSION": "2026-12-08-learn1"
   },
-  "raw": 134,
+  "raw": 138,
   "cands": 25
  },
  "groq_cache": {},
