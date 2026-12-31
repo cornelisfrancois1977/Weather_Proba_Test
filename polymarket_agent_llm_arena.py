@@ -94,6 +94,7 @@ FEE = 0.0                      # frais par part; la plupart des marchés n'en on
 
 # Décision et risque
 EDGE_MIN = float(os.environ.get("EDGE_MIN", str(PROFILE.min_main_edge)))   # 0.08: la zone 0.03-0.10 était bruitée / perdante en réalisé
+YES_EDGE_MULT = float(os.environ.get("YES_EDGE_MULT", "1.25"))  # stricter threshold on YES side (historically worse ROI)
 EDGE_SUSPECT = float(os.environ.get("EDGE_SUSPECT", str(PROFILE.max_main_edge)))   # livre principal: un edge > 15 pts est presque toujours une erreur de parsing/modèle (les très forts edges météo L0 vont à la poche signal de l'exploration)
 EXIT_MARGIN = 0.03             # vend si la valeur estimée de la position < prix de sortie - marge
 KELLY_FRAC = 0.25
@@ -1561,7 +1562,8 @@ def run_cycle():
         if mid in wspec and weather_blocked(state, wspec[mid]):
             continue                       # skill météo live très négatif: on n'expose plus le livre principal (le labo continue)
         si = best_side(mk, finals[mid])
-        if si[3] < EDGE_MIN or (mid in wspec and si[2] < WEATHER_MIN_Q):
+        _edge_min = EDGE_MIN * (YES_EDGE_MULT if si[0] == "YES" else 1.0)
+        if si[3] < _edge_min or (mid in wspec and si[2] < WEATHER_MIN_Q):
             continue
         # Garde-fou de consensus: aucune source active ne doit contredire le côté choisi
         srcs = {**scored[mid]["srcs"], "gemini": None if mid in wspec else g.get(mid)}
@@ -1711,7 +1713,7 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
             if proven is None and not wsig and n_ >= LIVE_MIN_N and sk_ is not None and sk_ < EXPLORE_MIN_SKILL:   # la poche accumule les résolutions L0 manquantes malgré un skill global négatif
                 why["skill"] += 1
                 continue
-            thr = proven if proven is not None else EXPLORE_EDGE_MIN
+            thr = (proven if proven is not None else EXPLORE_EDGE_MIN) * (YES_EDGE_MULT if si[0] == "YES" else 1.0)
             edge_cap = PROFILE.weather_signal_max_edge if wsig else EXPLORE_EDGE_MAX
             if si[3] < thr:
                 why["edge<seuil"] += 1
