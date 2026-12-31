@@ -74,7 +74,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5372080863900855,
    "edge": 0.21779191360991446,
-   "mark": 0.0010000000000000009,
+   "mark": 0.0020000000000000018,
    "why": "Pari coh\u00e9rent avec une liquidit\u00e9 suffisante et un edge fond\u00e9. Pas d'aberration r\u00e9glementaire ou de source d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -176,7 +176,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5,
    "edge": 0.07499999999999996,
-   "mark": 0.995,
+   "mark": 0.988,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -196,7 +196,7 @@
    "opened": "2026-12-06",
    "p_final": 0.36712384167874734,
    "edge": 0.1848761583212527,
-   "mark": 0.996,
+   "mark": 0.997,
    "why": "Pari coh\u00e9rent. R\u00e8gles claires bas\u00e9es sur Binance 1m, liquidit\u00e9 suffisante ($80k), edge plausible et pas de doublon. Donn\u00e9es coh\u00e9rentes.",
    "family": "generic",
    "audit": "APPROVE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.989,
+   "mark": 0.991,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.985,
+   "mark": 0.987,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -343,7 +343,7 @@
    "opened": "2026-12-14",
    "p_final": 0.05,
    "edge": 0.15499999999999992,
-   "mark": 0.87,
+   "mark": 0.88,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -6887,30 +6887,6 @@
    "dl": 1.998538976099204,
    "ev": "1492177"
   },
-  "7978145": {
-   "ts": 1798624870.403364,
-   "p_mkt": 0.0595,
-   "stat": 0.0832514234029274,
-   "ml": 0.08598604267660617,
-   "gemini": null,
-   "groq": null,
-   "openrouter": null,
-   "final": 0.05950000000000001,
-   "x": {
-    "logit_p": -2.760435336189501,
-    "chg_1d": 0.0,
-    "chg_7d": 0.0,
-    "std_7d": 0.0,
-    "log_days": 1.1911293929763238
-   },
-   "wspec": null,
-   "ask": 0.06,
-   "bid": 0.059,
-   "liq": 41260.63712,
-   "spread": 0.0010000000000000009,
-   "dl": 2.2907957109836516,
-   "ev": "1600262"
-  },
   "8113832": {
    "ts": 1798628454.497276,
    "p_mkt": 0.88,
@@ -7525,114 +7501,6 @@
    "spread": -0.009000000000000001,
    "dl": -0.500772372337955,
    "ev": "1629739"
-  },
-  "8087152": {
-   "ts": 1798675262.079909,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "groq": null,
-   "openrouter": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "atlanta",
-    "icao": "KATL",
-    "unit": "F",
-    "date": "2026-12-30",
-    "lo": null,
-    "hi": 41,
-    "mu_c": 9.766666666666667,
-    "lead": 0,
-    "sigma_c": 0.9106752543521741
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 8863.90142,
-   "spread": -0.009000000000000001,
-   "dl": -0.5007723727435978,
-   "ev": "1629740"
-  },
-  "8087162": {
-   "ts": 1798675262.079909,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "groq": null,
-   "openrouter": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "atlanta",
-    "icao": "KATL",
-    "unit": "F",
-    "date": "2026-12-30",
-    "lo": 60,
-    "hi": null,
-    "mu_c": 9.766666666666667,
-    "lead": 0,
-    "sigma_c": 0.9106752543521741
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 5393.64679,
-   "spread": -0.009000000000000001,
-   "dl": -0.5007723762619275,
-   "ev": "1629740"
-  },
-  "8087163": {
-   "ts": 1798675262.079909,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "groq": null,
-   "openrouter": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "miami",
-    "icao": "KMIA",
-    "unit": "F",
-    "date": "2026-12-30",
-    "lo": null,
-    "hi": 61,
-    "mu_c": 18.933333333333334,
-    "lead": 0,
-    "sigma_c": 0.9877190523026084
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 3705.76189,
-   "spread": -0.009000000000000001,
-   "dl": -0.5007723766427349,
-   "ev": "1629741"
-  },
-  "8087173": {
-   "ts": 1798675262.079909,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "groq": null,
-   "openrouter": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "miami",
-    "icao": "KMIA",
-    "unit": "F",
-    "date": "2026-12-30",
-    "lo": 80,
-    "hi": null,
-    "mu_c": 18.933333333333334,
-    "lead": 0,
-    "sigma_c": 0.9877190523026084
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 5776.65359,
-   "spread": -0.009000000000000001,
-   "dl": -0.500772380070002,
-   "ev": "1629741"
   },
   "8087174": {
    "ts": 1798675262.079909,
@@ -12988,6 +12856,12 @@
    "equity": 962.42,
    "cash": 815.93,
    "open": 18
+  },
+  {
+   "date": "2026-12-31",
+   "equity": 962.52,
+   "cash": 815.93,
+   "open": 18
   }
  ],
  "eval": {
@@ -13623,6 +13497,10 @@
    [
     0.070941,
     0.09
+   ],
+   [
+    0.006931,
+    0.00354
    ]
   ],
   "ml": [
@@ -14257,6 +14135,10 @@
    [
     0.080248,
     0.09
+   ],
+   [
+    0.007394,
+    0.00354
    ]
   ],
   "gemini": [
@@ -14386,26 +14268,6 @@
    ]
   ],
   "final": [
-   [
-    0.00497,
-    0.00497
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    0.000812,
-    0.000812
-   ],
    [
     4e-06,
     4e-06
@@ -16385,29 +16247,29 @@
    [
     1e-06,
     0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    0.00354,
+    0.00354
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
    ]
   ],
   "weather": [
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    2e-06,
-    0
-   ],
-   [
-    0.784569,
-    0.3249,
-    0
-   ],
-   [
-    0.001155,
-    0.0,
-    0
-   ],
    [
     0.123918,
     0.0,
@@ -18887,6 +18749,26 @@
     0.000344,
     0.0,
     0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
    ]
   ]
  },
@@ -19548,13 +19430,13 @@
  },
  "model_info": {
   "skill": {
-   "platt": -0.0057,
-   "logit": -0.0093,
-   "hgb": -0.0531
+   "platt": -0.0089,
+   "logit": -0.0088,
+   "hgb": -0.0622
   },
   "ml": "logit",
-  "n_rows": 1494,
-  "n_markets": 694,
+  "n_rows": 1495,
+  "n_markets": 695,
   "date": "2026-12-31"
  },
  "journal": [
@@ -22378,19 +22260,19 @@
    }
   },
   "2026-12-31": {
-   "equity": 962.42,
+   "equity": 962.52,
    "skill": {
-    "stat": 0.0088,
-    "ml": -0.0102,
-    "weather": -5.5554,
+    "stat": 0.0086,
+    "ml": -0.0104,
+    "weather": -5.8775,
     "gemini": -0.1088,
     "groq": null,
     "openrouter": null,
     "final": -0.0001
    },
    "n": {
-    "stat": 158,
-    "ml": 158,
+    "stat": 159,
+    "ml": 159,
     "weather": 500,
     "gemini": 31,
     "groq": 0,
@@ -36554,7 +36436,7 @@
   "pool": 43,
   "gen_items": 43,
   "gen_scored": 43,
-  "ts": "2026-12-31 06:01 UTC",
+  "ts": "2026-12-31 07:01 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
@@ -36582,7 +36464,7 @@
    "GENERIC_BET": null,
    "STRATEGY_VERSION": "2026-12-08-learn1"
   },
-  "raw": 138,
+  "raw": 139,
   "cands": 25
  },
  "groq_cache": {},
