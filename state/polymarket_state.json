@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.983,
+   "mark": 0.982,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.994,
+   "mark": 0.997,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -12202,6 +12202,12 @@
    "equity": 962.59,
    "cash": 815.93,
    "open": 18
+  },
+  {
+   "date": "2026-12-31",
+   "equity": 962.58,
+   "cash": 815.93,
+   "open": 18
   }
  ],
  "eval": {
@@ -21624,7 +21630,7 @@
    }
   },
   "2026-12-31": {
-   "equity": 962.59,
+   "equity": 962.58,
    "skill": {
     "stat": 0.0087,
     "ml": -0.0109,
@@ -35836,7 +35842,7 @@
   "pool": 43,
   "gen_items": 43,
   "gen_scored": 43,
-  "ts": "2026-12-31 18:39 UTC",
+  "ts": "2026-12-31 19:01 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
@@ -35864,7 +35870,7 @@
    "GENERIC_BET": null,
    "STRATEGY_VERSION": "2026-12-08-learn1"
   },
-  "raw": 117,
+  "raw": 116,
   "cands": 25
  },
  "groq_cache": {},
