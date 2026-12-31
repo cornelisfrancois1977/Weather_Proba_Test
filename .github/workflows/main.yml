@@ -41,7 +41,7 @@ jobs:
       START_HOUR: ${{ vars.START_HOUR || '0' }}                                    # (0-23 UTC)
       RUN_FREQUENCY_HOURS: ${{ vars.RUN_FREQUENCY_HOURS || '1' }}                  # (défaut: 1h)
       # --- Configuration Agent ---
-      WEATHER: "1"                  # module météo (Open-Meteo, sans clé)
+      WEATHER: "0"                  # module météo (Open-Meteo, sans clé)
       WEATHER_REQUIRE_INTRADAY: "1" # lead 0 uniquement avec METAR intraday
       WEATHER_BET_LEADS: "0"        # jour même uniquement
       GENERIC: ${{ inputs.weather_only && '0' || '1' }}

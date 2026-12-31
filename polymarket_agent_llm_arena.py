@@ -120,7 +120,7 @@ EXPLORE_EDGE_MAX = 0.25        # au-delà: probable erreur de données, pas un e
 EXPLORE_MAX_OPEN = int(os.environ.get("EXPLORE_MAX_OPEN", "30"))
 EXPLORE_MAX_NEW = int(os.environ.get("EXPLORE_MAX_NEW", "8"))            # par cycle
 EXPLORE_MAX_FRAC = float(os.environ.get("EXPLORE_MAX_FRAC", "0.08"))        # exposition totale du livre d'exploration, en part de l'equity
-EXPLORE_MIN_Q, EXPLORE_MIN_COST = 0.18, 0.15
+EXPLORE_MIN_Q, EXPLORE_MIN_COST = 0.25, 0.25
 EXPLORE_MIN_STAKE = float(os.environ.get("EXPLORE_MIN_STAKE", "2.0"))   # les tranches météo sont peu profondes: 2% de la liquidité < 5$
 EXPLORE_MIN_SKILL = -0.25      # pas d'exploration sur une source dont le skill LIVE (n>=LIVE_MIN_N) est < -25%, sauf cellule SIM prouvée
 COOLDOWN_DAYS = 7
