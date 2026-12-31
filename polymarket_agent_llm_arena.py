@@ -1777,7 +1777,7 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
                     print(f"[SKIP-NOAUDIT-EXPLORE] {mk['q'][:60]} | audit comité indisponible (fail-closed)")
                     continue
                 stake = round(stake * 0.5, 2)
-                if stake < EXPLORE_MIN_BET:
+                if stake < EXPLORE_MIN_STAKE:
                     continue
         open_position(state, mk, si, stake, p, extra={
             "family": f"explore_{src}", "explore": True, "audit": _x_audit_v,
