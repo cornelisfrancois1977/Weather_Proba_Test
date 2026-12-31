@@ -237,3 +237,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-30T01:00:59+00:00,settle,8066190,Will the highest temperature in London be 12°C on December 29?,NO,7.8431,0.0,-2.0,,
 2026-12-30T12:02:09+00:00,open,8085532,Will the highest temperature in Munich be 8°C on December 30?,NO,4.3011,0.465,,0.2684,0.2666
 2026-12-31T00:01:03+00:00,settle,8085532,Will the highest temperature in Munich be 8°C on December 30?,NO,4.3011,1.0,2.3011,,
+2026-12-31T20:01:03+00:00,settle,7107374,Marine Le Pen French presidential odds leader on December 31?,NO,4.3573,0.0,-2.0,,
