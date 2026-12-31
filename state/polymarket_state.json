@@ -74,7 +74,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5372080863900855,
    "edge": 0.21779191360991446,
-   "mark": 0.0,
+   "mark": 0.0010000000000000009,
    "why": "Pari coh\u00e9rent avec une liquidit\u00e9 suffisante et un edge fond\u00e9. Pas d'aberration r\u00e9glementaire ou de source d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -95,7 +95,7 @@
    "opened": "2026-12-06",
    "p_final": 0.3121400929241815,
    "edge": 0.15885990707581843,
-   "mark": 0.998,
+   "mark": 0.997,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles de r\u00e9solution via Arkham sont claires, la liquidit\u00e9 est bonne et l'horizon temporel est valide. Aucun signal aberrant d\u00e9tect\u00e9.",
    "family": "generic",
    "audit": "APPROVE",
@@ -176,7 +176,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5,
    "edge": 0.07499999999999996,
-   "mark": 0.99,
+   "mark": 0.995,
    "family": "explore_gemini",
    "explore": true,
    "audit": "NONE",
@@ -217,7 +217,7 @@
    "opened": "2026-12-06",
    "p_final": 0.19459219622405802,
    "edge": 0.08440780377594204,
-   "mark": 0.982,
+   "mark": 0.983,
    "why": "Pari coh\u00e9rent. Les r\u00e8gles d\u00e9finissent pr\u00e9cis\u00e9ment les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidit\u00e9 et l'horizon. Pas de doublon.",
    "family": "generic",
    "audit": "APPROVE",
@@ -301,7 +301,7 @@
    "opened": "2026-12-12",
    "p_final": 0.02,
    "edge": 0.06599999999999995,
-   "mark": 0.994,
+   "mark": 0.995,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -12469,6 +12469,12 @@
    "equity": 962.5,
    "cash": 815.93,
    "open": 18
+  },
+  {
+   "date": "2026-12-31",
+   "equity": 962.54,
+   "cash": 815.93,
+   "open": 18
   }
  ],
  "eval": {
@@ -19045,9 +19051,9 @@
  },
  "model_info": {
   "skill": {
-   "platt": -0.0057,
-   "logit": -0.0066,
-   "hgb": -0.0513
+   "platt": -0.0078,
+   "logit": -0.0075,
+   "hgb": -0.0517
   },
   "ml": "logit",
   "n_rows": 1496,
@@ -21875,7 +21881,7 @@
    }
   },
   "2026-12-31": {
-   "equity": 962.5,
+   "equity": 962.54,
    "skill": {
     "stat": 0.0094,
     "ml": -0.01,
@@ -36055,7 +36061,7 @@
   "pool": 43,
   "gen_items": 43,
   "gen_scored": 43,
-  "ts": "2026-12-31 14:01 UTC",
+  "ts": "2026-12-31 15:01 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
@@ -36083,7 +36089,7 @@
    "GENERIC_BET": null,
    "STRATEGY_VERSION": "2026-12-08-learn1"
   },
-  "raw": 147,
+  "raw": 146,
   "cands": 25
  },
  "groq_cache": {},
