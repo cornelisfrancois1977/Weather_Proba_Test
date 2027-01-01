@@ -1,11 +1,11 @@
-## Polymarket paper — 2027-01-01 00:23 UTC
+## Polymarket paper — 2027-01-01 01:00 UTC
 
-Equity $962.74 (départ $1,000, -3.7%) | cash $815.93 | 17 paris ouverts | exposition $89.66
+Equity $962.72 (départ $1,000, -3.7%) | cash $815.93 | 17 paris ouverts | exposition $89.66
 Paris clos: 111 | taux de réussite 38% | ROI sur mises -16.9%
 
 **Poids appris:** stat 0%, ml 0%, gemini 0% (le prix garde 100%)
-**Skill backtest vs prix (Brier):** {'platt': -0.0079, 'logit': -0.013, 'hgb': -0.0548} sur 717 marchés
-**Skill LIVE vs prix (résolutions réelles):** stat: +0.3% (n=181) | ml: -2.3% (n=181) | gemini: -9.5% (n=34) | groq: n=0, trop tôt | openrouter: n=0, trop tôt | weather: -610.0% (n=500) | final: +0.9% (n=500)
+**Skill backtest vs prix (Brier):** {'platt': -0.0037, 'logit': -0.008, 'hgb': -0.0499} sur 719 marchés
+**Skill LIVE vs prix (résolutions réelles):** stat: +0.1% (n=183) | ml: -2.4% (n=183) | gemini: -9.5% (n=34) | groq: n=0, trop tôt | openrouter: n=0, trop tôt | weather: -610.0% (n=500) | final: +0.8% (n=500)
 **Météo:** poids 0% | 1154 événements résolus (preuve requise: 25) | biais °C / échelle sigma: LEMD +0.4/x1.07, KDAL +0.4/x0.78, LTFM +0.3/x0.67, VHHH +0.2/x0.84, MPMG +0.3/x0.71, KAUS +0.3/x0.80, OEJN +0.8/x0.66, KDEN +0.2/x0.89, SBGR +0.2/x0.80, EPWA +0.6/x0.73, FACT -0.1/x0.81, KMIA +0.4/x0.82, RCSS +1.0/x0.89, CYYZ +0.6/x0.63, LLBG +0.4/x0.87, RJTT +0.4/x0.79, KSFO -0.1/x0.79, LIMC +0.5/x0.88, ZSPD +0.5/x0.85, WSSS +0.7/x0.81, LFPB +0.2/x0.91, NZWN +1.7/x0.95, EHAM +0.1/x0.60, EDDM -0.3/x1.16, KHOU +0.5/x0.76, EFHK +0.0/x0.64, ZUUU +0.2/x1.03, SAEZ +0.3/x0.90, EGLC +0.4/x0.64, ZBAA +0.9/x0.88, KLAX +0.2/x0.70, ZUCK -0.1/x0.72, WMKK +0.5/x0.88, KORD +0.2/x0.76, RKPK +0.3/x1.00, KATL +0.2/x0.76, KSEA +0.3/x0.71, OPKC +0.4/x0.78, ZHHH -0.0/x0.93, ZSQD -0.0/x0.95, MMMX -0.1/x0.75, LTAC +0.4/x0.89, UUWW +0.1/x0.67, KLGA +0.3/x0.82, ZGSZ -0.2/x0.89, RKSI +0.2/x0.72, RPLL +0.2/x1.02, VILK -0.5/x0.95, ZGGG -0.3/x1.35
 
 **Livre principal:** 38 clos | réussite 37% | P&L $-80.20 | ROI -19.4%
@@ -27,13 +27,13 @@ Exploration ouverte: 12 paris, $24.00 exposés
 | gemini | 0.05 | 21 | 62% | +8.9% | 0.3 |  |
 | gemini | 0.08 | 15 | 53% | +3.2% | 0.1 |  |
 | gemini | 0.12 | 11 | 55% | +11.8% | 0.2 |  |
-| ml | 0.02 | 79 | 24% | -0.3% | -0.0 |  |
-| ml | 0.03 | 65 | 23% | -2.9% | -0.1 |  |
+| ml | 0.02 | 81 | 23% | -2.8% | -0.1 |  |
+| ml | 0.03 | 66 | 23% | -4.4% | -0.2 |  |
 | ml | 0.05 | 8 | 12% | -32.4% | -0.5 |  |
 | ml | 0.08 | 3 | 0% | -100.0% | n/a |  |
 | ml | 0.12 | 2 | 0% | -100.0% | n/a |  |
-| stat | 0.02 | 92 | 33% | +6.2% | 0.3 |  |
-| stat | 0.03 | 68 | 29% | -0.5% | -0.0 |  |
+| stat | 0.02 | 94 | 32% | +3.9% | 0.2 |  |
+| stat | 0.03 | 69 | 29% | -1.9% | -0.1 |  |
 | weather_L0 | 0.02 | 696 | 30% | -29.5% | -5.2 |  |
 | weather_L0 | 0.03 | 664 | 30% | -28.5% | -4.9 |  |
 | weather_L0 | 0.05 | 614 | 28% | -29.3% | -4.7 |  |
@@ -56,7 +56,7 @@ Exploration ouverte: 12 paris, $24.00 exposés
 |---|---|---|
 | explore_weather | PROBATION | -4 paris restants, mise <= $2 |
 
-**Niches détectées** (labo contrefactuel, 81 cellules évaluées; ROI par $ au prix d'achat; confiance corrigée des tests multiples z=3.23; 2 moitiés chronologiques positives requises)
+**Niches détectées** (labo contrefactuel, 82 cellules évaluées; ROI par $ au prix d'achat; confiance corrigée des tests multiples z=3.23; 2 moitiés chronologiques positives requises)
 
 Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut ≥15 événements par cellule).
 
@@ -83,7 +83,7 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 | Will Satoshi move any Bitcoin in 2026? | NO | $18.23 | 0.53 | $34.39 | 01-01 | Pari cohérent. Les règles de résolution via Arkham sont claires, la liquidité est bonne et l'horizon temporel est valide. Aucun signal aberrant détecté. |
 | Will Bitcoin dip to $40,000 in December? | NO | $16.70 | 0.45 | $37.20 | 01-01 | Pari cohérent. Règles claires basées sur Binance 1m, liquidité suffisante ($80k), edge plausible et pas de doublon. Données cohérentes. |
 | Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $36.53 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
-| Russia military action against an EU country by December 31, 2026? | NO | $9.33 | 0.72 | $12.86 | 01-01 | Pari cohérent. Les règles définissent précisément les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidité et l'horizon. Pas de doublon. |
+| Russia military action against an EU country by December 31, 2026? | NO | $9.33 | 0.72 | $12.85 | 01-01 | Pari cohérent. Les règles définissent précisément les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidité et l'horizon. Pas de doublon. |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | NO | $8.93 | 0.24 | $0.04 | 01-08 | Pari cohérent avec une liquidité suffisante et un edge fondé. Pas d'aberration réglementaire ou de source détectée. |
 | Jensen Huang announced resignation or removal again by December 31, 2026? | NO | $2.00 | 0.85 | $2.36 | 01-01 | exploration gemini edge +0.102 |
 | Will Ethereum dip to $800 by December 31, 2026? | NO | $2.00 | 0.87 | $2.30 | 01-01 | exploration gemini edge +0.082 |
@@ -93,14 +93,14 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 | Will the average Ornn B200 rental price in December 2026 be above $8.60? | NO | $2.00 | 0.43 | $4.67 | 01-01 | exploration gemini edge +0.075 |
 | Will the average Ornn B300 rental price in December 2026 be above $11.00? | YES | $2.00 | 0.33 | $0.06 | 01-01 | exploration gemini edge +0.175 |
 | Will Ethereum dip to $1,000 in December? | NO | $2.00 | 0.89 | $2.26 | 01-01 | exploration gemini edge +0.065 |
-| Will the U.S. invade Cuba in 2026? | NO | $2.00 | 0.91 | $2.18 | 01-01 | exploration gemini edge +0.066 |
+| Will the U.S. invade Cuba in 2026? | NO | $2.00 | 0.91 | $2.17 | 01-01 | exploration gemini edge +0.066 |
 | Will Peter Obi win the 2027 Nigerian Presidential Election? | YES | $2.00 | 0.15 | $1.29 | 01-17 | exploration gemini edge +0.095 |
 
 ## Contexte d'analyse (à coller avec le rapport dans Claude)
 
 Consigne: Tu analyses un rapport de paper trading Polymarket (3 bots comparés ou un seul). Règles: (1) échantillons petits: ne conclus rien sur n<30 grappes; (2) les paris d'une même grappe (même sous-jacent, même jour) comptent pour un seul résultat; (3) sépare ce que les changements listés ci-dessous ont pu modifier de ce qui est antérieur; (4) traite les « Alertes automatiques » en premier; (5) ne propose aucun réglage automatique de seuil: suggestions à valider par un humain. Termine par 3 actions priorisées et ce qu'il faudra regarder dans le prochain rapport.
 
-Généré: 2027-01-01 00:23 UTC
+Généré: 2027-01-01 01:00 UTC
 
 Bot: bot1_weather_generic | version stratégie: 2026-12-08-learn1
 
@@ -118,8 +118,8 @@ Changements livrés (dates de livraison, pas forcément de déploiement):
 - 2026-12-12 — Vetos d'exploration suivis en contrefactuel (veto_results[].explore=True) [-]
 - 2026-12-12 — Skill gate: mise plafonnée à la probation si skill live de la source < -15 % (n>=30, fenêtre 100); ne bloque pas, se libère seul [SKILL_GATE=0]
 
-Réglages actifs: GEMINI_MODE=shadow, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'weather', 'crypto', 'ml', 'gemini', 'equity'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
-Dernier cycle (2027-01-01 00:23 UTC): marchés scorés 42/42, génériques 42/42, nouveaux paris principal 0 + exploration 0
+Réglages actifs: GEMINI_MODE=shadow, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'crypto', 'gemini', 'ml', 'equity', 'weather'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
+Dernier cycle (2027-01-01 01:00 UTC): marchés scorés 42/42, génériques 42/42, nouveaux paris principal 0 + exploration 0
 Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-16; aujourd'hui rien; hier {'postmortem:OK': 2, 'audit:APPROVE': 1}
 Vetos d'exploration en attente de résolution: 0
 Familles d'exploration (grappes, 45 j): explore_gemini: keep (n=7, grappes=7<10); explore_ml: keep (n=3, grappes=3<10); explore_weather: keep (n=63 grappes=63 ROI/grappe -11% IC95 unilat [-44%, +22%]) [PROBATION]
