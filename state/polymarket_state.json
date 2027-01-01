@@ -13,7 +13,7 @@
    "opened": "2026-12-06",
    "p_final": 0.5372080863900855,
    "edge": 0.21779191360991446,
-   "mark": 0.0010000000000000009,
+   "mark": 0.0,
    "why": "Pari coh\u00e9rent avec une liquidit\u00e9 suffisante et un edge fond\u00e9. Pas d'aberration r\u00e9glementaire ou de source d\u00e9tect\u00e9e.",
    "family": "generic",
    "audit": "APPROVE",
@@ -158,7 +158,7 @@
    "opened": "2027-01-01",
    "p_final": 0.40486175959300874,
    "edge": 0.08086175959300873,
-   "mark": 0.06,
+   "mark": 0.119,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -10561,6 +10561,12 @@
   {
    "date": "2027-01-01",
    "equity": 961.13,
+   "cash": 944.97,
+   "open": 10
+  },
+  {
+   "date": "2027-01-01",
+   "equity": 961.46,
    "cash": 944.97,
    "open": 10
   }
@@ -21121,7 +21127,7 @@
    }
   },
   "2027-01-01": {
-   "equity": 961.13,
+   "equity": 961.46,
    "skill": {
     "stat": -0.0385,
     "ml": -0.0652,
@@ -36614,14 +36620,15 @@
   }
  },
  "versions": {
-  "2026-12-08-learn1": "2026-12-08"
+  "2026-12-08-learn1": "2026-12-08",
+  "2027-01-01-opt1": "2027-01-01"
  },
  "diag": {
   "scored_total": 35,
   "pool": 35,
   "gen_items": 35,
   "gen_scored": 35,
-  "ts": "2027-01-01 20:01 UTC",
+  "ts": "2027-01-01 21:01 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
@@ -36647,9 +36654,9 @@
    "SKILL_GATE": null,
    "GENERIC_ENABLED": true,
    "GENERIC_BET": null,
-   "STRATEGY_VERSION": "2026-12-08-learn1"
+   "STRATEGY_VERSION": "2027-01-01-opt1"
   },
-  "raw": 116,
+  "raw": 114,
   "cands": 25
  },
  "groq_cache": {},
