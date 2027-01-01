@@ -1,5 +1,5 @@
 {
- "cash": 946.9707461830016,
+ "cash": 944.9707461830016,
  "bankroll0": 1000.0,
  "positions": {
   "678414": {
@@ -137,7 +137,7 @@
    "opened": "2026-12-14",
    "p_final": 0.85,
    "edge": 0.135,
-   "mark": 0.5,
+   "mark": 0.51,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -158,7 +158,7 @@
    "opened": "2027-01-01",
    "p_final": 0.40486175959300874,
    "edge": 0.08086175959300873,
-   "mark": 0.127,
+   "mark": 0.169,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -187,6 +187,27 @@
    "why": "exploration ml edge +0.083",
    "srcs": {
     "ml": 0.5778
+   }
+  },
+  "8039665": {
+   "side": "YES",
+   "shares": 4.395604395604395,
+   "cost": 2.0,
+   "entry_price": 0.455,
+   "q": "Will AFC Bournemouth win on 2027-01-02?",
+   "event": "1617032",
+   "end_ts": 1798911000.0,
+   "opened": "2027-01-01",
+   "p_final": 0.5413862710577517,
+   "edge": 0.0863862710577517,
+   "mark": 0.455,
+   "ver": "2026-12-08-learn1",
+   "family": "explore_ml",
+   "explore": true,
+   "audit": "APPROVE",
+   "why": "exploration ml edge +0.086",
+   "srcs": {
+    "ml": 0.5414
    }
   }
  },
@@ -5619,6 +5640,30 @@
    "spread": 0.0030000000000000027,
    "dl": 4.040945470208923,
    "ev": "1619157"
+  },
+  "8039665": {
+   "ts": 1798822858.232281,
+   "p_mkt": 0.445,
+   "stat": 0.4880309219041067,
+   "ml": 0.5413862710577517,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.44500000000000006,
+   "x": {
+    "logit_p": -0.22089383158019413,
+    "chg_1d": 0.0,
+    "chg_7d": 0.0,
+    "std_7d": 0.0,
+    "log_days": 0.7031624296161524
+   },
+   "wspec": null,
+   "ask": 0.45,
+   "bid": 0.44,
+   "liq": 134167.34072832,
+   "spread": 0.010000000000000009,
+   "dl": 1.0201311390267478,
+   "ev": "1617032"
   }
  },
  "cooldown": {
@@ -10704,6 +10749,12 @@
    "equity": 961.2,
    "cash": 946.97,
    "open": 9
+  },
+  {
+   "date": "2027-01-01",
+   "equity": 961.49,
+   "cash": 944.97,
+   "open": 10
   }
  ],
  "eval": {
@@ -20245,6 +20296,20 @@
    "edge": 0.0828,
    "comment": "exploration ml edge +0.083",
    "family": "explore_ml"
+  },
+  {
+   "ts": 1798822974.017218,
+   "kind": "open",
+   "id": "8039665",
+   "q": "Will AFC Bournemouth win on 2027-01-02?",
+   "side": "YES",
+   "stake": 2.0,
+   "price": 0.455,
+   "p_side": 0.5414,
+   "p_mkt_side": 0.445,
+   "edge": 0.0864,
+   "comment": "exploration ml edge +0.086",
+   "family": "explore_ml"
   }
  ],
  "vetoes_open": {
@@ -21160,7 +21225,7 @@
    }
   },
   "2027-01-01": {
-   "equity": 961.2,
+   "equity": 961.49,
    "skill": {
     "stat": -0.0389,
     "ml": -0.0677,
@@ -36623,7 +36688,7 @@
   },
   "2027-01-01": {
    "postmortem:OK": 10,
-   "audit:APPROVE": 2
+   "audit:APPROVE": 3
   }
  },
  "versions": {
@@ -36634,9 +36699,9 @@
   "pool": 34,
   "gen_items": 34,
   "gen_scored": 34,
-  "ts": "2027-01-01 16:01 UTC",
+  "ts": "2027-01-01 17:02 UTC",
   "opened": 0,
-  "explored": 0,
+  "explored": 1,
   "flags": {
    "GEMINI_MODE": "shadow",
    "GEMINI_PROBS": false,
@@ -36662,7 +36727,7 @@
    "GENERIC_BET": null,
    "STRATEGY_VERSION": "2026-12-08-learn1"
   },
-  "raw": 127,
+  "raw": 114,
   "cands": 25
  },
  "groq_cache": {},
@@ -36676,7 +36741,7 @@
     "audit:APPROVE": 1
    },
    "2027-01-01": {
-    "audit:APPROVE": 2
+    "audit:APPROVE": 3
    }
   },
   "openrouter": {
@@ -36687,7 +36752,7 @@
     "audit:ERR": 1
    },
    "2027-01-01": {
-    "audit:APPROVE": 2
+    "audit:APPROVE": 3
    }
   }
  },

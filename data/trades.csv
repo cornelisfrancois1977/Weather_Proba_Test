@@ -250,3 +250,4 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2027-01-01T09:02:22+00:00,open,8094168,"Will Elon Musk post 140-164 tweets from December 31 to January 2, 2027?",YES,6.1728,0.324,,0.4049,0.0809
 2027-01-01T12:01:11+00:00,settle,4713962,"Russia military action against an EU country by December 31, 2026?",NO,12.9404,1.0,3.6104,,
 2027-01-01T13:02:23+00:00,open,8037367,Will Sunderland AFC win on 2027-01-02?,YES,4.0404,0.495,,0.5778,0.0828
+2027-01-01T17:02:54+00:00,open,8039665,Will AFC Bournemouth win on 2027-01-02?,YES,4.3956,0.455,,0.5414,0.0864
