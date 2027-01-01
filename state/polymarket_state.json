@@ -158,7 +158,7 @@
    "opened": "2027-01-01",
    "p_final": 0.40486175959300874,
    "edge": 0.08086175959300873,
-   "mark": 0.063,
+   "mark": 0.006,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -10603,6 +10603,12 @@
   {
    "date": "2027-01-01",
    "equity": 961.24,
+   "cash": 944.97,
+   "open": 10
+  },
+  {
+   "date": "2027-01-01",
+   "equity": 960.89,
    "cash": 944.97,
    "open": 10
   }
@@ -21171,7 +21177,7 @@
    }
   },
   "2027-01-01": {
-   "equity": 961.24,
+   "equity": 960.89,
    "skill": {
     "stat": -0.0353,
     "ml": -0.0615,
@@ -36690,7 +36696,7 @@
   "pool": 35,
   "gen_items": 35,
   "gen_scored": 35,
-  "ts": "2027-01-01 23:00 UTC",
+  "ts": "2027-01-01 23:30 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
@@ -36718,7 +36724,7 @@
    "GENERIC_BET": null,
    "STRATEGY_VERSION": "2027-01-01-opt1"
   },
-  "raw": 119,
+  "raw": 116,
   "cands": 25
  },
  "groq_cache": {},
