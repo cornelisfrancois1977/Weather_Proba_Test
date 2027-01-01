@@ -1,4 +1,4 @@
-## Polymarket paper — 2027-01-01 06:01 UTC
+## Polymarket paper — 2027-01-01 07:01 UTC
 
 Equity $962.87 (départ $1,000, -3.7%) | cash $855.47 | 15 paris ouverts | exposition $70.96
 Paris clos: 113 | taux de réussite 39% | ROI sur mises -12.7%
@@ -84,7 +84,7 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 | Will Bitcoin dip to $40,000 by December 31, 2026? | NO | $12.47 | 0.34 | $36.53 | 01-01 | Pari cohérent. Les règles de Binance sont claires, la liquidité est suffisante et l'horizon temporel correspond. Pas d'aberration détectée. |
 | Russia military action against an EU country by December 31, 2026? | NO | $9.33 | 0.72 | $12.90 | 01-01 | Pari cohérent. Les règles définissent précisément les frappes militaires (air/surface). Le prix et l'edge de 8.4% sont plausibles vu la liquidité et l'horizon. Pas de doublon. |
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | NO | $8.93 | 0.24 | $0.00 | 01-08 | Pari cohérent avec une liquidité suffisante et un edge fondé. Pas d'aberration réglementaire ou de source détectée. |
-| Jensen Huang announced resignation or removal again by December 31, 2026? | NO | $2.00 | 0.85 | $2.36 | 01-01 | exploration gemini edge +0.102 |
+| Jensen Huang announced resignation or removal again by December 31, 2026? | NO | $2.00 | 0.85 | $2.35 | 01-01 | exploration gemini edge +0.102 |
 | Will Ethereum dip to $800 by December 31, 2026? | NO | $2.00 | 0.87 | $2.30 | 01-01 | exploration gemini edge +0.082 |
 | Kimberly Powell announced resignation or removal by December 31, 2026? | NO | $2.00 | 0.85 | $2.34 | 01-01 | exploration gemini edge +0.095 |
 | Howard Lutnick out as Secretary of Commerce by December 31? | NO | $2.00 | 0.85 | $2.34 | 01-01 | exploration gemini edge +0.095 |
@@ -100,7 +100,7 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 Consigne: Tu analyses un rapport de paper trading Polymarket (3 bots comparés ou un seul). Règles: (1) échantillons petits: ne conclus rien sur n<30 grappes; (2) les paris d'une même grappe (même sous-jacent, même jour) comptent pour un seul résultat; (3) sépare ce que les changements listés ci-dessous ont pu modifier de ce qui est antérieur; (4) traite les « Alertes automatiques » en premier; (5) ne propose aucun réglage automatique de seuil: suggestions à valider par un humain. Termine par 3 actions priorisées et ce qu'il faudra regarder dans le prochain rapport.
 
-Généré: 2027-01-01 06:01 UTC
+Généré: 2027-01-01 07:01 UTC
 
 Bot: bot1_weather_generic | version stratégie: 2026-12-08-learn1
 
@@ -118,8 +118,8 @@ Changements livrés (dates de livraison, pas forcément de déploiement):
 - 2026-12-12 — Vetos d'exploration suivis en contrefactuel (veto_results[].explore=True) [-]
 - 2026-12-12 — Skill gate: mise plafonnée à la probation si skill live de la source < -15 % (n>=30, fenêtre 100); ne bloque pas, se libère seul [SKILL_GATE=0]
 
-Réglages actifs: GEMINI_MODE=shadow, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'ml', 'weather', 'gemini', 'equity', 'crypto'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
-Dernier cycle (2027-01-01 06:00 UTC): marchés scorés 40/40, génériques 40/40, nouveaux paris principal 0 + exploration 0
+Réglages actifs: GEMINI_MODE=shadow, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'equity', 'weather', 'ml', 'crypto', 'gemini'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
+Dernier cycle (2027-01-01 07:01 UTC): marchés scorés 40/40, génériques 40/40, nouveaux paris principal 0 + exploration 0
 Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-16; aujourd'hui {'postmortem:OK': 2}; hier {'postmortem:OK': 2}
 Vetos d'exploration en attente de résolution: 0
 Familles d'exploration (grappes, 45 j): explore_gemini: keep (n=8, grappes=8<10); explore_ml: keep (n=3, grappes=3<10); explore_weather: keep (n=63 grappes=63 ROI/grappe -11% IC95 unilat [-44%, +22%]) [PROBATION]
