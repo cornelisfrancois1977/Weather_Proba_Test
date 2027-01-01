@@ -238,3 +238,5 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2026-12-30T12:02:09+00:00,open,8085532,Will the highest temperature in Munich be 8°C on December 30?,NO,4.3011,0.465,,0.2684,0.2666
 2026-12-31T00:01:03+00:00,settle,8085532,Will the highest temperature in Munich be 8°C on December 30?,NO,4.3011,1.0,2.3011,,
 2026-12-31T20:01:03+00:00,settle,7107374,Marine Le Pen French presidential odds leader on December 31?,NO,4.3573,0.0,-2.0,,
+2027-01-01T06:00:55+00:00,settle,7494893,"Will Bitcoin dip to $40,000 in December?",NO,37.2768,1.0,20.5768,,
+2027-01-01T06:00:55+00:00,settle,7494911,"Will Ethereum dip to $1,000 in December?",NO,2.2599,1.0,0.2599,,
