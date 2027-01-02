@@ -1,11 +1,11 @@
-## Polymarket paper — 2027-01-02 00:00 UTC
+## Polymarket paper — 2027-01-02 01:00 UTC
 
-Equity $960.89 (départ $1,000, -3.9%) | cash $944.97 | 10 paris ouverts | exposition $26.93
+Equity $960.74 (départ $1,000, -3.9%) | cash $944.97 | 10 paris ouverts | exposition $26.93
 Paris clos: 121 | taux de réussite 43% | ROI sur mises -4.5%
 
 **Poids appris:** stat 0%, ml 0%, gemini 0% (le prix garde 100%)
-**Skill backtest vs prix (Brier):** {'platt': -0.0107, 'logit': -0.0202, 'hgb': -0.0714} sur 813 marchés
-**Skill LIVE vs prix (résolutions réelles):** stat: -3.5% (n=277) | ml: -6.1% (n=277) | gemini: -83.0% (n=69) | groq: n=0, trop tôt | openrouter: n=0, trop tôt | weather: -610.0% (n=500) | final: -1.2% (n=500)
+**Skill backtest vs prix (Brier):** {'platt': -0.0109, 'logit': -0.0206, 'hgb': -0.0743} sur 815 marchés
+**Skill LIVE vs prix (résolutions réelles):** stat: -3.6% (n=279) | ml: -6.0% (n=279) | gemini: -83.0% (n=69) | groq: n=0, trop tôt | openrouter: n=0, trop tôt | weather: -610.0% (n=500) | final: -1.1% (n=500)
 **Météo:** poids 0% | 1154 événements résolus (preuve requise: 25) | biais °C / échelle sigma: LEMD +0.4/x1.07, KDAL +0.4/x0.78, LTFM +0.3/x0.67, VHHH +0.2/x0.84, MPMG +0.3/x0.71, KAUS +0.3/x0.80, OEJN +0.8/x0.66, KDEN +0.2/x0.89, SBGR +0.2/x0.80, EPWA +0.6/x0.73, FACT -0.1/x0.81, KMIA +0.4/x0.82, RCSS +1.0/x0.89, CYYZ +0.6/x0.63, LLBG +0.4/x0.87, RJTT +0.4/x0.79, KSFO -0.1/x0.79, LIMC +0.5/x0.88, ZSPD +0.5/x0.85, WSSS +0.7/x0.81, LFPB +0.2/x0.91, NZWN +1.7/x0.95, EHAM +0.1/x0.60, EDDM -0.3/x1.16, KHOU +0.5/x0.76, EFHK +0.0/x0.64, ZUUU +0.2/x1.03, SAEZ +0.3/x0.90, EGLC +0.4/x0.64, ZBAA +0.9/x0.88, KLAX +0.2/x0.70, ZUCK -0.1/x0.72, WMKK +0.5/x0.88, KORD +0.2/x0.76, RKPK +0.3/x1.00, KATL +0.2/x0.76, KSEA +0.3/x0.71, OPKC +0.4/x0.78, ZHHH -0.0/x0.93, ZSQD -0.0/x0.95, MMMX -0.1/x0.75, LTAC +0.4/x0.89, UUWW +0.1/x0.67, KLGA +0.3/x0.82, ZGSZ -0.2/x0.89, RKSI +0.2/x0.72, RPLL +0.2/x1.02, VILK -0.5/x0.95, ZGGG -0.3/x1.35
 
 **Livre principal:** 42 clos | réussite 43% | P&L $-15.68 | ROI -3.3%
@@ -86,10 +86,10 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 | Will the average Ornn H100 rental price in December 2026 be above $3.20? | NO | $2.00 | 0.89 | $2.26 | 01-01 | exploration gemini edge +0.065 |
 | Will the average Ornn B200 rental price in December 2026 be above $8.60? | NO | $2.00 | 0.43 | $4.70 | 01-01 | exploration gemini edge +0.075 |
 | Will the average Ornn B300 rental price in December 2026 be above $11.00? | YES | $2.00 | 0.33 | $0.06 | 01-01 | exploration gemini edge +0.175 |
-| Will Peter Obi win the 2027 Nigerian Presidential Election? | YES | $2.00 | 0.15 | $1.29 | 01-17 | exploration gemini edge +0.095 |
+| Will Peter Obi win the 2027 Nigerian Presidential Election? | YES | $2.00 | 0.15 | $1.16 | 01-17 | exploration gemini edge +0.095 |
 | Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)? | NO | $2.00 | 0.80 | $2.31 | 01-27 | exploration gemini edge +0.155 |
 | Will Marco Rubio announce a presidential run before 2028? | YES | $2.00 | 0.71 | $1.43 | 12-31 | exploration gemini edge +0.135 |
-| Will Elon Musk post 140-164 tweets from December 31 to January 2, 2027? | YES | $2.00 | 0.32 | $0.04 | 01-02 | exploration ml edge +0.081 |
+| Will Elon Musk post 140-164 tweets from December 31 to January 2, 2027? | YES | $2.00 | 0.32 | $0.02 | 01-02 | exploration ml edge +0.081 |
 | Will Sunderland AFC win on 2027-01-02? | YES | $2.00 | 0.49 | $1.90 | 01-02 | exploration ml edge +0.083 |
 | Will AFC Bournemouth win on 2027-01-02? | YES | $2.00 | 0.46 | $1.93 | 01-02 | exploration ml edge +0.086 |
 
@@ -97,7 +97,7 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 Consigne: Tu analyses un rapport de paper trading Polymarket (3 bots comparés ou un seul). Règles: (1) échantillons petits: ne conclus rien sur n<30 grappes; (2) les paris d'une même grappe (même sous-jacent, même jour) comptent pour un seul résultat; (3) sépare ce que les changements listés ci-dessous ont pu modifier de ce qui est antérieur; (4) traite les « Alertes automatiques » en premier; (5) ne propose aucun réglage automatique de seuil: suggestions à valider par un humain. Termine par 3 actions priorisées et ce qu'il faudra regarder dans le prochain rapport.
 
-Généré: 2027-01-02 00:00 UTC
+Généré: 2027-01-02 01:00 UTC
 
 Bot: bot1_weather_generic | version stratégie: 2027-01-01-opt1
 
@@ -115,8 +115,8 @@ Changements livrés (dates de livraison, pas forcément de déploiement):
 - 2026-12-12 — Vetos d'exploration suivis en contrefactuel (veto_results[].explore=True) [-]
 - 2026-12-12 — Skill gate: mise plafonnée à la probation si skill live de la source < -15 % (n>=30, fenêtre 100); ne bloque pas, se libère seul [SKILL_GATE=0]
 
-Réglages actifs: GEMINI_MODE=shadow, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'crypto', 'weather', 'ml', 'equity', 'gemini'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2027-01-01-opt1
-Dernier cycle (2027-01-02 00:00 UTC): marchés scorés 35/35, génériques 35/35, nouveaux paris principal 0 + exploration 0
+Réglages actifs: GEMINI_MODE=shadow, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'crypto', 'gemini', 'weather', 'ml', 'equity'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2027-01-01-opt1
+Dernier cycle (2027-01-02 01:00 UTC): marchés scorés 35/35, génériques 35/35, nouveaux paris principal 0 + exploration 0
 Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-16; aujourd'hui rien; hier {'postmortem:OK': 2}
 Vetos d'exploration en attente de résolution: 0
 Familles d'exploration (grappes, 45 j): explore_gemini: keep (n=13 grappes=12 ROI/grappe +30% IC95 unilat [-2%, +62%]); explore_ml: keep (n=3, grappes=3<10); explore_weather: keep (n=63 grappes=63 ROI/grappe -11% IC95 unilat [-44%, +22%]) [PROBATION]
