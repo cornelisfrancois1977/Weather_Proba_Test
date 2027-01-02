@@ -160,6 +160,7 @@ GEMINI_PROBS = _flag("GEMINI_PROBS", "0")   # 0 = plus d'appels de probabilité 
 GEMINI_N, GEMINI_EXPLORE, GEMINI_TTL_DAYS = 12, 4, 3
 EXPLORE_AUDIT = os.environ.get("EXPLORE_AUDIT", "1") == "1"            # veto Gemini aussi sur certaines familles d'exploration
 EXPLORE_AUDIT_SRCS = set(os.environ.get("EXPLORE_AUDIT_SRCS", "weather,equity,crypto,gemini,ml").split(","))
+EXPLORE_DISABLE_SRCS = {s.strip().lower() for s in os.environ.get("EXPLORE_DISABLE_SRCS", "").split(",") if s.strip()}   # arrêt manuel d'une famille d'exploration (ex: weather)
 EXPLORE_AUDIT_MAX = int(os.environ.get("EXPLORE_AUDIT_MAX", "8"))          # aligné sur EXPLORE_MAX_NEW (veto très rentable)
 GEMINI_HARM_SKILL = float(os.environ.get("GEMINI_HARM_SKILL", "-0.30"))     # skill live sous ce seuil (n >= GEMINI_HARM_N): plus d'appels de probabilité
 GEMINI_HARM_N = int(os.environ.get("GEMINI_HARM_N", "30"))
@@ -1420,7 +1421,7 @@ def run_cycle():
         print("[ML] Pas assez de données d'entraînement (lance --bootstrap). Seul le prix du marché est utilisé: aucun pari.")
     weights = source_weights(state, models)
     print(f"[WEIGHTS] {weights} | Gemini mode: {GEMINI_MODE}")
-    print(f"[CFG] GENERIC_ENABLED={GENERIC_ENABLED} | HIST_MAX={HIST_MAX} | GEMINI_PROBS={GEMINI_PROBS} | GEMINI_AUDIT={GEMINI_AUDIT} | GEMINI_HARM_SKILL={GEMINI_HARM_SKILL} | WEATHER_BLOCK_SKILL={WEATHER_BLOCK_SKILL}")
+    print(f"[CFG] GENERIC_ENABLED={GENERIC_ENABLED} | HIST_MAX={HIST_MAX} | GEMINI_PROBS={GEMINI_PROBS} | GEMINI_AUDIT={GEMINI_AUDIT} | GEMINI_HARM_SKILL={GEMINI_HARM_SKILL} | WEATHER_BLOCK_SKILL={WEATHER_BLOCK_SKILL} | EXPLORE_DISABLE_SRCS={sorted(EXPLORE_DISABLE_SRCS)}")
 
     raw = fetch_open_markets() if GENERIC_ENABLED else []
     cands = [mk for mk in (parse_market(m) for m in raw) if tradable(mk)]
@@ -1759,6 +1760,9 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
             why["niche"] = why.get("niche", 0) + 1
             print(f"[SKIP-NICHE] {mk['q'][:60]} | zone à éviter: {anti}")
             continue
+        if src.lower() in EXPLORE_DISABLE_SRCS:
+            why["famille_desactivee"] = why.get("famille_desactivee", 0) + 1
+            continue
         q_ok, q_cap, _ = sbr.quarantine_gate(state, f"explore_{src}", PROFILE, now_utc().timestamp()) if EXPLORE_QUARANTINE else (True, None, "")
         if not q_ok:
             why["quarantaine"] = why.get("quarantaine", 0) + 1
@@ -1814,13 +1818,21 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
     return opened
 
 
-def fill_postmortems(state, max_n=10):
+def fill_postmortems(state, max_n=10, max_attempts=2):
     """Commentaire Gemini sur chaque pari clos récemment (réussite = chance ou compétence? erreur de modèle?)."""
     cutoff, n = now_utc().timestamp() - 3 * 86400, 0
     for c in state["closed"][-40:]:
-        if c.get("comment") is None and c.get("ts", 0) > cutoff and n < max_n and get_gemini():
-            c["comment"] = gemini_postmortem(c)
-            sbr.gemini_usage(state, "postmortem", "OK" if c["comment"] else "EMPTY")
+        attempts = int(c.get("comment_attempts", 0))
+        if c.get("comment") is None and attempts < max_attempts and c.get("ts", 0) > cutoff and n < max_n and get_gemini():
+            res = gemini_postmortem(c)
+            c["comment_attempts"] = attempts + 1
+            if res:
+                c["comment"] = res
+                sbr.gemini_usage(state, "postmortem", "OK")
+            else:
+                if c["comment_attempts"] >= max_attempts:
+                    c["comment"] = ""   # évite la boucle infinie postmortem:EMPTY chaque cycle
+                sbr.gemini_usage(state, "postmortem", "EMPTY")
             n += 1
             time.sleep(0.5)
 
