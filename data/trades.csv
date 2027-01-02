@@ -252,3 +252,6 @@ ts,kind,market_id,question,side,shares,price,pnl,p_final,edge
 2027-01-01T13:02:23+00:00,open,8037367,Will Sunderland AFC win on 2027-01-02?,YES,4.0404,0.495,,0.5778,0.0828
 2027-01-01T17:02:54+00:00,open,8039665,Will AFC Bournemouth win on 2027-01-02?,YES,4.3956,0.455,,0.5414,0.0864
 2027-01-02T05:00:49+00:00,settle,8094168,"Will Elon Musk post 140-164 tweets from December 31 to January 2, 2027?",YES,6.1728,0.0,-2.0,,
+2027-01-02T08:00:58+00:00,settle,7276615,Will the average Ornn H100 rental price in December 2026 be above $3.20?,NO,2.2599,1.0,0.2599,,
+2027-01-02T08:00:58+00:00,settle,7277637,Will the average Ornn B200 rental price in December 2026 be above $8.60?,NO,4.7059,1.0,2.7059,,
+2027-01-02T08:00:58+00:00,settle,7277466,Will the average Ornn B300 rental price in December 2026 be above $11.00?,YES,6.1538,0.0,-2.0,,
