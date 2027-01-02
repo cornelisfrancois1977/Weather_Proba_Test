@@ -1,6 +1,6 @@
-## Polymarket paper — 2027-01-02 12:00 UTC
+## Polymarket paper — 2027-01-02 13:00 UTC
 
-Equity $960.84 (départ $1,000, -3.9%) | cash $951.94 | 6 paris ouverts | exposition $18.93
+Equity $960.79 (départ $1,000, -3.9%) | cash $951.94 | 6 paris ouverts | exposition $18.93
 Paris clos: 125 | taux de réussite 43% | ROI sur mises -4.6%
 
 **Poids appris:** stat 0%, ml 0%, gemini 0% (le prix garde 100%)
@@ -84,16 +84,16 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 |---|---|---|---|---|---|---|
 | Will Spider-Man: Brand New Day be the top grossing movie of 2026? | NO | $8.93 | 0.24 | $0.00 | 01-08 | Pari cohérent avec une liquidité suffisante et un edge fondé. Pas d'aberration réglementaire ou de source détectée. |
 | Will Peter Obi win the 2027 Nigerian Presidential Election? | YES | $2.00 | 0.15 | $1.29 | 01-17 | exploration gemini edge +0.095 |
-| Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)? | NO | $2.00 | 0.80 | $2.31 | 01-27 | exploration gemini edge +0.155 |
+| Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)? | NO | $2.00 | 0.80 | $2.34 | 01-27 | exploration gemini edge +0.155 |
 | Will Marco Rubio announce a presidential run before 2028? | YES | $2.00 | 0.71 | $1.43 | 12-31 | exploration gemini edge +0.135 |
-| Will Sunderland AFC win on 2027-01-02? | YES | $2.00 | 0.49 | $1.90 | 01-02 | exploration ml edge +0.083 |
-| Will AFC Bournemouth win on 2027-01-02? | YES | $2.00 | 0.46 | $1.98 | 01-02 | exploration ml edge +0.086 |
+| Will Sunderland AFC win on 2027-01-02? | YES | $2.00 | 0.49 | $1.86 | 01-02 | exploration ml edge +0.083 |
+| Will AFC Bournemouth win on 2027-01-02? | YES | $2.00 | 0.46 | $1.93 | 01-02 | exploration ml edge +0.086 |
 
 ## Contexte d'analyse (à coller avec le rapport dans Claude)
 
 Consigne: Tu analyses un rapport de paper trading Polymarket (3 bots comparés ou un seul). Règles: (1) échantillons petits: ne conclus rien sur n<30 grappes; (2) les paris d'une même grappe (même sous-jacent, même jour) comptent pour un seul résultat; (3) sépare ce que les changements listés ci-dessous ont pu modifier de ce qui est antérieur; (4) traite les « Alertes automatiques » en premier; (5) ne propose aucun réglage automatique de seuil: suggestions à valider par un humain. Termine par 3 actions priorisées et ce qu'il faudra regarder dans le prochain rapport.
 
-Généré: 2027-01-02 12:00 UTC
+Généré: 2027-01-02 13:00 UTC
 
 Bot: bot1_weather_generic | version stratégie: 2027-01-01-opt1
 
@@ -111,8 +111,8 @@ Changements livrés (dates de livraison, pas forcément de déploiement):
 - 2026-12-12 — Vetos d'exploration suivis en contrefactuel (veto_results[].explore=True) [-]
 - 2026-12-12 — Skill gate: mise plafonnée à la probation si skill live de la source < -15 % (n>=30, fenêtre 100); ne bloque pas, se libère seul [SKILL_GATE=0]
 
-Réglages actifs: GEMINI_MODE=shadow, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'ml', 'equity', 'weather', 'crypto', 'gemini'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2027-01-01-opt1
-Dernier cycle (2027-01-02 12:00 UTC): marchés scorés 31/31, génériques 31/31, nouveaux paris principal 0 + exploration 0
+Réglages actifs: GEMINI_MODE=shadow, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'weather', 'equity', 'ml', 'gemini', 'crypto'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2027-01-01-opt1
+Dernier cycle (2027-01-02 13:00 UTC): marchés scorés 31/31, génériques 31/31, nouveaux paris principal 0 + exploration 0
 Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-16; aujourd'hui {'postmortem:OK': 4}; hier {'postmortem:OK': 10, 'audit:APPROVE': 3}
 Vetos d'exploration en attente de résolution: 0
 Familles d'exploration (grappes, 45 j): explore_gemini: keep (n=16 grappes=15 ROI/grappe +27% IC95 unilat [-4%, +59%]); explore_ml: keep (n=4, grappes=4<10); explore_weather: keep (n=63 grappes=63 ROI/grappe -11% IC95 unilat [-44%, +22%]) [PROBATION]
