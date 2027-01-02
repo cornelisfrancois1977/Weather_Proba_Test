@@ -95,7 +95,7 @@
    "opened": "2026-12-12",
    "p_final": 0.25,
    "edge": 0.095,
-   "mark": 0.08,
+   "mark": 0.1,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -10465,6 +10465,12 @@
   {
    "date": "2027-01-02",
    "equity": 960.62,
+   "cash": 944.97,
+   "open": 10
+  },
+  {
+   "date": "2027-01-02",
+   "equity": 960.87,
    "cash": 944.97,
    "open": 10
   }
@@ -21124,7 +21130,7 @@
    }
   },
   "2027-01-02": {
-   "equity": 960.62,
+   "equity": 960.87,
    "skill": {
     "stat": -0.0391,
     "ml": -0.0574,
@@ -36657,7 +36663,7 @@
   "pool": 35,
   "gen_items": 35,
   "gen_scored": 35,
-  "ts": "2027-01-02 03:00 UTC",
+  "ts": "2027-01-02 04:01 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
@@ -36685,7 +36691,7 @@
    "GENERIC_BET": null,
    "STRATEGY_VERSION": "2027-01-01-opt1"
   },
-  "raw": 112,
+  "raw": 115,
   "cands": 25
  },
  "groq_cache": {},
