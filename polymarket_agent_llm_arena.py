@@ -781,10 +781,12 @@ def gemini_audit(ctx):
     try:
         d = _gemini_json(client, prompt)
         v = str(d.get("verdict", "")).upper()
-        return {"verdict": v if v in ("APPROVE", "REJECT") else "SKIP", "comment": str(d.get("comment", ""))[:400]}
+        if v in ("APPROVE", "REJECT"):
+            return {"verdict": v, "comment": str(d.get("comment", ""))[:400]}
+        return {"verdict": "REJECT" if globals().get("REAL_MONEY") else "SKIP", "comment": str(d.get("comment", ""))[:400]}
     except Exception as e:
-        print(f"[GEMINI-AUDIT] Indisponible ({e}): pari laissé passer.")
-        return {"verdict": "SKIP", "comment": ""}
+        print(f"[GEMINI-AUDIT] Indisponible ({e}).")
+        return {"verdict": "REJECT" if globals().get("REAL_MONEY") else "SKIP", "comment": ""}
 
 
 
