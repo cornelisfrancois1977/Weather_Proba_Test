@@ -10537,6 +10537,12 @@
    "equity": 960.81,
    "cash": 944.97,
    "open": 9
+  },
+  {
+   "date": "2027-01-02",
+   "equity": 960.81,
+   "cash": 944.97,
+   "open": 9
   }
  ],
  "eval": {
@@ -36756,7 +36762,7 @@
   "pool": 34,
   "gen_items": 34,
   "gen_scored": 34,
-  "ts": "2027-01-02 05:56 UTC",
+  "ts": "2027-01-02 06:00 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
@@ -36784,7 +36790,7 @@
    "GENERIC_BET": null,
    "STRATEGY_VERSION": "2027-01-01-opt1"
   },
-  "raw": 121,
+  "raw": 119,
   "cands": 25
  },
  "groq_cache": {},
